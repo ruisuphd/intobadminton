@@ -159,9 +159,84 @@ jobs:
         run: npm run build
         env:
           NEXT_PUBLIC_BASE_PATH: ""
+      # Playwright 1.60 failed on ubuntu-latest once it became 26.04
+      # ("does not support chromium on ubuntu26.04-x64"). 1.61+ has builds
+      # for that platform; cache browsers so install is not a cold download.
+      - name: Resolve Playwright version
+        id: playwright
+        run: echo "version=$(npx playwright --version | awk '{print $2}')" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        id: playwright-cache
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ runner.arch }}-${{ steps.playwright.outputs.version }}
       - name: Install Playwright Chromium
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
         run: npx playwright install chromium --with-deps
+      - name: Install Playwright OS deps (cache hit)
+        if: steps.playwright-cache.outputs.cache-hit == 'true'
+        run: npx playwright install-deps chromium
       - name: E2E smoke tests
         run: npx playwright test
         env:
           CI: "true"
+
+  # Automatic Pages deploy only after lint, Lighthouse, and e2e all pass for
+  # this same commit. Manual redeploys stay in pages.yml (workflow_dispatch).
+  pages-build:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: [lint-and-build, lighthouse, e2e-quiz]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - uses: actions/configure-pages@v5
+      - name: Install dependencies
+        run: npm ci
+      - name: Build (apex domain, no basePath)
+        run: npm run build
+        env:
+          NEXT_PUBLIC_BASE_PATH: ""
+          NEXT_PUBLIC_SITE_URL: "https://intobadminton.com"
+          NEXT_PUBLIC_ADSENSE_CLIENT: "ca-pub-9641207581771694"
+          NEXT_PUBLIC_ADSENSE_MODE: "disabled"
+          NEXT_PUBLIC_BUTTONDOWN_USERNAME: "yoryouyoi"
+          NEXT_PUBLIC_REACTIONS_API_URL: ${{ secrets.REACTIONS_API_URL }}
+      - name: Reactions worker smoke (when secret set)
+        env:
+          REACTIONS_API_URL: ${{ secrets.REACTIONS_API_URL }}
+        run: |
+          if [ -z "$REACTIONS_API_URL" ]; then
+            echo "REACTIONS_API_URL not configured — skipping pre-deploy smoke"
+            exit 0
+          fi
+          npm run reactions:smoke
+      - name: Disable Jekyll on Pages
+        run: touch out/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  pages-deploy:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: pages-build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

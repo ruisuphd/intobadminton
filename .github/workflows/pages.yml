@@ -1,8 +1,8 @@
 name: Deploy to GitHub Pages
 
+# Manual redeploy only. Automatic deploys run from ci.yml after CI passes
+# on a push to main (same commit, same workflow — no race with Pages).
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:

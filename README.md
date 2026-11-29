@@ -109,6 +109,8 @@ See [`.env.example`](.env.example) for the full list.
 
 ## Deployment
 
-`main` is auto-deployed to GitHub Pages via Actions. The workflow runs
-`npm run build && npm run postbuild`, then publishes `out/`. CNAME for the apex
-domain lives in [`public/CNAME`](public/CNAME).
+Pushes to `main` run CI first. Pages deploy is a final CI job that runs only
+after lint, Lighthouse, and e2e all pass for that same commit. Manual redeploy
+is still available via `workflow_dispatch` on
+[`.github/workflows/pages.yml`](.github/workflows/pages.yml). CNAME for the
+apex domain lives in [`public/CNAME`](public/CNAME).
