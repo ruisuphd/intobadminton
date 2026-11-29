@@ -109,6 +109,28 @@ const CLUSTER_ITEMS: Record<string, RelatedReadingItem[]> = {
       summary: "Even-balance picks when you play every court position.",
     },
   ],
+  rules: [
+    {
+      href: "/tools/court-diagram/",
+      title: "Court dimensions diagram",
+      summary: "Interactive BWF court measurements for singles vs doubles lines.",
+    },
+    {
+      href: "/review/badminton-glossary-terms-every-player-should-know/",
+      title: "Badminton glossary",
+      summary: "Service court, tramlines, rally point, let, and other working terms.",
+    },
+    {
+      href: "/guides/doubles-roles/",
+      title: "Doubles court roles",
+      summary: "How front and rear roles sit on the same court lines.",
+    },
+    {
+      href: "/guides/doubles-positioning-and-rackets/",
+      title: "Doubles positioning and rackets",
+      summary: "Zone map after you know which lines count.",
+    },
+  ],
   strings: [
     {
       href: "/guides/string-feel-vs-durability/",
@@ -503,6 +525,10 @@ const REVIEW_CLUSTER_PATTERNS: { pattern: RegExp; cluster: string }[] = [
     pattern:
       /\b(depreciation|resale|used-racket|season-refresh|methodology|how-to-read)\b/i,
     cluster: "freshness",
+  },
+  {
+    pattern: /\b(rules-explained|laws-of-badminton|service-height|scoring)\b/i,
+    cluster: "rules",
   },
   {
     pattern:

@@ -19,6 +19,7 @@ export const ORIGINAL_EDITORIAL_SLUGS: readonly string[] = [
   "badminton-bag-loadout",
   "badminton-equipment-for-kids",
   "badminton-glossary-terms-every-player-should-know",
+  "badminton-rules-explained",
   "badminton-shoe-fit-stability",
   "badminton-shuttlecock-guide",
   "badminton-string-selector",

@@ -61,14 +61,22 @@ export default function CourtDiagramPage() {
           <p className="mt-5 text-lg leading-relaxed text-[var(--color-muted)]">
             All measurements sourced from the{" "}
             <a
-              href="https://bwfbadminton.com/laws-of-the-game/"
+              href="https://corporate.bwfbadminton.com/statutes/"
               target="_blank"
-              rel="noreferrer noopener nofollow"
+              rel="noreferrer noopener"
               className="text-[var(--color-accent)] underline"
             >
               BWF Laws of Badminton
             </a>
-            . Hover or tap a region to see what it means.
+            . Hover or tap a region to see what it means. For scoring, service
+            height, faults, and lets, read{" "}
+            <Link
+              href="/review/badminton-rules-explained/"
+              className="text-[var(--color-accent)] underline"
+            >
+              badminton rules explained
+            </Link>
+            .
           </p>
         </header>
 

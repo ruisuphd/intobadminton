@@ -9,6 +9,7 @@ export const blogSlugs = [
   "badminton-bag-loadout",
   "badminton-equipment-for-kids",
   "badminton-glossary-terms-every-player-should-know",
+  "badminton-rules-explained",
   "badminton-shoe-buying-guide-and-replacement",
   "badminton-shoe-fit-stability",
   "badminton-shuttlecock-guide",

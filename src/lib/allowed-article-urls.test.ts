@@ -19,6 +19,11 @@ describe("allowed-article-urls", () => {
         "https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_165/1%20Shuttlecocks%20Overview.pdf"
       )
     ).toBe(true);
+    expect(
+      isAllowedArticleUrl(
+        "https://corporate.bwfbadminton.com/news-single/2018/05/19/bwf-keeps-3x21-scoring-system-2"
+      )
+    ).toBe(true);
   });
 
   it("allows manufacturer hosts used for speed-rating citations", () => {

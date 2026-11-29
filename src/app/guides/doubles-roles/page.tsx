@@ -172,6 +172,10 @@ export default function DoublesRolesGuide() {
           <Link href="/guides/racket-balance/" className="text-[var(--color-accent)] underline">
             racket balance and flex
           </Link>
+          ,{" "}
+          <Link href="/review/badminton-rules-explained/" className="text-[var(--color-accent)] underline">
+            badminton rules explained
+          </Link>
           , and{" "}
           <Link href="/compare-guides/yonex-astrox-vs-nanoflare/" className="text-[var(--color-accent)] underline">
             Astrox vs Nanoflare for doubles
