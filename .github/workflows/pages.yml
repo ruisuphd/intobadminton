@@ -1,14 +1,19 @@
 name: Deploy to GitHub Pages
 
+# Deploy only after CI succeeds for the same main commit (not on every push).
+# Manual runs via workflow_dispatch remain available.
 on:
-  push:
-    branches: [main]
+  workflow_run:
+    workflows: ["CI"]
+    types:
+      - completed
   workflow_dispatch:
 
 permissions:
   contents: read
   pages: write
   id-token: write
+  actions: read
 
 concurrency:
   group: pages
@@ -16,9 +21,21 @@ concurrency:
 
 jobs:
   build:
+    # Push-to-main CI success only. Skip PR CI completions and failed CI runs.
+    if: >
+      github.event_name == 'workflow_dispatch' ||
+      (
+        github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.event == 'push' &&
+        github.event.workflow_run.head_branch == 'main'
+      )
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Deploy the exact commit CI validated (workflow_run), or the
+          # manually selected ref (workflow_dispatch).
+          ref: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_sha || github.sha }}
 
       - uses: actions/setup-node@v4
         with:
@@ -62,6 +79,7 @@ jobs:
 
   deploy:
     needs: build
+    if: needs.build.result == 'success'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
