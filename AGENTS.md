@@ -8,13 +8,14 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 Site: https://intobadminton.com — Next.js 16 static export (`output: "export"`), deployed to GitHub Pages by CI. Operator: Rui Su / Intonation Labs.
 
-AdSense rejected the site for **low value content**, largely because of auto-translated, forum-derived review pages. Do not make that worse.
+AdSense rejected the site for **low value content**. Thin, duplicated, unsourced or machine-sounding pages are the risk. Don't add them, and don't make existing pages thinner.
 
 ## Content policy
 
 - Publish **original, sourced, accurate** content only.
-- Do **not** add translated, forum-derived, scraped, or thin pages.
-- Do **not** run `npm run blog:import`, `npm run blog:sync`, or any other forum-translation / private-`blogs/` ingestion pipeline. Those scripts still exist for historical operator use; agents must not use them. Imported court notes stay in the corpus but are held back from the index (see Content format).
+- Do **not** add pages translated, paraphrased or scraped from other people's posts, forums, retailers or videos, and do not add thin pages.
+- The reviews are Rui's own writing. Many began as his Chinese originals, which he translated himself. Only Rui adds new reviews of that kind. Agents must not translate, rewrite or "voice-normalise" them, and must not add first-person claims ("I tested", "I measured") that Rui did not write.
+- Do **not** run `npm run blog:import`, `npm run blog:sync`, or any other private-`blogs/` ingestion pipeline. Those scripts still exist for historical operator use; agents must not use them. Some of Rui's reviews are kept out of the index by the gates described under Content format. That is a code rule, not a judgement on who wrote them, so do not "fix" it by padding or rewording a review.
 - Follow sourcing and rights rules in [`docs/SOURCE_RIGHTS.md`](docs/SOURCE_RIGHTS.md). Short version: only use sources marked `approved` in `src/data/source-rights.json` for production data; treat `unknown` as blocked; Reddit / BadmintonCN / BadmintonCentral are citation or permission-gated, not bulk copy; do not store full third-party posts unless explicitly permitted; AI summaries need human review before publication.
 - Never invent facts, specs, prices, or stats. Prefer manufacturer pages and verified catalogue fields; see [`docs/FACT_CHECK_AUDIT.md`](docs/FACT_CHECK_AUDIT.md).
 - AdSense resubmit timing and inventory rules live in [`docs/ADSENSE_RESUBMIT.md`](docs/ADSENSE_RESUBMIT.md). Do not resubmit from an agent run.
@@ -43,7 +44,7 @@ Indexable vs `noindex` is decided at request/build time by `src/lib/thin-content
 2. **Originality gate** — slug is in `ORIGINAL_EDITORIAL_SLUGS` (source `null` in `scripts/blog-slug-source-map.json`) **or** maps to a catalogue product whose `editorNote` is founder-firsthand.
 3. Extra denylists: `duplicateNoindexSlugs`, `consolidatedNoindexSlugs`.
 
-Failing either gate (or landing on a denylist) → `robots: { index: false, follow: true }`, omitted from the sitemap, ads off. Padding translated copy to clear the word count does **not** make it original. Full noindex inventory: [`docs/NOINDEX_INVENTORY.md`](docs/NOINDEX_INVENTORY.md).
+Failing either gate (or landing on a denylist) → `robots: { index: false, follow: true }`, omitted from the sitemap, ads off. Padding a page to clear the word count does not make it pass. Add real substance or leave it alone. Full noindex inventory: [`docs/NOINDEX_INVENTORY.md`](docs/NOINDEX_INVENTORY.md).
 
 ## Commands
 
@@ -77,7 +78,6 @@ CI workflow [`.github/workflows/ci.yml`](.github/workflows/ci.yml) jobs: `lint-a
 - Keep CI green: `lint-and-build`, `lighthouse`, `e2e-quiz`.
 - Avoid baseline-guard churn: do not rewrite `docs/baselines/*`, Lighthouse snapshots, or golden-query files just to make a failing guard pass. Fix the product or explain why a deliberate baseline update is required.
 - Do not delete branches (including other agents’ branches).
-- Do not touch PR #305’s branch (`fix/adsense-unpublish-translated`) unless Rui explicitly asks.
 - Automation history for cron / translation runs: [`docs/AUTOMATION_RUNLOG.md`](docs/AUTOMATION_RUNLOG.md) — read for context; do not resume the translation pipeline from it.
 
 ## PR description expectations
