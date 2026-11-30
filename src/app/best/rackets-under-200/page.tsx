@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: pageAlternates("/best/rackets-under-200/"),
 };
 
-export const config: BestPicksConfig = {
+export const bestPicksConfig: BestPicksConfig = {
   slug: "rackets-under-200",
   breadcrumbLabel: "Rackets under $200",
   title: "Best badminton rackets under $200 (2026)",
@@ -143,5 +143,5 @@ export const config: BestPicksConfig = {
 };
 
 export default function RacketsUnder200Page() {
-  return <BestPicksPage config={config} />;
+  return <BestPicksPage config={bestPicksConfig} />;
 }
