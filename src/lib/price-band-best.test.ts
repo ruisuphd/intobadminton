@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { config as under150 } from "@/app/best/rackets-under-150/page";
-import { config as under200 } from "@/app/best/rackets-under-200/page";
+import { bestPicksConfig as under150 } from "@/app/best/rackets-under-150/page";
+import { bestPicksConfig as under200 } from "@/app/best/rackets-under-200/page";
 
 describe("hand-written price-band best-ofs", () => {
   it("keeps six unique under-$150 picks with original why copy", () => {
