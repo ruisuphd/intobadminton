@@ -31,7 +31,13 @@ function auditPass(articles, slugs) {
     if (!a.title?.trim()) issues.push(`${a.slug}: empty title`);
     if (!a.verdict?.trim()) issues.push(`${a.slug}: empty verdict`);
     if (!a.sections?.length) issues.push(`${a.slug}: no sections`);
-    if (/https?:\/\//i.test(blob)) issues.push(`${a.slug}: URL in content`);
+    {
+      const urls = blob.match(/https?:\/\/[^\s"'<>)\]]+/gi) ?? [];
+      const allowed =
+        /^https:\/\/(corporate\.bwfbadminton\.com|system\.bwfbadminton\.com|extranet\.bwf\.sport|bwfbadminton\.com|www\.yonex\.com|us\.yonex\.com|yonex\.com|www\.victorsport\.com|victorsport\.com|ca\.victorsport\.com)(\/|$)/i;
+      const bad = urls.filter((url) => !allowed.test(url));
+      if (bad.length) issues.push(`${a.slug}: URL in content (${bad[0]})`);
+    }
     if (/[\u4e00-\u9fff]/.test(blob)) issues.push(`${a.slug}: CJK in content`);
     if (/tige xlab|badmintoncn/i.test(blob)) issues.push(`${a.slug}: channel attribution`);
     if (/\bthe author\b/i.test(blob)) issues.push(`${a.slug}: third-person author`);

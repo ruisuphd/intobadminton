@@ -11,6 +11,7 @@ export const blogSlugs = [
   "badminton-glossary-terms-every-player-should-know",
   "badminton-shoe-buying-guide-and-replacement",
   "badminton-shoe-fit-stability",
+  "badminton-shuttlecock-guide",
   "badminton-string-selector",
   "beginner-racket-mistakes",
   "bonny-baidi-800lt-racket-review",

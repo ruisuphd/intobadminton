@@ -146,7 +146,7 @@
       },
       {
         "heading": "Grips, shuttles and the small stuff",
-        "body": "A spare overgrip weighs almost nothing and fixes the most common mid-session problem there is: a grip that has gone slick and is quietly costing you control on every backhand. Two in the bag means you can also hand one to a partner.\n\nOn shuttles, carry a tube if your club splits costs — and store them away from the outside wall of the bag, where they get crushed and cooked. Feather shuttles are humidity-sensitive; a tube that has spent the week in a hot car flies differently from a fresh one.\n\nThe small pouch that earns its place: plasters, tape for a hot spot, a spare pair of socks, and painkillers. None of it is glamorous. All of it has saved a session."
+        "body": "A spare overgrip weighs almost nothing and fixes the most common mid-session problem there is: a grip that has gone slick and is quietly costing you control on every backhand. Two in the bag means you can also hand one to a partner.\n\nOn shuttles, carry a tube if your club splits costs — and store them away from the outside wall of the bag, where they get crushed and cooked. Feather shuttles are humidity-sensitive; a tube that has spent the week in a hot car flies differently from a fresh one.\n\nThe small pouch that earns its place: plasters, tape for a hot spot, a spare pair of socks, and painkillers. None of it is glamorous. All of it has saved a session.\n\nFor feather versus nylon, speed grades, and how to match a tube to your hall, see the [shuttlecock guide](/review/badminton-shuttlecock-guide/)."
       },
       {
         "heading": "What you can leave at home",
@@ -190,7 +190,7 @@
       },
       {
         "heading": "Shuttles — plastic at home, feathers at training",
-        "body": "Yonex Mavis 200/300/350 plastic shuttles cost more upfront but last 20-50 hours of play. Use plastic for backyard practice, family rallies, and beginner classes. Switch to inexpensive feathered shuttles (Yonex Aerosensa 10 / 20, Victor Champion No.1) once the child plays in club drills — feathered flight teaches proper timing in a way plastic cannot. Avoid premium tournament shuttles (AS-50, AS-40) until the child plays competitively; they break too fast on imperfect contact."
+        "body": "Yonex Mavis 200/300/350 plastic shuttles cost more upfront but last 20-50 hours of play. Use plastic for backyard practice, family rallies, and beginner classes. Switch to inexpensive feathered shuttles (Yonex Aerosensa 10 / 20, Victor Champion No.1) once the child plays in club drills — feathered flight teaches proper timing in a way plastic cannot. Avoid premium tournament shuttles (AS-50, AS-40) until the child plays competitively; they break too fast on imperfect contact. The full adult [shuttlecock guide](/review/badminton-shuttlecock-guide/) covers speed ratings and BWF testing if you want the longer version."
       },
       {
         "heading": "Strings and tension — keep it low, replace it often",
@@ -232,7 +232,7 @@
     "sections": [
       {
         "heading": "Equipment terms",
-        "body": "From sweet spot to U-class to BWF tour — the working vocabulary you need to read reviews, talk to your stringer, and follow professional matches. U-class: weight class for unstrung rackets — lower number means heavier. 3U is ~85-89g, 4U is 80-84g, 5U is 75-79g. F: flyweight, lighter than 6U, usually junior-specific. Head-heavy / head-light / even-balance: where mass concentrates in the racket; measured as the balance point in millimetres from the butt cap (around 280-310mm in normal frames). Shaft flex: how much the shaft bends under load — flexible, medium, stiff, extra-stiff. Sweet spot: the area on the stringbed where contact produces maximum repulsion and minimum vibration. Frame: the head ring of the racket. T-joint: where the shaft meets the frame; modern rackets often use built-in T-joints for stiffness. Grommets: the plastic eyelets through which strings thread — replaceable when worn."
+        "body": "From sweet spot to U-class to BWF tour — the working vocabulary you need to read reviews, talk to your stringer, and follow professional matches. U-class: weight class for unstrung rackets — lower number means heavier. 3U is ~85-89g, 4U is 80-84g, 5U is 75-79g. F: flyweight, lighter than 6U, usually junior-specific. Head-heavy / head-light / even-balance: where mass concentrates in the racket; measured as the balance point in millimetres from the butt cap (around 280-310mm in normal frames). Shaft flex: how much the shaft bends under load — flexible, medium, stiff, extra-stiff. Sweet spot: the area on the stringbed where contact produces maximum repulsion and minimum vibration. Frame: the head ring of the racket. T-joint: where the shaft meets the frame; modern rackets often use built-in T-joints for stiffness. Grommets: the plastic eyelets through which strings thread — replaceable when worn. Shuttle / shuttlecock: the feather or synthetic projectile; speed grades and feather-versus-nylon trade-offs are in the [shuttlecock guide](/review/badminton-shuttlecock-guide/)."
       },
       {
         "heading": "String and tension terms",
@@ -333,6 +333,84 @@
       }
     ],
     "cta": "Not sure which racket or shoe fits your game? Try the finder quiz."
+  },
+  {
+    "slug": "badminton-shuttlecock-guide",
+    "updatedAt": "2026-12-01",
+    "title": "Badminton shuttlecock guide: feather vs nylon, speed ratings, and how to choose",
+    "dek": "Feather vs nylon (and synthetic feather), what speed numbers mean for temperature and altitude, how BWF tests and approves shuttles, plus practical picks for school, club, and competitive play.",
+    "verdict": "Match the shuttle to the air and the session: nylon for durable practice, feather for real flight, the right speed for your hall, and BWF approval when the event requires it.",
+    "cta": "Not sure which racket or shoe fits your game? Try the finder quiz.",
+    "factChecks": [
+      {
+        "claim": "BWF Laws Law 2: feathered shuttle has 16 feathers, feather length 62–70 mm, tip circle 58–68 mm, base 25–28 mm diameter, weight 4.74–5.50 g; non-feathered shuttles may vary dimensions/weight by up to 10%.",
+        "source": "https://corporate.bwfbadminton.com/statutes/"
+      },
+      {
+        "claim": "Law 3 speed test: full underhand stroke contacting the shuttle over the back boundary line, upward and parallel to the side lines; correct speed lands 530–990 mm short of the opposite back boundary line.",
+        "source": "https://corporate.bwfbadminton.com/statutes/"
+      },
+      {
+        "claim": "Yonex AEROSENSA speed grades: 1 = 33°C and above; 2 = 27–33°C; 3 = 22–28°C; 4 = 17–23°C; 5 = 18°C and below; slower (lower) numbers for warmer/less dense air.",
+        "source": "https://us.yonex.com/products/aerosensa-30"
+      },
+      {
+        "claim": "Yonex MAVIS nylon cap speeds: green slow 22–33°C; blue medium 12–23°C; red fast 0–13°C; manufacturer claims up to five times the durability of typical nylon shuttles.",
+        "source": "https://www.yonex.com/m-350"
+      },
+      {
+        "claim": "BWF Equipment Approval Scheme tests shuttlecocks twice yearly (May/November); samples must reach BWF by 31 March and 30 September; approved products may use the wording “Approved by the BWF for international play”.",
+        "source": "https://corporate.bwfbadminton.com/events/equipment-approval-scheme/"
+      },
+      {
+        "claim": "BWF approved synthetic feather shuttlecocks for international sanctioned tournaments from 2021; testing with Yonex indicated up to about 25% fewer shuttles used versus traditional feather in those tests.",
+        "source": "https://corporate.bwfbadminton.com/news-single/2020/01/20/bwf-begins-adoption-of-synthetic-feather-shuttlecock-for-long-term-sustainability"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Why the shuttle decides more points than the paint on your racket",
+        "body": "Players argue about frames for hours and then open whatever tube the club left on the chair. That is backwards. A wrong-speed shuttle turns every clear into a guess. A nylon skirt when you are trying to learn feather timing teaches the wrong contact window. A feather tube that has cooked in a hot car flies differently from the same grade kept cool.\n\nThis guide is for club, school, and competitive players who buy or share tubes, not for manufacturers chasing BWF certificates. It covers feather versus nylon (and the newer synthetic-feather category), what speed numbers mean, how the [BWF Laws of Badminton](https://corporate.bwfbadminton.com/statutes/) define and test a shuttle, how approval for international play works, and what I tell players at different levels. For product-level flight notes on specific tubes, use the [shuttle catalogue](/catalog/?cat=shuttle) and the [best shuttles](/best/shuttles/) page rather than treating this as a brand ranking.",
+        "glossaryLinks": [
+          {
+            "term": "Clear",
+            "id": "clear"
+          }
+        ]
+      },
+      {
+        "heading": "Feather, nylon, and synthetic feather are not the same product",
+        "body": "Natural feather shuttles (usually goose or duck feathers fixed in a cork base) are what competitive badminton still revolves around. Law 2 of the [BWF Laws](https://corporate.bwfbadminton.com/statutes/) says a shuttle may be made of natural and/or synthetic materials, but its flight should generally match a natural feathered shuttle with a cork base covered by a thin layer of leather. Feathered shuttles must have 16 feathers, uniform feather length between 62 mm and 70 mm from tip to the top of the base, feather tips lying on a circle 58–68 mm across, a rounded base 25–28 mm in diameter, and a weight between 4.74 g and 5.50 g.\n\nNylon (or other synthetic-skirt) shuttles replace the feathers with a moulded skirt. The Laws allow the same base size and, because synthetic materials behave differently, up to a 10% variation on the length, tip-circle, and weight figures. Nylon lasts far longer per shuttle in ordinary practice. The trade-off is flight: the skirt is stiffer, net tumbles and slices feel less obedient, and the sound and deceleration are not the same as feather. That is why I still put beginners on nylon for volume, then move them to inexpensive feather once they are hitting enough clean clears to feel the difference.\n\nA third category matters for the next decade: synthetic feather shuttles built to mimic feather flight more closely than a classic nylon skirt. In January 2020 the BWF announced that synthetic feather shuttlecocks could be used at BWF international sanctioned tournaments of all levels from 2021, after development work with Yonex and testing at sanctioned events. BWF reported that those tests suggested shuttle usage could fall by up to about 25% versus traditional natural feather, with similar flight once players adjusted. That is not the same claim as “any nylon tube is tournament-ready”. Club nylon and approved synthetic feather are different tools."
+      },
+      {
+        "heading": "What speed numbers mean",
+        "body": "Shuttles are sold in speed grades because air density changes how far they fly. Warmer air and thinner air (heat, humidity, altitude) let a shuttle travel further; colder, denser air slows it. Manufacturers therefore ship slower and faster grades so a full clear still lands in roughly the same place on court.\n\nYonex prints feather speeds as 1 to 5 on AEROSENSA tubes. On its [AEROSENSA 30 product page](https://us.yonex.com/products/aerosensa-30), Yonex lists: 1 for 33°C and above; 2 for 27–33°C; 3 for 22–28°C; 4 for 17–23°C; and 5 for 18°C and below. Lower numbers are slower; higher numbers are faster. Yonex also states that slower shuttles suit warmer, less dense air and faster shuttles suit colder, denser air. The bands overlap on purpose — at the edge of two ranges, either neighbouring speed can be right for your hall.\n\nOther brands often print a 75–79 style number instead of 1–5. Higher still means faster. Victor, for example, lists Master 1 as speed 78 (fast) on regional product pages and marks Master Ace as [approved by the BWF for international play](https://www.victorsport.com/product/1453/MASTER-ACE). Li-Ning product names on its China store similarly carry 76 and 77 speed codes. Treat the number on the tube as that brand’s speed grade, not as a universal laboratory unit you can convert without reading the maker’s chart.\n\nNylon tubes often use coloured caps instead of 1–5. Yonex [MAVIS 350](https://www.yonex.com/m-350) lists green as slow (22–33°C), blue as medium (12–23°C), and red as fast (0–13°C). The same cap key appears across the MAVIS line Yonex publishes. In temperate club halls I see blue most often; in hot halls green is the usual starting point."
+      },
+      {
+        "heading": "Altitude, climate, and when the standard tube is wrong",
+        "body": "Temperature charts are a starting point, not a court verdict. Altitude thins the air, so the same speed grade carries further than it would at sea level. Yonex notes on AEROSENSA pages that shuttle performance can vary by altitude and tells buyers to consult a local retailer or distributor. Law 2.4 of the [Laws of Badminton](https://corporate.bwfbadminton.com/statutes/) goes further: where altitude or climate make the standard shuttle unsuitable, a Member Association may approve modifications so long as the general design, speed, and flight stay consistent with the Laws.\n\nPractical translation for club players: if you travel from a cool coastal hall to a hot, high city, expect to need a slower grade than the tube you packed. If clears that usually die on the back line are sailing long, move one step slower before you blame your technique. If every clear is dying mid-court in a cold winter hall, move one step faster. Confirm with the on-court test below rather than arguing from the printed number alone."
+      },
+      {
+        "heading": "How to test shuttle speed on court (Law 3)",
+        "body": "The Laws do not ask you to own a lab. Law 3 — Testing a Shuttle for Speed — is a court procedure anyone can run before a match.\n\nUse a full underhand stroke that contacts the shuttle over the back boundary line. Hit upward and parallel to the side lines. A shuttle of correct speed lands not less than 530 mm and not more than 990 mm short of the opposite back boundary line (Diagram B in the Laws). That band sits around the doubles long service line area — short of the far back line by roughly half a metre to a metre.\n\nHit more than one shuttle from the same tube. One odd bird is a manufacturing outlier or a damaged skirt; a whole tube landing long or short is a speed problem. Victor’s own rules explainers quote the same Law 3 procedure for players who want a branded mirror of the BWF text. If your tube fails the test, change speed grade or open a different tube — do not “swing harder” all night to compensate."
+      },
+      {
+        "heading": "How BWF tests and approves shuttles",
+        "body": "Separate from the on-court Law 3 check is the [BWF Equipment Approval Scheme](https://corporate.bwfbadminton.com/events/equipment-approval-scheme/). It exists so international events can require a published standard. BWF approves shuttlecocks (along with flooring, nets, net posts, and service-height measuring devices). The scheme dates to 1988 and focuses on Law compliance and safety of design.\n\nFor shuttlecocks, testing runs twice a year in May and November. Sample tubes must reach the BWF secretariat by 31 March and 30 September. The corporate overview and the downloadable Shuttlecocks Overview explain the paperwork, sample counts, and laboratory plus player testing covering Law compliance, trajectory, flight deviation, tumbling stability, and base surface roughness. Approval, when granted, lets the manufacturer use the wording “Approved by the BWF for international play” on packaging for that brand and grade. The BWF logo itself is not permitted on packaging. Certification runs for one year from the certification date, and BWF can withdraw approval — including after sampling shuttles at tournaments.\n\nClub players do not need an approved tube for a Tuesday social. League and tournament organisers often do. When an entry form names an approved grade, that is the grade — not “whatever is close in the shop”."
+      },
+      {
+        "heading": "Durability and cost without fake price tags",
+        "body": "Costs vary by brand, grade, country, and whether you buy by the dozen or the barrel. I will not invent tube prices here. What matters is cost per hour of honest flight, not cost per cardboard tube.\n\nNylon wins on durability for school yards, lunchtime clubs, and multi-racket family sessions. Yonex describes the MAVIS series as offering close-to-feather flight with up to five times the durability of a typical nylon shuttle — that is the manufacturer’s claim, and it matches why schools buy nylon by the case. Feather wins on authentic deceleration, net behaviour, and smash feel, then dies faster once feathers fray or the cork takes repeated compression. Mid-grade feather sits between those poles for club training; top tournament feather is for matches where flight consistency is worth burning through tubes.\n\nHumidity and storage change the bill as much as the brand. Feather tubes left against a hot bag wall or in a car boot are a false economy. The [bag loadout guide](/review/badminton-bag-loadout/) covers where shuttles should sit in the bag; the short version is away from crush points and heat. Rotate shuttles during a session instead of thrashing one bird until it wobbles — a wobbly shuttle trains bad contact and wastes the rest of the tube when people smash it out of frustration."
+      },
+      {
+        "heading": "What to buy by level: school, club, competitive",
+        "body": "School and absolute beginners: nylon with the right colour cap for the hall. Prioritise volume and safety of the budget over feather realism. Yellow skirts help visibility in bright sports halls. Keep a few feather shuttles for a short “this is how it should fly” demo once clears are landing, then go back to nylon for the drill block. The [kids equipment guide](/review/badminton-equipment-for-kids/) has the same split: plastic at home, inexpensive feather once club drills start.\n\nClub and recreational league: a mid-grade feather tube in the correct speed for your hall, plus nylon for warm-up or very large group nights. Agree the brand and speed in the group chat before someone shows up with a random fast tube that turns every lift into a free point. If your club already standardises on a grade, match it — consistency across courts beats chasing a slightly “better” tube that nobody else uses.\n\nCompetitive and tournament: use the grade the event names, preferably a BWF-approved model when the regulations require it. Practice with the same speed family you will match with. Do not surprise yourself with a slower or faster grade on tournament morning. If you are moving from club nylon to full feather competition, spend training weeks on feather before the first ranked event — the net game and defensive lifts change enough that one warm-up is not enough.\n\nAcross all levels, pair the shuttle choice with a racket you can finish a session with. A demanding frame plus a wrong-speed shuttle is how club nights become technique theatre. If you are still choosing a first adult racket, read [how to choose a badminton racket](/review/how-to-choose-a-badminton-racket/) and [beginner racket mistakes](/review/beginner-racket-mistakes/) before you spend more on premium tournament feather."
+      },
+      {
+        "heading": "A short checklist before you open the tube",
+        "body": "1. Feather for match-like flight; nylon for durable volume; synthetic feather only when you know which approved product you are buying.\n2. Read the speed mark (Yonex 1–5, other brands’ 75–79 style codes, or nylon cap colour) against hall temperature, then adjust for altitude.\n3. Run the Law 3 underhand test from the back line; land in the 530–990 mm short band.\n4. Store tubes cool and uncrushed; rotate shuttles during play.\n5. For sanctioned events, check whether “Approved by the BWF for international play” is required and buy that grade.\n\nPrimary sources: [BWF Statutes — Laws of Badminton (Section 4.1)](https://corporate.bwfbadminton.com/statutes/), [BWF Equipment Approval Scheme](https://corporate.bwfbadminton.com/events/equipment-approval-scheme/), [Shuttlecocks Overview (BWF)](https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_165/1%20Shuttlecocks%20Overview.pdf), [BWF synthetic feather announcement (20 January 2020)](https://corporate.bwfbadminton.com/news-single/2020/01/20/bwf-begins-adoption-of-synthetic-feather-shuttlecock-for-long-term-sustainability), [Yonex AEROSENSA 30 speed grades](https://us.yonex.com/products/aerosensa-30), and [Yonex MAVIS 350 cap speeds](https://www.yonex.com/m-350). Working vocabulary for cork, skirt, and related terms sits in the [badminton glossary](/review/badminton-glossary-terms-every-player-should-know/)."
+      }
+    ]
   },
   {
     "slug": "badminton-string-selector",

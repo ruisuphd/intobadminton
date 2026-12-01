@@ -3,6 +3,7 @@ import {
   segmentArticleGlossary,
   segmentGlossaryAutolinks,
   segmentGlossaryLinks,
+  segmentMarkdownLinks,
 } from "./glossary-autolink";
 
 describe("segmentGlossaryLinks", () => {
@@ -40,6 +41,29 @@ describe("segmentGlossaryAutolinks", () => {
   });
 });
 
+describe("segmentMarkdownLinks", () => {
+  it("extracts external and internal markdown links", () => {
+    const segments = segmentMarkdownLinks(
+      "See the [BWF Statutes](https://corporate.bwfbadminton.com/statutes/) and the [glossary](/review/badminton-glossary-terms-every-player-should-know/)."
+    );
+    expect(segments).toEqual([
+      { type: "text", value: "See the " },
+      {
+        type: "url",
+        value: "BWF Statutes",
+        href: "https://corporate.bwfbadminton.com/statutes/",
+      },
+      { type: "text", value: " and the " },
+      {
+        type: "url",
+        value: "glossary",
+        href: "/review/badminton-glossary-terms-every-player-should-know/",
+      },
+      { type: "text", value: "." },
+    ]);
+  });
+});
+
 describe("segmentArticleGlossary", () => {
   it("prefers manual links then autolinks the rest", () => {
     const segments = segmentArticleGlossary(
@@ -49,5 +73,22 @@ describe("segmentArticleGlossary", () => {
     expect(segments.filter((s) => s.type === "link").map((s) => s.termId)).toEqual(
       expect.arrayContaining(["head-light", "weight-class", "shaft-flex"])
     );
+  });
+
+  it("keeps markdown citations while still glossary-linking prose", () => {
+    const segments = segmentArticleGlossary(
+      "A head-light frame under the [BWF Laws](https://corporate.bwfbadminton.com/statutes/).",
+      [{ term: "head-light", id: "head-light" }]
+    );
+    expect(segments.some((s) => s.type === "link" && s.termId === "head-light")).toBe(
+      true
+    );
+    expect(
+      segments.some(
+        (s) =>
+          s.type === "url" &&
+          s.href === "https://corporate.bwfbadminton.com/statutes/"
+      )
+    ).toBe(true);
   });
 });
