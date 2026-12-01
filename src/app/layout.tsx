@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { Analytics, ConsentModeDefaults } from "@/components/Analytics";
 import { CookieBanner } from "@/components/CookieBanner";
@@ -11,12 +11,15 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { StructuredData } from "@/components/StructuredData";
 import { Providers } from "./providers";
 
-const inter = Inter({
+// Self-hosted Inter (latin variable). Avoids build-time fetches to
+// fonts.googleapis.com / fonts.gstatic.com that flake in CI (see PR #310).
+// weight "100 900" is required so next/font/local emits a variable-font
+// range; site CSS still only uses 400 / 500 / 600.
+const inter = localFont({
+  src: "./fonts/Inter-latin.woff2",
   variable: "--font-inter",
-  subsets: ["latin"],
   display: "swap",
-  // Limit weights to what we actually use to keep the font payload tight.
-  weight: ["400", "500", "600"],
+  weight: "100 900",
 });
 
 export const metadata: Metadata = {
