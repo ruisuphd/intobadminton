@@ -177,6 +177,11 @@ const CLUSTER_ITEMS: Record<string, RelatedReadingItem[]> = {
   ],
   shuttles: [
     {
+      href: "/review/badminton-shuttlecock-guide/",
+      title: "Shuttlecock guide",
+      summary: "Feather vs nylon, speed ratings, BWF testing, and picks by level.",
+    },
+    {
       href: "/best/shuttles/",
       title: "Best badminton shuttles",
       summary: "Feather and nylon picks ranked by flight and durability per tube.",
@@ -484,7 +489,11 @@ const REVIEW_CLUSTER_PATTERNS: { pattern: RegExp; cluster: string }[] = [
       /\b(string|gauge|repulsion|lbs|tension|bg80|exbolt|hole-pattern|stringing)\b/i,
     cluster: "strings",
   },
-  { pattern: /\b(shuttle|feather|nylon|aerosensa|carbonsonic)\b/i, cluster: "shuttles" },
+  {
+    pattern:
+      /\b(shuttle|shuttlecock|feather|nylon|aerosensa|carbonsonic|speed-rating)\b/i,
+    cluster: "shuttles",
+  },
   { pattern: /\b(grip|overgrip|grip-size|super-grap|towel-grip)\b/i, cluster: "grips" },
   {
     pattern: /\b(bag|loadout|backpack)\b/i,

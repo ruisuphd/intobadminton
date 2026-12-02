@@ -1,4 +1,5 @@
 import { describe, expect, test } from "vitest";
+import { disallowedArticleUrls } from "@/lib/allowed-article-urls";
 import {
   blogArticles,
   blogSlugs,
@@ -49,7 +50,9 @@ describe("blog publishing metadata", () => {
   test("does not leak URLs or channel attribution in article bodies", () => {
     for (const article of blogArticles.en) {
       const blob = JSON.stringify(article);
-      expect(blob, article.slug).not.toMatch(/https?:\/\//i);
+      // Official BWF hosts and manufacturer product/spec pages may appear as
+      // citations on original equipment explainers. Forum / retailer URLs stay banned.
+      expect(disallowedArticleUrls(blob), article.slug).toEqual([]);
       expect(blob.toLowerCase(), article.slug).not.toContain("tige xlab");
       expect(blob.toLowerCase(), article.slug).not.toContain("badmintoncn");
       expect(blob, article.slug).not.toMatch(/[\u4e00-\u9fff]/);

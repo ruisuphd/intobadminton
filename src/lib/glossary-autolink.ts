@@ -13,7 +13,38 @@ export type GlossaryLink = { term: string; id: string };
 
 export type GlossaryTextSegment =
   | { type: "text"; value: string }
-  | { type: "link"; value: string; href: string; termId: string };
+  | { type: "link"; value: string; href: string; termId: string }
+  | { type: "url"; value: string; href: string };
+
+/** Markdown-style links: [label](https://...) or [label](/path/). */
+const MARKDOWN_LINK_RE = /\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]*)\)/g;
+
+/**
+ * Split `body` on markdown links before glossary matching so citation
+ * anchors are not swallowed by term autolinks.
+ */
+export function segmentMarkdownLinks(body: string): GlossaryTextSegment[] {
+  if (!body) return [{ type: "text", value: body }];
+
+  const segments: GlossaryTextSegment[] = [];
+  let lastIndex = 0;
+  for (const match of body.matchAll(MARKDOWN_LINK_RE)) {
+    const index = match.index ?? 0;
+    if (index > lastIndex) {
+      segments.push({ type: "text", value: body.slice(lastIndex, index) });
+    }
+    segments.push({
+      type: "url",
+      value: match[1] ?? "",
+      href: match[2] ?? "",
+    });
+    lastIndex = index + match[0].length;
+  }
+  if (lastIndex < body.length) {
+    segments.push({ type: "text", value: body.slice(lastIndex) });
+  }
+  return segments.length ? segments : [{ type: "text", value: body }];
+}
 
 function escapeRegex(s: string): string {
   return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -159,18 +190,27 @@ export function segmentArticleGlossary(
   body: string,
   glossaryLinks: GlossaryLink[] | undefined
 ): GlossaryTextSegment[] {
-  const manual = segmentGlossaryLinks(body, glossaryLinks);
-  const manualIds = new Set(
-    manual.filter((s) => s.type === "link").map((s) => s.termId)
-  );
-
+  const withUrls = segmentMarkdownLinks(body);
+  const manualIds = new Set<string>();
   const merged: GlossaryTextSegment[] = [];
-  for (const segment of manual) {
-    if (segment.type === "link") {
-      merged.push(segment);
+
+  for (const piece of withUrls) {
+    if (piece.type === "url") {
+      merged.push(piece);
       continue;
     }
-    merged.push(...segmentGlossaryAutolinks(segment.value, { skipIds: manualIds }));
+
+    const manual = segmentGlossaryLinks(piece.value, glossaryLinks);
+    for (const segment of manual) {
+      if (segment.type === "link") {
+        manualIds.add(segment.termId);
+        merged.push(segment);
+        continue;
+      }
+      merged.push(
+        ...segmentGlossaryAutolinks(segment.value, { skipIds: manualIds })
+      );
+    }
   }
   return merged.length ? merged : [{ type: "text", value: body }];
 }
