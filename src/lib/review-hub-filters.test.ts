@@ -4,6 +4,7 @@ import {
   filterReviewArticles,
   reviewEquipmentType,
   reviewHubKind,
+  toReviewIndexItem,
 } from "@/lib/review-hub-filters";
 
 const sample = (slug: string, title: string): BlogArticle => ({
@@ -34,10 +35,30 @@ describe("review-hub-filters", () => {
     ).toBe("string");
   });
 
+  it("maps full articles to index items without body fields", () => {
+    const item = toReviewIndexItem(
+      sample("yonex-astrox-88d-pro-vs-88s-pro-2024", "Astrox 88D vs 88S")
+    );
+    expect(item).toEqual({
+      slug: "yonex-astrox-88d-pro-vs-88s-pro-2024",
+      title: "Astrox 88D vs 88S",
+      updatedAt: "2026-01-01",
+      dek: "",
+      kind: "catalog",
+      equipment: "racket",
+    });
+    expect(item).not.toHaveProperty("sections");
+    expect(item).not.toHaveProperty("verdict");
+  });
+
   it("filters by query and kind", () => {
     const articles = [
-      sample("yonex-astrox-88d-pro-vs-88s-pro-2024", "Astrox 88D vs 88S"),
-      sample("how-to-read-badminton-reviews", "How to read reviews"),
+      toReviewIndexItem(
+        sample("yonex-astrox-88d-pro-vs-88s-pro-2024", "Astrox 88D vs 88S")
+      ),
+      toReviewIndexItem(
+        sample("how-to-read-badminton-reviews", "How to read reviews")
+      ),
     ];
     const filtered = filterReviewArticles(articles, {
       query: "astrox",

@@ -2,20 +2,20 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import type { BlogArticle } from "@/lib/blog";
 import { articlePathForSlug } from "@/lib/blog-migrations";
 import { buildLocalizedPath, type SiteLocale } from "@/lib/locale";
 import {
   filterReviewArticles,
   type ReviewEquipmentFilter,
   type ReviewHubFilter,
+  type ReviewIndexItem,
 } from "@/lib/review-hub-filters";
 
 function ArticleCard({
   article,
   locale,
 }: {
-  article: BlogArticle;
+  article: ReviewIndexItem;
   locale: SiteLocale;
 }) {
   return (
@@ -51,7 +51,7 @@ export function ReviewsIndexClient({
   articles,
   locale,
 }: {
-  articles: BlogArticle[];
+  articles: ReviewIndexItem[];
   locale: SiteLocale;
 }) {
   const [query, setQuery] = useState("");
