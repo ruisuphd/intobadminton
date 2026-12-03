@@ -93,6 +93,15 @@
       "note": "Explainer slug must stay outside product map — decision-path shelf only"
     },
     {
+      "id": "explainer-badminton-rules-explained",
+      "slug": "badminton-rules-explained",
+      "expectUnmapped": true,
+      "expectCatalogHref": "/catalog/",
+      "expectMinRelatedReading": 3,
+      "expectKeepReadingShelf": true,
+      "note": "BWF Laws explainer — court, scoring, service height, faults and lets"
+    },
+    {
       "id": "explainer-badminton-string-selector",
       "slug": "badminton-string-selector",
       "expectUnmapped": true,

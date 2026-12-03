@@ -579,6 +579,12 @@
       "note": "Glossary explainer — no product map"
     },
     {
+      "id": "explainer-badminton-rules-explained",
+      "slug": "badminton-rules-explained",
+      "expectUnmapped": true,
+      "note": "BWF Laws explainer — no product map"
+    },
+    {
       "id": "explainer-yonex-grip-sizes",
       "slug": "yonex-grip-sizes-explained",
       "expectUnmapped": true,

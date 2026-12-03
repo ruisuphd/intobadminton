@@ -203,6 +203,10 @@ export default function DoublesPositioningGuide() {
             doubles court roles
           </Link>
           ,{" "}
+          <Link href="/review/badminton-rules-explained/" className="text-[var(--color-accent)] underline">
+            badminton rules explained
+          </Link>
+          ,{" "}
           <Link href="/compare-guides/yonex-astrox-vs-nanoflare/" className="text-[var(--color-accent)] underline">
             Astrox vs Nanoflare
           </Link>
