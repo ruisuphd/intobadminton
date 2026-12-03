@@ -42,6 +42,7 @@ export const blogSlugs = [
   "gosen-raimei-62-string-review",
   "gosen-ryoga-shiden-review",
   "goshen-leiming-69-string-review",
+  "how-the-bwf-world-tour-works",
   "how-to-choose-a-badminton-racket",
   "how-to-read-badminton-reviews",
   "huayu-slayer-racket-review",

@@ -585,6 +585,12 @@
       "note": "BWF Laws explainer — no product map"
     },
     {
+      "id": "explainer-how-the-bwf-world-tour-works",
+      "slug": "how-the-bwf-world-tour-works",
+      "expectUnmapped": true,
+      "note": "BWF World Tour explainer — no product map"
+    },
+    {
       "id": "explainer-yonex-grip-sizes",
       "slug": "yonex-grip-sizes-explained",
       "expectUnmapped": true,
