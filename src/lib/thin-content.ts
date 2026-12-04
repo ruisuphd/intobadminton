@@ -24,6 +24,7 @@ export const ORIGINAL_EDITORIAL_SLUGS: readonly string[] = [
   "badminton-shuttlecock-guide",
   "badminton-string-selector",
   "beginner-racket-mistakes",
+  "how-the-bwf-world-tour-works",
   "how-to-choose-a-badminton-racket",
   "how-to-read-badminton-reviews",
   "li-ning-thunder-100-gen-2-vs-gen-1",

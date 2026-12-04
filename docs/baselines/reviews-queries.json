@@ -102,6 +102,15 @@
       "note": "BWF Laws explainer — court, scoring, service height, faults and lets"
     },
     {
+      "id": "explainer-how-the-bwf-world-tour-works",
+      "slug": "how-the-bwf-world-tour-works",
+      "expectUnmapped": true,
+      "expectCatalogHref": "/catalog/",
+      "expectMinRelatedReading": 3,
+      "expectKeepReadingShelf": true,
+      "note": "BWF World Tour explainer — tiers, points, Finals, 2027 cycle"
+    },
+    {
       "id": "explainer-badminton-string-selector",
       "slug": "badminton-string-selector",
       "expectUnmapped": true,

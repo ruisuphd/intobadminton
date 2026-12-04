@@ -1232,6 +1232,134 @@
     "relatedReviewProductId": "gosen-leiming-69-string"
   },
   {
+    "slug": "how-the-bwf-world-tour-works",
+    "updatedAt": "2026-12-04",
+    "title": "How the BWF World Tour works: tiers, points, Finals, and what changes in 2027",
+    "dek": "A club-player's map of the HSBC BWF World Tour — Super 1000 down to Super 100, published prize-money tiers, how ranking points and entries work, how players reach the World Tour Finals, and how the Tour sits beside the World Championships, Olympics, and Thomas/Uber/Sudirman Cups. Current 2026 structure first; announced 2027–2030 changes second.",
+    "verdict": "The HSBC BWF World Tour is a graded circuit of elite individual events. Higher tiers pay more and award denser World Ranking points; the season ends with a top-eight Finals race. From 2027 BWF folds Super 100 fully into a larger six-tier calendar with higher prize pools.",
+    "cta": "Not sure which racket or shoe fits your game? Try the finder quiz.",
+    "factChecks": [
+      {
+        "claim": "Current HSBC BWF World Tour: 30 tournaments across Super 1000 (4), Super 750 (6), Super 500 (9), Super 300 (11), plus the World Tour Finals; BWF Tour Super 100 sits beside the Tour and still feeds Race to Finals points.",
+        "source": "https://corporate.bwfbadminton.com/events/bwf-world-tour/"
+      },
+      {
+        "claim": "Published prize pools on BWF's World Tour page (current cycle): Finals US$3,000,000; Super 1000 US$1,450,000; Super 750 US$950,000; Super 500 US$475,000; Super 300 US$240,000.",
+        "source": "https://corporate.bwfbadminton.com/events/bwf-world-tour/"
+      },
+      {
+        "claim": "From week 17 of 2024, winner points include Grade 1 14,500; World Tour Finals 14,000; Super 1000 base 12,000 with higher bands when hosts add prize money above the Super 1000 minimum; Super 750 and below unchanged in that update.",
+        "source": "https://corporate.bwfbadminton.com/news-single/2024/02/05/more-points-on-offer-at-top-tier-tournaments"
+      },
+      {
+        "claim": "World Tour Finals invite the top eight players/pairs per discipline on the BWF World Tour Ranking (Race to Finals), with a maximum of two entries from any one Member in each event, two groups of four, then a knockout.",
+        "source": "https://system.bwfbadminton.com/documents/folder_1_81/Statutes/CHAPTER-5---TECHNICAL-REGULATIONS/Section%205.2.2%20-%20BWF%20World%20Tour%20Regulations.pdf"
+      },
+      {
+        "claim": "For 2027–2030 BWF announced a unified six-tier World Tour of 36 tournaments (Finals + five Super 1000 + five Super 750 + nine Super 500 + eight Super 300 + eight Super 100), with Super 100 fully integrated and higher prize money across tiers.",
+        "source": "https://corporate.bwfbadminton.com/news-single/2026/02/09/tournaments-hosts-revealed-for-2027-2030"
+      },
+      {
+        "claim": "2027–2030 prize money announced in February 2026: Super 1000 US$2,000,000; Super 750 US$1,100,000; Super 500 US$560,000; Super 300 US$290,000; Super 100 US$140,000 (up from US$120,000 in 2026).",
+        "source": "https://corporate.bwfbadminton.com/news-single/2026/02/09/bwf-unveils-new-competition-structure-and-enhancements"
+      },
+      {
+        "claim": "BWF's Events page lists the World Tour Finals prize pool as US$3,500,000 alongside the 2027 tier pools.",
+        "source": "https://corporate.bwfbadminton.com/events/"
+      },
+      {
+        "claim": "2027–2028 World Tour calendar: Super 1000 events run 11 days over two weekends with 48-player singles (group then knockout) and 32-pair doubles knockout; all Tour events use 3×15 scoring from 4 January 2027; LA28 Olympic qualifying window 3 May 2027–30 April 2028.",
+        "source": "https://corporate.bwfbadminton.com/news-single/2026/06/30/bwf-world-tour-calendar-2027-2028-announced"
+      }
+    ],
+    "comparison": {
+      "caption": "Current HSBC BWF World Tour and Super 100 levels (published prize pools)",
+      "columns": [
+        "Level name",
+        "Events in season",
+        "Published prize pool"
+      ],
+      "rows": [
+        {
+          "label": "Level 1 – World Tour Finals",
+          "values": [
+            "1 season finale",
+            "US$3,000,000"
+          ]
+        },
+        {
+          "label": "Level 2 – Super 1000",
+          "values": [
+            "4",
+            "US$1,450,000"
+          ]
+        },
+        {
+          "label": "Level 3 – Super 750",
+          "values": [
+            "6",
+            "US$950,000"
+          ]
+        },
+        {
+          "label": "Level 4 – Super 500",
+          "values": [
+            "9",
+            "US$475,000"
+          ]
+        },
+        {
+          "label": "Level 5 – Super 300",
+          "values": [
+            "11",
+            "US$240,000"
+          ]
+        },
+        {
+          "label": "Level 6 – BWF Tour Super 100",
+          "values": [
+            "Pathway events beside the Tour",
+            "US$120,000"
+          ]
+        }
+      ]
+    },
+    "sections": [
+      {
+        "heading": "What the World Tour is — and what it is not",
+        "body": "When you open a badminton stream and see \"Super 750\" or \"Race to Finals\" on the graphic, you are looking at the [HSBC BWF World Tour](https://corporate.bwfbadminton.com/events/bwf-world-tour/) — the Badminton World Federation's main individual circuit for men's and women's singles and the three doubles events. Players collect World Ranking points and a separate World Tour Ranking (the Race to Finals) as they move through the season. The year closes with the HSBC BWF World Tour Finals for the top eight in each discipline.\n\nThe Tour is Grade 2 in BWF's wider event tree. It is not the Olympics, not the World Championships, and not the Thomas, Uber, or Sudirman Cups. Those sit in Grade 1 as BWF Major Events on the [Events overview](https://corporate.bwfbadminton.com/events/). The Tour is where week-to-week ranking strength is built; the majors are the titles fans remember by year and host city.\n\nThis guide is written for club players and fans who want the structure behind the broadcast. Match scoring itself — rally point to 21 today, and the approved move to 3×15 from 4 January 2027 — lives in [Badminton rules explained](/review/badminton-rules-explained/). Working vocabulary for \"World Tour\", cups, and qualification races sits in the [badminton glossary](/review/badminton-glossary-terms-every-player-should-know/). Tournament shuttles and approved equipment sit in the [shuttlecock guide](/review/badminton-shuttlecock-guide/).\n\nTwo clocks matter while you read: current (2026) means the structure BWF still publishes on its World Tour and Events pages; announced for 2027 onward means the 2027–2030 cycle BWF unveiled in February 2026 and calendarised in June 2026. Regulations PDFs on the [Statutes](https://corporate.bwfbadminton.com/statutes/) page already show paired \"current\" and \"effective 1 January 2027\" versions for several Tour documents — always check the effective date on the file you open."
+      },
+      {
+        "heading": "Current (2026): tournament tiers and prize money",
+        "body": "BWF's [World Tour page](https://corporate.bwfbadminton.com/events/bwf-world-tour/) describes a circuit of 30 tournaments plus the season finale. Those 30 sit in four named Super levels:\n\n- Super 1000 (Level 2) — four events; the richest weekly stops.\n- Super 750 (Level 3) — six events.\n- Super 500 (Level 4) — nine events.\n- Super 300 (Level 5) — eleven events.\n\nBeside that core sits the BWF Tour Super 100 (Grade 2, Level 6). BWF is explicit that Super 100 is not part of the HSBC BWF World Tour itself, yet it still awards Race to Finals / World Tour Ranking points and acts as the pathway into higher Tour stops.\n\nPublished prize pools on BWF's [World Tour page](https://corporate.bwfbadminton.com/events/bwf-world-tour/) for this cycle are:\n\n- World Tour Finals — US$3,000,000\n- Super 1000 — US$1,450,000\n- Super 750 — US$950,000\n- Super 500 — US$475,000\n- Super 300 — US$240,000\n- BWF Tour Super 100 — US$120,000 (the World Tour page does not list Super 100; this is the 2026 figure BWF gave in its February 2026 announcement)\n\nTreat those figures as the published prize pools for the current cycle, not a promise that every host pays exactly that amount every week. Minimum totals are also fixed in the Tournament Sanction Policy (Statutes Section 5.3.1); hosts can go higher. How a pool is split across rounds and events is set in the prize-money distribution tables (Statutes Section 5.3.5). For a club viewer, the practical takeaway is simple: higher Super labels mean denser points and a larger published purse.\n\nGrade 1 majors, by contrast, are listed with no prize money on the Events page — status and ranking weight, not a Tour-style purse."
+      },
+      {
+        "heading": "World Ranking points by level",
+        "body": "Every graded BWF tournament (except juniors) feeds the [BWF World Ranking](https://corporate.bwfbadminton.com/statutes/) under Statutes Section 5.3.3.1. Points rise with tournament level and with how far a player or pair advances. Rankings publish weekly on Tuesdays on bwfbadminton.com. If a player has eleven or more counting results in the same event in the last 52 weeks, only the best ten count.\n\nLevel names on TV map to Grade 2 levels in the statute table:\n\n- Level 1 — World Tour Finals\n- Level 2 — Super 1000\n- Level 3 — Super 750\n- Level 4 — Super 500\n- Level 5 — Super 300\n- Level 6 — Super 100\n\nFrom week 17 of 2024, BWF raised points at the top of the tree. Its [5 February 2024 announcement](https://corporate.bwfbadminton.com/news-single/2024/02/05/more-points-on-offer-at-top-tier-tournaments) states that winners at Grade 1 (Olympics and World Championships) moved to 14,500 points, World Tour Finals winners to 14,000, and Super 1000 winners stayed on a 12,000 base unless the host added prize money above the Super 1000 minimum — then 12,700 (US$250,000–US$499,999 extra) or 13,500 (at least US$500,000 extra). That announcement also says points from Super 750 downward were unchanged in that update.\n\nFor the unchanged lower Tour tiers, the World Ranking table awards 11,000 points to a Super 750 winner, 9,200 to Super 500, 7,000 to Super 300, and 5,500 to Super 100. Full placing columns (runner-up through early rounds) live in Section 5.3.3.1 on the [Statutes](https://corporate.bwfbadminton.com/statutes/) page — prefer that PDF over any third-party reprint, and check the document's update line (BWF lists a 26 April 2026 update alongside a 1 January 2027 effective version).\n\nWorld Ranking is not the same list as the Race to Finals. World Ranking is the rolling 52-week strength list used for seeding, many entry decisions, World Championships eligibility, and Olympic qualification pathways. The World Tour Ranking / Race to Finals is the season-long Tour points race that decides Finals invitations."
+      },
+      {
+        "heading": "How entry and qualification work at a high level",
+        "body": "Players do not \"sign up like a club open\". Entries go through Member Associations under BWF's General Competition Regulations. When more players enter than the draw holds, the World Ranking (with adjusted or notional ranking rules for pairs) decides who reaches the main draw and who goes to qualifying — that M&Q principle is in the GCR qualifying section summarised on BWF's regulations set linked from the [Statutes](https://corporate.bwfbadminton.com/statutes/) page.\n\nDraw sizes for the current World Tour Regulations (Section 5.2.2) are the clearest \"what am I watching\" guide:\n\n- Super 1000 and Super 750 (Levels 2–3): 32 players/pairs in each event's main draw; no qualifying draw.\n- Super 500 and Super 300 (Levels 4–5): 32 in the main draw, including up to four qualifying places; qualifying draws of up to 32 in men's singles and 16 in the other events at a five-court venue, or 16 in every event at a four-court venue.\n- Super 100 (Level 6): 48 in men's singles (including up to eight qualifiers) and 32 in the other events (including up to four qualifiers), with the same qualifying caps as Super 500 and Super 300.\n\nHost wildcards exist under narrow conditions in the World Tour Regulations: for Levels 2–4, a host without enough high-ranked home entries may place limited wildcards in the main draw; Levels 5–6 follow the GCR wildcard rules. A wildcard who loses in the first round without winning a match earns no World Ranking points.\n\nIf a broadcast shows a \"qualifying\" day at a Super 500 or Super 300, those matches are the knockout path into the four reserved main-draw slots. At Super 1000 and Super 750 under the current regulations, the field you see in the main draw is the whole field for that event."
+      },
+      {
+        "heading": "World Tour Finals and the Race to Finals",
+        "body": "The Finals are Level 1 of the Tour — one end-of-year event, currently published with a US$3,000,000 prize pool. Only the top eight men's singles, women's singles, men's doubles, women's doubles, and mixed doubles on the BWF World Tour Ranking are invited. BWF's consumer pages call this the HSBC Race to Finals Rankings; the World Tour Regulations use \"BWF World Tour Ranking\". Same race: points collected at World Tour stops, and — importantly — at BWF Tour Super 100 events, which BWF has confirmed also count toward Finals qualification. Only a player's or pair's best 14 Tour results in the year count toward the Race, and no more than three of those can come from Super 100 events.\n\nTies on the Race list break first by who played more World Tour tournaments that year, then by who earned more Tour Ranking points from 1 July onward, then by drawing lots. No Member may place more than two players/pairs in the same Finals event. In a non-Olympic year BWF may invite the reigning World Champions (and in an Olympic year the reigning Olympic Champions) if they miss the top eight, sit inside the World Ranking top 20 on the invitation date, and still fit under the two-per-Member cap — the field still does not grow past eight.\n\nOn court, each event runs as two groups of four, then a knockout from the group winners (with a random draw into the semis that keeps the two group winners apart). That group-plus-knockout shape is why Finals weeks feel different from a normal Super 750 knockout bracket.\n\nFinals matches also pay World Ranking points under Section 5.3.3.1 — including the raised Finals scale from 2024 — but those points arrive after qualification is already decided."
+      },
+      {
+        "heading": "How the Tour relates to Worlds, Olympics, and the Cups",
+        "body": "Think of three layers:\n\n1. HSBC BWF World Tour (+ Super 100 pathway) — weekly individual ranking circuit and Finals race.\n2. BWF Major Events (Grade 1) — World Championships; Thomas Cup (men's teams); Uber Cup (women's teams); Sudirman Cup (mixed teams); plus junior and senior world events listed on the [Events](https://corporate.bwfbadminton.com/events/) page.\n3. Olympic Games — a multi-sport peak with its own qualifying regulations in Statutes Section 5.4.1.\n\nWorld Ranking connects the layers. Strong Tour results raise the rolling ranking that seeds draws, fills many main draws, and feeds qualification frameworks for the World Championships and Olympics. Team Cups use a different points logic for individual ranking credit (team-match calculations in Section 5.3.3.1) and are about Member versus Member, not the Race to Finals.\n\nFor LA28, BWF's June 2026 World Tour calendar note states the Olympic qualifying window runs 3 May 2027 to 30 April 2028. Detail for who qualifies sits in the Olympic qualifying regulations on the Statutes page — not in the World Tour Regulations alone.\n\nIf you are following a Cup week, you are not watching a Super tournament with a different logo. You are watching Grade 1. If you are following All England or Indonesia Open week, you are on the Tour."
+      },
+      {
+        "heading": "Announced for 2027 onward: the new Tour cycle",
+        "body": "On 9 February 2026, BWF published [\"BWF Unveils New Competition Structure and Enhancements\"](https://corporate.bwfbadminton.com/news-single/2026/02/09/bwf-unveils-new-competition-structure-and-enhancements) and confirmed hosts for a revamped 2027–2030 World Tour. The headline structure is a unified six-tier, 36-tournament Tour with Super 100 fully integrated for the first time:\n\n- World Tour Finals\n- five Super 1000\n- five Super 750\n- nine Super 500\n- eight Super 300\n- eight Super 100\n\nPrize money rises across tiers in that announcement:\n\n- World Tour Finals — US$3,500,000 (listed on BWF's Events page)\n- Super 1000 — US$2,000,000\n- Super 750 — US$1,100,000\n- Super 500 — US$560,000\n- Super 300 — US$290,000\n- Super 100 — US$140,000\n\n(The announcement also printed \"up from\" figures for 2026: US$500,000 for Super 500 and US$250,000 for Super 300, against US$475,000 and US$240,000 on the World Tour page. This guide quotes the World Tour page for current pools. BWF's [Events](https://corporate.bwfbadminton.com/events/) page already lists the 2027 pools above, including US$3,500,000 for the Finals.)\n\nSuper 1000 format changes are part of the same package: an 11-day window across two weekends; singles with 48 entries using group play then knockout; doubles as a 32-draw knockout; full broadcast production across a two-court LED setup.\n\nOn 30 June 2026, BWF's World Tour site published the [2027–2028 calendar announcement](https://corporate.bwfbadminton.com/news-single/2026/06/30/bwf-world-tour-calendar-2027-2028-announced): a year-round January–December circuit described as 35 tournaments from Super 1000 to Super 100 plus the Finals (matching the 36-event package), with a note that additional Super 100s may be added later. That release also states every 2027–2028 Tour tournament will use the new 3×15 scoring system from Monday 4 January 2027 — the same Laws change covered in [Badminton rules explained](/review/badminton-rules-explained/).\n\nMajors move too under the February plan: World Championships from 2027 add a group stage before knockouts; Sudirman Cup Finals expand to 24 teams from 2027; Thomas & Uber Cup Finals expand to 24 teams from 2028. Host cities for those majors were still to be confirmed separately when the June calendar note ran.\n\nUntil 31 December 2026, the current 30-event Tour shape and published pools above are what you are watching. From the 2027 calendar onward, use the new tier counts, Super 1000 format, and announced prize figures — and re-check the Statutes PDFs marked effective 1 January 2027 for draw and ranking fine print."
+      },
+      {
+        "heading": "How to watch a Tour week with this map",
+        "body": "1. Read the Super label first — it tells you the published purse band and the density of World Ranking points on offer.\n2. Check whether the stop is Super 1000/750 (main-draw only under current rules) or Super 500/300/100 (qualifying possible).\n3. Separate World Ranking (rolling strength, seeding, majors pathways) from Race to Finals (season race to the top-eight Finals).\n4. On Finals week, expect groups of four, then knockout — and a hard two-per-Member cap.\n5. On Cup or Worlds weeks, you have left the weekly Tour frame and entered Grade 1.\n6. From 2027, expect five Super 1000 festivals, integrated Super 100 stops, 3×15 scoring, and the larger prize bands BWF has already announced.\n\nPrimary sources for this article: [BWF World Tour overview](https://corporate.bwfbadminton.com/events/bwf-world-tour/), [BWF Events structure and 2027 prize pools](https://corporate.bwfbadminton.com/events/), [BWF Statutes](https://corporate.bwfbadminton.com/statutes/) (World Tour Regulations 5.2.2, Tournament Sanction Policy 5.3.1, World Ranking System 5.3.3.1), [More Points on Offer at Top-Tier Tournaments (5 Feb 2024)](https://corporate.bwfbadminton.com/news-single/2024/02/05/more-points-on-offer-at-top-tier-tournaments), [BWF Unveils New Competition Structure (9 Feb 2026)](https://corporate.bwfbadminton.com/news-single/2026/02/09/bwf-unveils-new-competition-structure-and-enhancements), [Tournament Hosts 2027–2030 (9 Feb 2026)](https://corporate.bwfbadminton.com/news-single/2026/02/09/tournaments-hosts-revealed-for-2027-2030), and [World Tour Calendar 2027–2028 (30 Jun 2026)](https://corporate.bwfbadminton.com/news-single/2026/06/30/bwf-world-tour-calendar-2027-2028-announced)."
+      }
+    ]
+  },
+  {
     "slug": "how-to-choose-a-badminton-racket",
     "updatedAt": "2026-08-14",
     "title": "How to choose a badminton racket: a buyer's guide for beginners and intermediates",
