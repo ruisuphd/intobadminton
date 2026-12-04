@@ -6,9 +6,12 @@ import { articlesByDateDesc, blogArticles } from "@/lib/blog";
 import type { SiteLocale } from "@/lib/locale";
 import { companyInfo, organizationJsonLd } from "@/lib/company";
 import { relatedReadingForPath } from "@/lib/related-content";
+import { toReviewIndexItem } from "@/lib/review-hub-filters";
 
 export function ReviewsIndex({ locale }: { locale: SiteLocale }) {
-  const articles = articlesByDateDesc(blogArticles[locale]);
+  const articles = articlesByDateDesc(blogArticles[locale]).map(
+    toReviewIndexItem
+  );
   const related = relatedReadingForPath("/review/");
 
   const jsonLd = {

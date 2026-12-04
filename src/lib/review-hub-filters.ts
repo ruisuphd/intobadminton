@@ -9,14 +9,24 @@ export type ReviewEquipmentFilter =
   | "string"
   | "other";
 
-export function reviewHubKind(slug: string): ReviewHubFilter {
+/** Fields the reviews index actually renders/filters — not full article bodies. */
+export type ReviewIndexItem = {
+  slug: BlogArticle["slug"];
+  title: string;
+  updatedAt: string;
+  dek: string;
+  kind: Exclude<ReviewHubFilter, "all">;
+  equipment: Exclude<ReviewEquipmentFilter, "all">;
+};
+
+export function reviewHubKind(slug: string): Exclude<ReviewHubFilter, "all"> {
   return reviewProductIdForBlog(slug) ? "catalog" : "guides";
 }
 
 export function reviewEquipmentType(
   slug: string,
   title: string
-): ReviewEquipmentFilter {
+): Exclude<ReviewEquipmentFilter, "all"> {
   const s = slug.toLowerCase();
   const t = title.toLowerCase();
   if (s.includes("shoe") || t.includes("shoe") || t.includes("footwear")) {
@@ -65,22 +75,33 @@ export function reviewEquipmentType(
   return "other";
 }
 
+export function toReviewIndexItem(article: BlogArticle): ReviewIndexItem {
+  return {
+    slug: article.slug,
+    title: article.title,
+    updatedAt: article.updatedAt,
+    dek: article.dek,
+    kind: reviewHubKind(article.slug),
+    equipment: reviewEquipmentType(article.slug, article.title),
+  };
+}
+
 export function filterReviewArticles(
-  articles: BlogArticle[],
+  articles: ReviewIndexItem[],
   options: {
     query: string;
     kind: ReviewHubFilter;
     equipment: ReviewEquipmentFilter;
   }
-): BlogArticle[] {
+): ReviewIndexItem[] {
   const q = options.query.trim().toLowerCase();
   return articles.filter((article) => {
-    if (options.kind !== "all" && reviewHubKind(article.slug) !== options.kind) {
+    if (options.kind !== "all" && article.kind !== options.kind) {
       return false;
     }
     if (
       options.equipment !== "all" &&
-      reviewEquipmentType(article.slug, article.title) !== options.equipment
+      article.equipment !== options.equipment
     ) {
       return false;
     }
