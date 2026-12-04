@@ -2,6 +2,9 @@
   "name": "intobadminton",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "dev": "next dev",
     "prebuild": "node scripts/generate-product-images.mjs && node scripts/generate-product-display-names.mjs && node scripts/generate-catalog-stats.mjs && node scripts/generate-home-featured.mjs",
