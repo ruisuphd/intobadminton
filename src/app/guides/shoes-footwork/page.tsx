@@ -191,6 +191,13 @@ export default function ShoesGuide() {
 
         <p className="text-[var(--color-muted)] leading-relaxed">
           Related reading:{" "}
+          <Link
+            href="/review/badminton-footwork-fundamentals-and-drills/"
+            className="text-[var(--color-accent)] underline"
+          >
+            badminton footwork fundamentals and drills
+          </Link>
+          ,{" "}
           <Link href="/best/shoes/" className="text-[var(--color-accent)] underline">
             best badminton shoes
           </Link>

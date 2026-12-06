@@ -573,6 +573,12 @@
       "note": "Kids equipment explainer — no product map"
     },
     {
+      "id": "explainer-badminton-footwork-fundamentals",
+      "slug": "badminton-footwork-fundamentals-and-drills",
+      "expectUnmapped": true,
+      "note": "Footwork coaching explainer — no product map"
+    },
+    {
       "id": "explainer-badminton-glossary",
       "slug": "badminton-glossary-terms-every-player-should-know",
       "expectUnmapped": true,

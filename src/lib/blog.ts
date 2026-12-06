@@ -8,6 +8,7 @@ export const blogSlugs = [
   "babolat-satelite-blast-racket-review",
   "badminton-bag-loadout",
   "badminton-equipment-for-kids",
+  "badminton-footwork-fundamentals-and-drills",
   "badminton-glossary-terms-every-player-should-know",
   "badminton-rules-explained",
   "badminton-shoe-buying-guide-and-replacement",
