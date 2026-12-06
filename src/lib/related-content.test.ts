@@ -87,7 +87,33 @@ describe("relatedReadingForPath", () => {
 
   it("maps depreciation explainer to freshness cluster", () => {
     const items = relatedReadingForReviewSlug("used-racket-depreciation");
-    expect(items.some((i) => i.href === "/data/")).toBe(true);
+    expect(items.some((i) => i.href === "/guides/equipment-authenticity/")).toBe(
+      true
+    );
+  });
+
+  it("prepends path extras for racket-balance guide", () => {
+    const items = relatedReadingForPath("/guides/racket-balance/");
+    expect(
+      items.some((i) => i.href === "/review/racket-balance-vs-swing-speed/")
+    ).toBe(true);
+    expect(
+      items.some((i) => i.href === "/review/yonex-arcsaber-7-pro-review/")
+    ).toBe(true);
+  });
+
+  it("links doubles roles guide to Thunder generation comparison", () => {
+    const items = relatedReadingForPath("/guides/doubles-roles/");
+    expect(
+      items.some((i) => i.href === "/review/li-ning-thunder-100-gen-2-vs-gen-1/")
+    ).toBe(true);
+  });
+
+  it("links Nanoflare reviews to each other via slug extras", () => {
+    const items = relatedReadingForReviewSlug("yonex-nanoflare-700-review");
+    expect(
+      items.some((i) => i.href === "/review/yonex-nanoflare-1000z-review/")
+    ).toBe(true);
   });
 });
 

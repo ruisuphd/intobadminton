@@ -252,6 +252,21 @@ const CLUSTER_ITEMS: Record<string, RelatedReadingItem[]> = {
       title: "Equipment authenticity guide",
       summary: "Serial numbers, packaging tells, and safe buying channels.",
     },
+    {
+      href: "/review/used-racket-depreciation/",
+      title: "Used racket depreciation",
+      summary: "How age, condition, and model generation affect resale value.",
+    },
+    {
+      href: "/review/how-to-choose-a-badminton-racket/",
+      title: "How to choose a badminton racket",
+      summary: "Balance, flex, and weight decisions before you buy a frame.",
+    },
+    {
+      href: "/review/how-to-read-badminton-reviews/",
+      title: "How to read badminton reviews",
+      summary: "Separate measured specs from marketing language in racket write-ups.",
+    },
   ],
   budget: [
     {
@@ -474,9 +489,227 @@ const QUIZ_CATEGORY_CLUSTER: Record<string, string> = {
   accessory: "compare",
 };
 
+/**
+ * Path-specific related cards prepended ahead of the cluster shelf.
+ * Keeps topical inbound links to otherwise hard-to-reach editorials without
+ * rewriting every guide page by hand.
+ */
+const PATH_RELATED_EXTRAS: Record<string, RelatedReadingItem[]> = {
+  "/guides/racket-balance/": [
+    {
+      href: "/review/racket-balance-vs-swing-speed/",
+      title: "Racket balance vs swing speed",
+      summary: "How head weight and swing timing trade off in real rallies.",
+    },
+    {
+      href: "/review/yonex-arcsaber-7-pro-review/",
+      title: "Yonex Arcsaber 7 Pro review",
+      summary: "Even-balance control frame that sits in the middle of the flex bands.",
+    },
+  ],
+  "/guides/season-refresh/": [
+    {
+      href: "/review/used-racket-depreciation/",
+      title: "Used racket depreciation",
+      summary: "When a frame is still worth restringing versus replacing.",
+    },
+  ],
+  "/guides/string-tension/": [
+    {
+      href: "/review/badminton-string-selector/",
+      title: "Badminton string selector",
+      summary: "Match gauge and tension window to your level and arm comfort.",
+    },
+  ],
+  "/guides/shoes-footwork/": [
+    {
+      href: "/review/badminton-shoe-fit-stability/",
+      title: "Shoe fit and stability",
+      summary: "Width, heel lock, and lateral support checks before you buy.",
+    },
+  ],
+  "/guides/doubles-roles/": [
+    {
+      href: "/review/victor-drivex-12-vs-astrox-88d-pro/",
+      title: "DriveX 12 vs Astrox 88D Pro",
+      summary: "Even-balance drive frame versus head-heavy doubles attacker.",
+    },
+    {
+      href: "/review/li-ning-thunder-100-gen-2-vs-gen-1/",
+      title: "Li-Ning Thunder 100 Gen 2 vs Gen 1",
+      summary: "Attack-frame generation changes for rear-court doubles roles.",
+    },
+  ],
+  "/compare-guides/yonex-astrox-vs-nanoflare/": [
+    {
+      href: "/review/yonex-nanoflare-1000z-review/",
+      title: "Yonex Nanoflare 1000Z review",
+      summary: "Flagship speed-frame notes for the Nanoflare side of the choice.",
+    },
+    {
+      href: "/review/yonex-astrox-88d-pro-vs-88s-pro-2024/",
+      title: "Astrox 88D Pro vs 88S Pro",
+      summary: "Doubles attack versus steeper rear-court Astrox roles.",
+    },
+  ],
+  "/compare-guides/yonex-victor-li-ning/": [
+    {
+      href: "/review/li-ning-thunder-100-gen-2-vs-gen-1/",
+      title: "Li-Ning Thunder 100 Gen 2 vs Gen 1",
+      summary: "What changed between generations on this Li-Ning attack frame.",
+    },
+    {
+      href: "/review/victor-drivex-12-vs-astrox-88d-pro/",
+      title: "DriveX 12 vs Astrox 88D Pro",
+      summary: "Victor all-rounder against Yonex's doubles attack staple.",
+    },
+  ],
+  "/best/shoes/": [
+    {
+      href: "/review/yonex-aerus-z2-shoes-review/",
+      title: "Yonex Aerus Z2 review",
+      summary: "Lightweight speed shoe notes for quick court movement.",
+    },
+    {
+      href: "/review/yonex-comfort-z3-shoes-review/",
+      title: "Yonex Comfort Z3 review",
+      summary: "Cushion-first court shoe for longer sessions.",
+    },
+  ],
+  "/best/all-round-rackets/": [
+    {
+      href: "/review/yonex-arcsaber-7-pro-review/",
+      title: "Yonex Arcsaber 7 Pro review",
+      summary: "Even-balance control frame for players who cover every zone.",
+    },
+    {
+      href: "/review/how-to-choose-a-badminton-racket/",
+      title: "How to choose a badminton racket",
+      summary: "Balance, flex, and weight checklist before you shortlist.",
+    },
+  ],
+  "/best/beginner-rackets/": [
+    {
+      href: "/review/beginner-racket-mistakes/",
+      title: "Beginner racket mistakes",
+      summary: "Common first-racket traps and what to buy instead.",
+    },
+  ],
+  "/guides/equipment-authenticity/": [
+    {
+      href: "/review/used-racket-depreciation/",
+      title: "Used racket depreciation",
+      summary: "Second-hand pricing context before you trust a bargain listing.",
+    },
+  ],
+};
+
+/** Review-slug extras for pages that affinity shelves alone do not cover. */
+const REVIEW_SLUG_RELATED_EXTRAS: Record<string, RelatedReadingItem[]> = {
+  "yonex-nanoflare-700-review": [
+    {
+      href: "/review/yonex-nanoflare-1000z-review/",
+      title: "Yonex Nanoflare 1000Z review",
+      summary: "The higher Nanoflare flagship for comparison.",
+    },
+  ],
+  "yonex-nanoflare-1000z-review": [
+    {
+      href: "/review/yonex-nanoflare-700-review/",
+      title: "Yonex Nanoflare 700 review",
+      summary: "The more accessible Nanoflare speed option.",
+    },
+  ],
+  "yonex-aerus-z2-shoes-review": [
+    {
+      href: "/review/yonex-comfort-z3-shoes-review/",
+      title: "Yonex Comfort Z3 review",
+      summary: "Cushion-oriented alternative in the same Yonex shoe line-up.",
+    },
+  ],
+  "yonex-comfort-z3-shoes-review": [
+    {
+      href: "/review/yonex-aerus-z2-shoes-review/",
+      title: "Yonex Aerus Z2 review",
+      summary: "Lighter speed-oriented alternative to Comfort Z3.",
+    },
+  ],
+  "yonex-arcsaber-7-pro-review": [
+    {
+      href: "/review/how-to-choose-a-badminton-racket/",
+      title: "How to choose a badminton racket",
+      summary: "Where an even-balance Arcsaber sits in the buying decision.",
+    },
+  ],
+  "yonex-astrox-88d-pro-vs-88s-pro-2024": [
+    {
+      href: "/review/victor-drivex-12-vs-astrox-88d-pro/",
+      title: "DriveX 12 vs Astrox 88D Pro",
+      summary: "Victor alternative when you are weighing the 88D Pro role.",
+    },
+  ],
+  "li-ning-thunder-100-gen-2-vs-gen-1": [
+    {
+      href: "/review/how-to-choose-a-badminton-racket/",
+      title: "How to choose a badminton racket",
+      summary: "Buying checklist after you compare Thunder generations.",
+    },
+  ],
+  "how-to-choose-a-badminton-racket": [
+    {
+      href: "/review/yonex-arcsaber-7-pro-review/",
+      title: "Yonex Arcsaber 7 Pro review",
+      summary: "Even-balance example when you want control over raw smash weight.",
+    },
+    {
+      href: "/review/li-ning-thunder-100-gen-2-vs-gen-1/",
+      title: "Li-Ning Thunder 100 Gen 2 vs Gen 1",
+      summary: "Attack-frame generation comparison after you settle on a power bias.",
+    },
+  ],
+  "victor-drivex-12-vs-astrox-88d-pro": [
+    {
+      href: "/review/yonex-astrox-88d-pro-vs-88s-pro-2024/",
+      title: "Astrox 88D Pro vs 88S Pro",
+      summary: "Stay inside the Astrox doubles pair if DriveX is not the fit.",
+    },
+  ],
+  "used-racket-depreciation": [
+    {
+      href: "/guides/equipment-authenticity/",
+      title: "Equipment authenticity guide",
+      summary: "Verify a second-hand frame before you pay for age and wear.",
+    },
+  ],
+  "racket-balance-vs-swing-speed": [
+    {
+      href: "/guides/racket-balance/",
+      title: "Racket balance and flex",
+      summary: "Balance-point bands and how they show up in stroke timing.",
+    },
+  ],
+};
+
 function normalizePath(path: string): string {
   if (!path.startsWith("/")) return `/${path}`;
   return path.endsWith("/") ? path : `${path}/`;
+}
+
+function mergeRelatedItems(
+  primary: RelatedReadingItem[],
+  secondary: RelatedReadingItem[],
+  excludeHref: string,
+  limit: number
+): RelatedReadingItem[] {
+  const seen = new Set<string>();
+  const merged: RelatedReadingItem[] = [];
+  for (const item of [...primary, ...secondary]) {
+    if (item.href === excludeHref || seen.has(item.href)) continue;
+    seen.add(item.href);
+    merged.push(item);
+    if (merged.length >= limit) break;
+  }
+  return merged;
 }
 
 /**
@@ -498,10 +731,11 @@ export function relatedReadingForPath(
     clusterKey = "brands";
   }
 
-  if (!clusterKey) return [];
+  const extras = PATH_RELATED_EXTRAS[normalized] ?? [];
+  const items = clusterKey ? (CLUSTER_ITEMS[clusterKey] ?? []) : [];
+  if (extras.length === 0 && items.length === 0) return [];
 
-  const items = CLUSTER_ITEMS[clusterKey] ?? [];
-  return items.filter((item) => item.href !== normalized).slice(0, limit);
+  return mergeRelatedItems(extras, items, normalized, limit);
 }
 
 const REVIEW_CLUSTER_PATTERNS: { pattern: RegExp; cluster: string }[] = [
@@ -540,7 +774,8 @@ const REVIEW_CLUSTER_PATTERNS: { pattern: RegExp; cluster: string }[] = [
     cluster: "authenticity",
   },
   {
-    pattern: /\b(racket|astrox|nanoflare|arcsaber|halbertec|axforce|drivex|thruster|bladex|shaft-hardness|yuanshi)\b/i,
+    pattern:
+      /\b(racket|astrox|nanoflare|arcsaber|halbertec|axforce|drivex|thruster|bladex|thunder|shaft-hardness|yuanshi)\b/i,
     cluster: "all-round-rackets",
   },
 ];
@@ -594,11 +829,23 @@ export function relatedReadingForReviewSlug(
   limit = 3
 ): RelatedReadingItem[] {
   const reviewPath = normalizePath(`/review/${slug}`);
+  const extras = REVIEW_SLUG_RELATED_EXTRAS[slug] ?? [];
+
   for (const { pattern, cluster } of REVIEW_CLUSTER_PATTERNS) {
     if (!pattern.test(slug)) continue;
     const items = CLUSTER_ITEMS[cluster] ?? [];
-    const filtered = items.filter((item) => item.href !== reviewPath);
-    if (filtered.length > 0) return filtered.slice(0, limit);
+    const merged = mergeRelatedItems(extras, items, reviewPath, limit);
+    if (merged.length >= limit) return merged;
+    const fallback = relatedReadingForPath(
+      "/compare-guides/yonex-astrox-vs-nanoflare/",
+      limit
+    );
+    return mergeRelatedItems(merged, fallback, reviewPath, limit);
   }
-  return relatedReadingForPath("/compare-guides/yonex-astrox-vs-nanoflare/", limit);
+
+  const fallback = relatedReadingForPath(
+    "/compare-guides/yonex-astrox-vs-nanoflare/",
+    limit
+  );
+  return mergeRelatedItems(extras, fallback, reviewPath, limit);
 }

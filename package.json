@@ -83,7 +83,8 @@
     "lint:all-baselines": "node scripts/all-baselines.mjs",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "audit:internal-links": "node scripts/count-internal-editorial-links.mjs --focus"
   },
   "dependencies": {
     "next": "16.4.6",
