@@ -24,6 +24,27 @@ describe("allowed-article-urls", () => {
         "https://corporate.bwfbadminton.com/news-single/2018/05/19/bwf-keeps-3x21-scoring-system-2"
       )
     ).toBe(true);
+    expect(
+      isAllowedArticleUrl(
+        "https://shuttletime.bwfbadminton.com/wp-content/uploads/2023/09/1.-BWF-ST-SBP_Teachers-Manual_ENG_DIGITAL.pdf"
+      )
+    ).toBe(true);
+  });
+
+  it("allows Badminton England coaching PDFs and PubMed/PMC papers", () => {
+    expect(
+      isAllowedArticleUrl(
+        "https://images.gc.badmintonenglandservices.co.uk/448110e0-7aaf-11f0-9c36-1577a1c24d46.pdf"
+      )
+    ).toBe(true);
+    expect(
+      isAllowedArticleUrl("https://pubmed.ncbi.nlm.nih.gov/36395192/")
+    ).toBe(true);
+    expect(
+      isAllowedArticleUrl(
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9671355/"
+      )
+    ).toBe(true);
   });
 
   it("allows manufacturer hosts used for speed-rating citations", () => {

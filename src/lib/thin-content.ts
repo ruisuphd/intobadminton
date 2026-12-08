@@ -18,6 +18,7 @@ export const REVIEW_INDEX_MIN_BODY_WORDS = 800;
 export const ORIGINAL_EDITORIAL_SLUGS: readonly string[] = [
   "badminton-bag-loadout",
   "badminton-equipment-for-kids",
+  "badminton-footwork-fundamentals-and-drills",
   "badminton-glossary-terms-every-player-should-know",
   "badminton-rules-explained",
   "badminton-shoe-fit-stability",

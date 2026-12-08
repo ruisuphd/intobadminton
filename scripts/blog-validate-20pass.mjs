@@ -34,7 +34,7 @@ function auditPass(articles, slugs) {
     {
       const urls = blob.match(/https?:\/\/[^\s"'<>)\]]+/gi) ?? [];
       const allowed =
-        /^https:\/\/(corporate\.bwfbadminton\.com|system\.bwfbadminton\.com|extranet\.bwf\.sport|bwfbadminton\.com|www\.yonex\.com|us\.yonex\.com|yonex\.com|www\.victorsport\.com|victorsport\.com|ca\.victorsport\.com)(\/|$)/i;
+        /^https:\/\/(corporate\.bwfbadminton\.com|system\.bwfbadminton\.com|extranet\.bwf\.sport|shuttletime\.bwfbadminton\.com|bwfbadminton\.com|images\.gc\.badmintonenglandservices\.co\.uk|pubmed\.ncbi\.nlm\.nih\.gov|www\.ncbi\.nlm\.nih\.gov|www\.yonex\.com|us\.yonex\.com|yonex\.com|www\.victorsport\.com|victorsport\.com|ca\.victorsport\.com)(\/|$)/i;
       const bad = urls.filter((url) => !allowed.test(url));
       if (bad.length) issues.push(`${a.slug}: URL in content (${bad[0]})`);
     }

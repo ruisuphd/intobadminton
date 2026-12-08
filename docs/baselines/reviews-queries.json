@@ -111,6 +111,15 @@
       "note": "BWF World Tour explainer — tiers, points, Finals, 2027 cycle"
     },
     {
+      "id": "explainer-badminton-footwork-fundamentals",
+      "slug": "badminton-footwork-fundamentals-and-drills",
+      "expectUnmapped": true,
+      "expectCatalogHref": "/catalog/",
+      "expectMinRelatedReading": 3,
+      "expectKeepReadingShelf": true,
+      "note": "Footwork explainer — split step, movement patterns, recovery, drills"
+    },
+    {
       "id": "explainer-badminton-string-selector",
       "slug": "badminton-string-selector",
       "expectUnmapped": true,
