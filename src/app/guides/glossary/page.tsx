@@ -108,15 +108,9 @@ const TERMS: Term[] = [
     term: "Weight class (U)",
     category: "Racket",
     definition:
-      "How heavy the racket is, on Yonex's lettered scale. 3U is roughly 85–89g, 4U is 80–84g, 5U is 75–79g, 6U is 70–74g. The U number goes up as the racket gets lighter — easy to confuse the first time. Most adult players land in 4U; players who want maximum smash mass with conditioned shoulders move to 3U; smaller players or anyone with shoulder caution move to 5U.",
+      "How heavy the racket is, on Yonex's lettered scale. 3U is roughly 85–89g, 4U is 80–84g, 5U is 75–79g, 6U is 70–74g. The U number goes up as the racket gets lighter — easy to confuse the first time. Most adult players land in 4U; players who want maximum smash mass with conditioned shoulders move to 3U; smaller players or anyone with shoulder caution move to 5U. F (flyweight) is lighter than 6U, usually junior-specific.",
     example: "A Yonex Astrox 88S Pro 4U weighs about 84g unstrung.",
     relatedHref: { label: "Best beginner rackets", href: "/best/beginner-rackets/" },
-  },
-  {
-    id: "flyweight",
-    term: "Flyweight (F)",
-    category: "Racket",
-    definition: "Flyweight, lighter than 6U, usually junior-specific.",
   },
   {
     id: "balance-point",
@@ -174,31 +168,11 @@ const TERMS: Term[] = [
       "Yonex sizes G2 (largest) through G6 (smallest); Victor and Li-Ning use overlapping conventions. Most amateurs play G5 — anything larger restricts wrist movement, anything smaller can encourage over-gripping.",
   },
   {
-    id: "frame",
-    term: "Racket frame",
-    category: "Racket",
-    definition: "The head ring of the racket.",
-  },
-  {
     id: "t-throat",
     term: "T-throat",
     category: "Racket",
     definition:
-      "Where the shaft meets the frame, shaped like a sideways T. Holds the highest stress in a smash motion, so manufacturers use the T-throat to advertise their newest reinforcement tech (Yonex Hyper-Slim, Victor Hard-Cored, etc.).",
-  },
-  {
-    id: "t-joint",
-    term: "T-joint",
-    category: "Racket",
-    definition:
-      "Where the shaft meets the frame; modern rackets often use built-in T-joints for stiffness.",
-  },
-  {
-    id: "grommets",
-    term: "Grommets",
-    category: "Racket",
-    definition:
-      "The plastic eyelets through which strings thread — replaceable when worn.",
+      "Where the shaft meets the frame, shaped like a sideways T. Holds the highest stress in a smash motion, so manufacturers use the T-throat to advertise their newest reinforcement tech (Yonex Hyper-Slim, Victor Hard-Cored, etc.). The frame itself is the head ring of the racket; modern rackets often use built-in T-joints for stiffness at this join. Grommets are the plastic eyelets through which strings thread — replaceable when worn.",
   },
   {
     id: "rotational-generator",
@@ -253,42 +227,14 @@ const TERMS: Term[] = [
     term: "Tension loss",
     category: "Strings",
     definition:
-      "Strings lose 5–10% tension in the first 24 hours and another 10–20% over the next several weeks. Restring before the bed loses 30% — well before the string visibly breaks.",
-  },
-  {
-    id: "pre-stretch",
-    term: "Pre-stretch",
-    category: "Strings",
-    definition:
-      "A stringer technique to reduce post-stringing tension drop.",
-  },
-  {
-    id: "stencil",
-    term: "Stencil",
-    category: "Strings",
-    definition:
-      "Applied logo on the string after stringing for tournament identification.",
+      "Strings lose 5–10% tension in the first 24 hours and another 10–20% over the next several weeks. Restring before the bed loses 30% — well before the string visibly breaks. Pre-stretch is a stringer technique to reduce post-stringing tension drop. Restring trampoline is the soft repulsion feel of a fresh stringbed; it degrades over weeks even if the string has not broken. A stencil is the applied logo on the string after stringing for tournament identification.",
   },
   {
     id: "hybrid-string",
     term: "Hybrid string",
     category: "Strings",
     definition:
-      "Different strings for the mains (vertical) and crosses (horizontal) — typically a thin power string in the mains and a textured control string in the crosses. Yonex Aerobite is the canonical example.",
-  },
-  {
-    id: "common-strings",
-    term: "BG65, BG80, EXBOLT 63, Aerobite, L69",
-    category: "Strings",
-    definition:
-      "Common Yonex and Li-Ning strings, ranked by feel from soft / forgiving (BG65) to crisp / tour-tier (EXBOLT 63). Includes BG80, BG80 Power, Aerobite, and L69.",
-  },
-  {
-    id: "restring-trampoline",
-    term: "Restring trampoline",
-    category: "Strings",
-    definition:
-      "The soft repulsion feel of a fresh stringbed; degrades over weeks even if the string has not broken.",
+      "Different strings for the mains (vertical) and crosses (horizontal) — typically a thin power string in the mains and a textured control string in the crosses. Yonex Aerobite is the canonical example. Common Yonex and Li-Ning strings ranked by feel from soft / forgiving (BG65) to crisp / tour-tier (EXBOLT 63) also include BG80, BG80 Power, and L69.",
   },
 
   // Shoes
@@ -318,25 +264,11 @@ const TERMS: Term[] = [
     term: "Fit width (regular vs wide)",
     category: "Shoes",
     definition:
-      "How wide the shoe last is across the forefoot. Yonex Power Cushion 65 Z Wide adds 5–8mm of forefoot width over the regular last — a meaningful difference for South Asian, European, and many male feet.",
+      "How wide the shoe last is across the forefoot. Yonex Power Cushion 65 Z Wide adds 5–8mm of forefoot width over the regular last — a meaningful difference for South Asian, European, and many male feet. The last is the foot mould used to shape the shoe; Asian lasts (Victor, Mizuno) tend to be narrower than European/US lasts, and 'wide' is measured against a brand's own regular fit, not absolutely. Toe drag protection is the reinforced toe area for players whose front foot drags during lunges.",
     relatedHref: {
       label: "Shoes for wide feet",
       href: "/guides/wide-feet-badminton-shoes/",
     },
-  },
-  {
-    id: "toe-drag",
-    term: "Toe drag protection",
-    category: "Shoes",
-    definition:
-      "Reinforced toe area on shoes for players whose front foot drags during lunges. Extends outsole life when your lunge habit eats the toe first.",
-  },
-  {
-    id: "shoe-last",
-    term: "Shoe last",
-    category: "Shoes",
-    definition:
-      "The foot mould used to shape the shoe; Asian lasts (Victor, Mizuno) tend to be narrower than European/US lasts. 'Wide' is measured against a brand's own regular fit, not absolutely.",
   },
 
   // Brand-specific

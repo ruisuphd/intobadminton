@@ -310,7 +310,25 @@
     "sections": [
       {
         "heading": "What this glossary covers",
-        "body": "This page is the play, rules, and tactics glossary for club players — strokes, court zones, scoring language, BWF event names, and the forum shorthand you meet when reading match chat or review threads.\n\nEquipment language lives on a separate page. Weight class (3U/4U/5U), balance point, shaft flex, string gauge and tension, shoe compounds, and brand line names are defined in the [badminton equipment glossary](/guides/glossary/). Use that page when a product card or stringer quote mentions a spec. Use this page when a rally, law, or broadcast graphic needs translating.\n\nBoth pages stay published and cross-linked on purpose: one home for equipment terms, one home for on-court and competition terms, so each intent has a clear primary URL."
+        "body": "This page is the play, rules, and tactics glossary for club players — strokes, court zones, scoring language, BWF event names, and the forum shorthand you meet when reading match chat or review threads.\n\nEquipment language lives on a separate page. Weight class (3U/4U/5U), balance point, shaft flex, string gauge and tension, shoe compounds, and brand line names are defined in the [badminton equipment glossary](/guides/glossary/). Use that page when a product card or stringer quote mentions a spec. Use this page when a rally, law, or broadcast graphic needs translating.\n\nBoth pages stay published and cross-linked on purpose: one home for equipment terms, one home for on-court and competition terms, so each intent has a clear primary URL.",
+        "glossaryLinks": [
+          {
+            "term": "Clear",
+            "id": "clear"
+          },
+          {
+            "term": "Smash",
+            "id": "smash"
+          },
+          {
+            "term": "Drive",
+            "id": "drive"
+          },
+          {
+            "term": "Head-heavy",
+            "id": "head-heavy"
+          }
+        ]
       },
       {
         "heading": "Stroke and tactical terms",
