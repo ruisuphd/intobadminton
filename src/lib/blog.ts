@@ -10,6 +10,7 @@ export const blogSlugs = [
   "badminton-equipment-for-kids",
   "badminton-footwork-fundamentals-and-drills",
   "badminton-glossary-terms-every-player-should-know",
+  "badminton-overgrip-vs-replacement-grip",
   "badminton-rules-explained",
   "badminton-shoe-buying-guide-and-replacement",
   "badminton-shoe-fit-stability",

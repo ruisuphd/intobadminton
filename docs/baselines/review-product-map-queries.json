@@ -603,6 +603,12 @@
       "note": "Grip sizing explainer — no product map"
     },
     {
+      "id": "explainer-badminton-overgrip-vs-replacement-grip",
+      "slug": "badminton-overgrip-vs-replacement-grip",
+      "expectUnmapped": true,
+      "note": "Grip materials explainer — no product map"
+    },
+    {
       "id": "explainer-stringing-hole-patterns",
       "slug": "racket-stringing-hole-patterns-explained",
       "expectUnmapped": true,

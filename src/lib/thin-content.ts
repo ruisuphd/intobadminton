@@ -20,6 +20,7 @@ export const ORIGINAL_EDITORIAL_SLUGS: readonly string[] = [
   "badminton-equipment-for-kids",
   "badminton-footwork-fundamentals-and-drills",
   "badminton-glossary-terms-every-player-should-know",
+  "badminton-overgrip-vs-replacement-grip",
   "badminton-rules-explained",
   "badminton-shoe-fit-stability",
   "badminton-shuttlecock-guide",
