@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { RelatedReadingShelf } from "@/components/RelatedReadingShelf";
+import { indexableExplainerGuides } from "@/lib/explainer-guides";
 import { pageAlternates } from "@/lib/metadata";
 import { buildLocalizedPath, type SiteLocale } from "@/lib/locale";
 import { t } from "@/lib/i18n";
@@ -9,7 +10,7 @@ import { relatedReadingForPath } from "@/lib/related-content";
 export const metadata: Metadata = {
   title: "Badminton equipment guides",
   description:
-    "Practical badminton guides — string tension, racket balance, shoes, doubles positioning, season refresh, authenticity checks, plus a 40-term glossary.",
+    "Practical badminton guides — string tension, racket balance, shoes, doubles positioning, season refresh, authenticity checks, plus topic explainers and a 40-term glossary.",
   alternates: pageAlternates("/guides/"),
 };
 
@@ -97,13 +98,15 @@ export function GuidesShell({ locale = "en" }: { locale?: SiteLocale }) {
   const copy = t(locale).guides;
   const localized = (path: string) => buildLocalizedPath(locale, path);
   const related = relatedReadingForPath("/guides/");
+  const explainerGuides = indexableExplainerGuides();
 
   return (
     <main className="flex-1 py-16">
       <div className="layout-band max-w-6xl">
         <header className="max-w-3xl">
           <span className="eyebrow">
-            Equipment guides · {guides.length} deep dives
+            Equipment guides · {guides.length} deep dives ·{" "}
+            {explainerGuides.length} topic explainers
           </span>
           <h1 className="mt-5 text-3xl font-semibold tracking-tight text-[var(--text)] sm:text-4xl">
             {copy.title}
@@ -177,6 +180,45 @@ export function GuidesShell({ locale = "en" }: { locale?: SiteLocale }) {
             </li>
           ))}
         </ul>
+
+        {explainerGuides.length > 0 ? (
+          <section className="mt-16" aria-labelledby="topic-explainers-heading">
+            <header className="max-w-3xl">
+              <h2
+                id="topic-explainers-heading"
+                className="text-2xl font-semibold tracking-tight text-[var(--text)]"
+              >
+                Topic explainers
+              </h2>
+              <p className="mt-3 text-base leading-relaxed text-[var(--color-muted)]">
+                Longer original guides that live with the reviews archive —
+                rules, racket choice, strings, shoes, bags, and how to read
+                gear claims. Same editorial standard as the equipment guides
+                above.
+              </p>
+            </header>
+            <ul className="mt-8 grid gap-3 sm:grid-cols-2">
+              {explainerGuides.map((guide) => (
+                <li key={guide.slug}>
+                  <Link
+                    href={localized(guide.href)}
+                    className="block h-full rounded-2xl border border-[color:var(--line)] bg-white p-5 transition-shadow hover:shadow-md"
+                  >
+                    <h3 className="text-base font-semibold leading-snug text-[var(--text)] text-balance">
+                      {guide.title}
+                    </h3>
+                    <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-[var(--color-muted)]">
+                      {guide.dek}
+                    </p>
+                    <span className="mt-3 inline-block text-sm font-medium text-[var(--color-accent)]">
+                      Read the explainer →
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
 
         <RelatedReadingShelf items={related} />
 

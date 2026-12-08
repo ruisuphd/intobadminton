@@ -357,16 +357,29 @@ export default function EquipmentAuthenticityGuide() {
 
         <p className="text-[var(--color-muted)] leading-relaxed">
           Related reading:{" "}
+          <Link
+            href="/review/how-to-choose-a-badminton-racket/"
+            className="text-[var(--color-accent)] underline"
+          >
+            how to choose a badminton racket
+          </Link>
+          ,{" "}
+          <Link
+            href="/review/used-racket-depreciation/"
+            className="text-[var(--color-accent)] underline"
+          >
+            used racket depreciation
+          </Link>
+          ,{" "}
+          <Link
+            href="/review/how-to-read-badminton-reviews/"
+            className="text-[var(--color-accent)] underline"
+          >
+            how to read badminton reviews
+          </Link>
+          ,{" "}
           <Link href="/brands/yonex/" className="text-[var(--color-accent)] underline">
             Yonex line guide
-          </Link>
-          ,{" "}
-          <Link href="/brands/victor/" className="text-[var(--color-accent)] underline">
-            Victor line guide
-          </Link>
-          ,{" "}
-          <Link href="/brands/li-ning/" className="text-[var(--color-accent)] underline">
-            Li-Ning line guide
           </Link>
           , and{" "}
           <Link href="/best/beginner-rackets/" className="text-[var(--color-accent)] underline">

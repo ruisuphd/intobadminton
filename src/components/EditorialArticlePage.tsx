@@ -79,10 +79,12 @@ export function EditorialArticlePage({
    * noindexed court notes.
    */
   const allowAds = adsAllowedOnReview(article.slug);
+  // Oversample affinity candidates, then keep indexable siblings only.
+  // Otherwise noindex neighbours fill the top-3 slot and orphan live reviews.
   const related = allowAds
-    ? relatedArticles(blogArticles[locale], article, 3).filter((entry) =>
-        adsAllowedOnReview(entry.slug)
-      )
+    ? relatedArticles(blogArticles[locale], article, 12)
+        .filter((entry) => adsAllowedOnReview(entry.slug))
+        .slice(0, 3)
     : [];
   const inArticleAdAfterIndex =
     allowAds && sections.length >= 5 ? 2 : -1;

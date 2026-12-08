@@ -1,5 +1,8 @@
 import { describe, expect, it } from "vitest";
+import { blogArticles } from "@/lib/blog";
+import { isThinContentNoindex } from "@/lib/thin-content";
 import {
+  REVIEW_CARD_TEXT,
   relatedReadingForPath,
   relatedReadingForProductCategory,
   relatedReadingForQuizCategory,
@@ -85,9 +88,35 @@ describe("relatedReadingForPath", () => {
     expect(items.some((i) => i.href.includes("all-round-rackets"))).toBe(true);
   });
 
-  it("maps depreciation explainer to freshness cluster", () => {
+  it("links depreciation explainer to the authenticity guide", () => {
     const items = relatedReadingForReviewSlug("used-racket-depreciation");
-    expect(items.some((i) => i.href === "/data/")).toBe(true);
+    expect(items.some((i) => i.href === "/guides/equipment-authenticity/")).toBe(
+      true
+    );
+  });
+
+  it("prepends path extras for racket-balance guide", () => {
+    const items = relatedReadingForPath("/guides/racket-balance/");
+    expect(
+      items.some((i) => i.href === "/review/racket-balance-vs-swing-speed/")
+    ).toBe(true);
+    expect(
+      items.some((i) => i.href === "/review/yonex-arcsaber-7-pro-review/")
+    ).toBe(true);
+  });
+
+  it("links doubles roles guide to Thunder generation comparison", () => {
+    const items = relatedReadingForPath("/guides/doubles-roles/");
+    expect(
+      items.some((i) => i.href === "/review/li-ning-thunder-100-gen-2-vs-gen-1/")
+    ).toBe(true);
+  });
+
+  it("links Nanoflare reviews to each other via slug extras", () => {
+    const items = relatedReadingForReviewSlug("yonex-nanoflare-700-review");
+    expect(
+      items.some((i) => i.href === "/review/yonex-nanoflare-1000z-review/")
+    ).toBe(true);
   });
 });
 
@@ -201,5 +230,19 @@ describe("relatedReadingForQuizCategory", () => {
   it("defaults to all-round rackets when category missing", () => {
     const items = relatedReadingForQuizCategory(undefined);
     expect(items.some((i) => i.href.includes("all-round-rackets"))).toBe(true);
+  });
+});
+
+describe("REVIEW_CARD_TEXT", () => {
+  it("matches each article's own title and dek, and only points at indexable reviews", () => {
+    const entries = Object.entries(REVIEW_CARD_TEXT);
+    expect(entries.length).toBeGreaterThan(0);
+    for (const [slug, card] of entries) {
+      const article = blogArticles.en.find((a) => a.slug === slug);
+      expect(article, `${slug} must exist in blog-articles.json`).toBeDefined();
+      expect(card.title, `${slug} card title`).toBe(article?.title);
+      expect(card.summary, `${slug} card summary`).toBe(article?.dek);
+      expect(isThinContentNoindex(slug), `${slug} must be indexable`).toBe(false);
+    }
   });
 });
