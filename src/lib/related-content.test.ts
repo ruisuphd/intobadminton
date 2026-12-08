@@ -1,5 +1,8 @@
 import { describe, expect, it } from "vitest";
+import { blogArticles } from "@/lib/blog";
+import { isThinContentNoindex } from "@/lib/thin-content";
 import {
+  REVIEW_CARD_TEXT,
   relatedReadingForPath,
   relatedReadingForProductCategory,
   relatedReadingForQuizCategory,
@@ -85,7 +88,7 @@ describe("relatedReadingForPath", () => {
     expect(items.some((i) => i.href.includes("all-round-rackets"))).toBe(true);
   });
 
-  it("maps depreciation explainer to freshness cluster", () => {
+  it("links depreciation explainer to the authenticity guide", () => {
     const items = relatedReadingForReviewSlug("used-racket-depreciation");
     expect(items.some((i) => i.href === "/guides/equipment-authenticity/")).toBe(
       true
@@ -227,5 +230,19 @@ describe("relatedReadingForQuizCategory", () => {
   it("defaults to all-round rackets when category missing", () => {
     const items = relatedReadingForQuizCategory(undefined);
     expect(items.some((i) => i.href.includes("all-round-rackets"))).toBe(true);
+  });
+});
+
+describe("REVIEW_CARD_TEXT", () => {
+  it("matches each article's own title and dek, and only points at indexable reviews", () => {
+    const entries = Object.entries(REVIEW_CARD_TEXT);
+    expect(entries.length).toBeGreaterThan(0);
+    for (const [slug, card] of entries) {
+      const article = blogArticles.en.find((a) => a.slug === slug);
+      expect(article, `${slug} must exist in blog-articles.json`).toBeDefined();
+      expect(card.title, `${slug} card title`).toBe(article?.title);
+      expect(card.summary, `${slug} card summary`).toBe(article?.dek);
+      expect(isThinContentNoindex(slug), `${slug} must be indexable`).toBe(false);
+    }
   });
 });
