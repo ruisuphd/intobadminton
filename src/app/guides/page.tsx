@@ -10,7 +10,7 @@ import { relatedReadingForPath } from "@/lib/related-content";
 export const metadata: Metadata = {
   title: "Badminton equipment guides",
   description:
-    "Practical badminton guides — string tension, racket balance, shoes, doubles positioning, season refresh, authenticity checks, plus topic explainers and a 40-term glossary.",
+    "Practical badminton guides — string tension, racket balance, shoes, doubles positioning, season refresh, authenticity checks, plus topic explainers and an equipment glossary.",
   alternates: pageAlternates("/guides/"),
 };
 
@@ -25,9 +25,9 @@ const guides = [
   {
     href: "/guides/glossary/",
     title: "Badminton equipment glossary",
-    desc: "Plain-English definitions of 40+ terms — weight class, shaft flex, balance, and brand lines.",
+    desc: "Racket, string, shoe, and brand-line terms — weight class, shaft flex, balance, gauge. Strokes and rules live on the play glossary.",
     long:
-      "A single-page reference for the language used across racket spec sheets and reviews — 3U/4U/5U weight class, shaft flex tiers, balance point in mm, sweet spot, repulsion, control, gauge, torsional plate, T-throat, plus the Yonex/Victor/Li-Ning line names you'll see on every product card. Categorised, searchable with browser Find, and cross-linked into the deep-dive guides.",
+      "A single-page reference for equipment language on racket spec sheets and product cards — 3U/4U/5U weight class, shaft flex tiers, balance point in mm, sweet spot, repulsion, control, gauge, torsional plate, T-throat, plus the Yonex/Victor/Li-Ning line names. Strokes, court zones, scoring, and BWF jargon sit on the separate play and rules glossary so each intent has one primary page.",
   },
   {
     href: "/guides/string-tension/",

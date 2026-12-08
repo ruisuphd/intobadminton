@@ -303,49 +303,45 @@
   },
   {
     "slug": "badminton-glossary-terms-every-player-should-know",
-    "updatedAt": "2026-08-14",
-    "title": "Badminton glossary: 40+ terms every club player should understand",
-    "dek": "From sweet spot to U-class to BWF tour — the working vocabulary you need to read reviews, talk to your stringer, and follow professional matches.",
-    "verdict": "From sweet spot to U-class to BWF tour — the working vocabulary you need to read reviews, talk to your stringer, and follow professional matches.",
+    "updatedAt": "2026-12-08",
+    "title": "Badminton play and rules glossary: strokes, court terms, and BWF jargon",
+    "dek": "Club-player vocabulary for strokes, court zones, scoring, and BWF events — separate from the equipment glossary for weight class, flex, and string terms.",
+    "verdict": "Strokes, court zones, scoring language, and BWF event names in one place. Hardware specs (3U/4U, flex, gauge, tension) live on the equipment glossary.",
     "sections": [
       {
-        "heading": "Equipment terms",
-        "body": "From sweet spot to U-class to BWF tour — the working vocabulary you need to read reviews, talk to your stringer, and follow professional matches. U-class: weight class for unstrung rackets — lower number means heavier. 3U is ~85-89g, 4U is 80-84g, 5U is 75-79g. F: flyweight, lighter than 6U, usually junior-specific. Head-heavy / head-light / even-balance: where mass concentrates in the racket; measured as the balance point in millimetres from the butt cap (around 280-310mm in normal frames). Shaft flex: how much the shaft bends under load — flexible, medium, stiff, extra-stiff. Sweet spot: the area on the stringbed where contact produces maximum repulsion and minimum vibration. Frame: the head ring of the racket. T-joint: where the shaft meets the frame; modern rackets often use built-in T-joints for stiffness. Grommets: the plastic eyelets through which strings thread — replaceable when worn. Shuttle / shuttlecock: the feather or synthetic projectile; speed grades and feather-versus-nylon trade-offs are in the [shuttlecock guide](/review/badminton-shuttlecock-guide/)."
-      },
-      {
-        "heading": "String and tension terms",
-        "body": "Gauge: string thickness in millimetres (0.61-0.72mm common). Thinner strings are more elastic, thicker strings are more durable. Tension: how tightly the string is pulled, measured in pounds (lb). Pre-stretch: a stringer technique to reduce post-stringing tension drop. Stencil: applied logo on the string after stringing for tournament identification. BG65, BG80, BG80 Power, EXBOLT 63, Aerobite, L69: common Yonex and Li-Ning strings, ranked by feel from soft / forgiving (BG65) to crisp / tour-tier (EXBOLT 63). Hybrid stringing: using different strings on the mains and crosses, like Aerobite. Restring trampoline: the soft repulsion feel of a fresh stringbed; degrades over weeks even if the string has not broken."
-      },
-      {
-        "heading": "Shoe terms",
-        "body": "Power Cushion / Power Cushion+: Yonex's branded EVA midsole compound, designed to absorb landing impact. Toe drag protection: reinforced toe area on shoes for players whose front foot drags during lunges. Gum rubber: the soft outsole compound used on indoor court shoes for grip on wood. Last: the foot mould used to shape the shoe; Asian lasts (Victor, Mizuno) tend to be narrower than European/US lasts. Wide fit / Wide Last: shoes designed with extra forefoot width — note that 'wide' is measured against a brand's own regular fit, not absolutely."
+        "heading": "What this glossary covers",
+        "body": "This page is the play, rules, and tactics glossary for club players — strokes, court zones, scoring language, BWF event names, and the forum shorthand you meet when reading match chat or review threads.\n\nEquipment language lives on a separate page. Weight class (3U/4U/5U), balance point, shaft flex, string gauge and tension, shoe compounds, and brand line names are defined in the [badminton equipment glossary](/guides/glossary/). Use that page when a product card or stringer quote mentions a spec. Use this page when a rally, law, or broadcast graphic needs translating.\n\nBoth pages stay published and cross-linked on purpose: one home for equipment terms, one home for on-court and competition terms, so each intent has a clear primary URL."
       },
       {
         "heading": "Stroke and tactical terms",
-        "body": "Clear: an overhead shot sent deep to the opponent's back court. Drop: a soft shot from the back court that lands just over the net. Smash: an attacking overhead hit downward at speed. Drive: a flat, fast shot at body height. Net shot / hairpin: a soft shot from the net, just over the tape. Push: a fast, flat net shot that travels to the opponent's mid-court. Block: a defensive return that absorbs smash power and lands short. Lift: a defensive shot that sends the shuttle high and deep. Slice: a cut stroke that adds spin and changes shuttle trajectory."
+        "body": "Clear: an overhead shot hit deep to the back of the opponent's court. The most fundamental shot in singles; if you can clear from baseline to baseline reliably, intermediate rackets become viable.\n\nDrop: a soft overhead that lands just past the net on the opponent's side. A control-leaning string and a forgiving shaft make drops more reliable.\n\nSmash: a steep, fast overhead aimed at the floor. Smash power comes from technique first and head weight second. A 100ZZ in untrained hands smashes worse than a Nanoray Light 70i in a trained player's.\n\nDrive: a flat, fast shot at shoulder height. Doubles is mostly drives. Even-balance and head-light frames handle drive exchanges better than head-heavy attack rackets.\n\nNet shot / hairpin: a soft shot from the net, just over the tape. Push: a fast, flat net shot that travels to the opponent's mid-court. Block: a defensive return that absorbs smash power and lands short. Lift: a defensive shot that sends the shuttle high and deep. Slice: a cut stroke that adds spin and changes shuttle trajectory."
+      },
+      {
+        "heading": "Doubles roles and the split step",
+        "body": "Front court (doubles role): the role played near the net. Wins on early interception, taps, and net-roll spin. Favours head-light or even-balance rackets with fast recovery. See also the [doubles roles guide](/guides/doubles-roles/).\n\nRear court (doubles role): the role played near the back tramlines. Wins on first attack and continuity through clears, drops, and smashes. Favours head-heavy frames with stiffer shafts.\n\nSplit step: the small hop at the moment your opponent makes contact, used to load the legs for a fast first move in any direction. Separates club players from beginners more than any racket choice. For drills and timing cues, see [badminton footwork fundamentals](/review/badminton-footwork-fundamentals-and-drills/)."
       },
       {
         "heading": "Court and rule terms",
-        "body": "Service court / receiving court: the rectangles where the serve must land. Front court / mid court / back court: the three depth zones on each side of the net. Singles tramline / doubles tramline: the side lines that change between formats — singles uses the inner, doubles the outer. Rally point scoring: the modern format where every rally scores a point regardless of who served. Service judge: the official watching for service-height violations. Let: a replay of the rally with no point awarded. For the full working guide to scoring, service height, faults, and lets under the current BWF Laws, read [Badminton rules explained](/review/badminton-rules-explained/)."
+        "body": "Service court / receiving court: the rectangles where the serve must land. Front court / mid court / back court: the three depth zones on each side of the net — distinct from the doubles front-court and rear-court roles above. Singles tramline / doubles tramline: the side lines that change between formats — singles uses the inner, doubles the outer. Rally point scoring: the modern format where every rally scores a point regardless of who served. Service judge: the official watching for service-height violations. Let: a replay of the rally with no point awarded. For the full working guide to scoring, service height, faults, and lets under the current BWF Laws, read [Badminton rules explained](/review/badminton-rules-explained/)."
       },
       {
         "heading": "BWF and competition terms",
-        "body": "BWF: Badminton World Federation, the global governing body. World Tour: BWF's professional ranking circuit (Super 1000, Super 750, Super 500, etc.). Super Series Finals: end-of-season top-8 event (renamed BWF World Tour Finals). Olympic qualification race: the 12-month points-based ranking that determines Olympic spots. World Championships: BWF's annual non-Olympic top event. Thomas Cup / Uber Cup / Sudirman Cup: men's, women's, and mixed-gender team championships."
+        "body": "BWF: Badminton World Federation, the global governing body. World Tour: BWF's professional ranking circuit (Super 1000, Super 750, Super 500, etc.). Super Series Finals: end-of-season top-8 event (renamed BWF World Tour Finals). Olympic qualification race: the 12-month points-based ranking that determines Olympic spots. World Championships: BWF's annual non-Olympic top event. Thomas Cup / Uber Cup / Sudirman Cup: men's, women's, and mixed-gender team championships. For week-to-week Tour structure, see [how the BWF World Tour works](/review/how-the-bwf-world-tour-works/)."
       },
       {
-        "heading": "Player and tactical jargon",
+        "heading": "Player and review jargon",
         "body": "Sugar-water: forum slang for an extra-easy, forgiving racket — derives from Chinese badminton community usage. T0 / T1 / S-tier: forum tier rankings used on the forum to compare racket classes. Kurenai / Camel-gold / (Axelsen): colourway names that distinguish racket generations (e.g. Astrox 100ZZ Kurenai is the original red Black-Micro-Core edition; 100ZZ is the Viktor Axelsen / VA edition that uses Volume Cut Resin instead). Note: is the Chinese transliteration of Viktor Axelsen, not Anders Antonsen — Antonsen is sponsored by Victor, not Yonex. YuanShi shaft hardness: shaft-deflection numbers measured and published by a Chinese badminton creator using a professional racket testing rig (lower number = stiffer); widely cited on the forum but not an official manufacturer spec. SE / VA / Tour: subvariants of pro frames signed off by specific players (e.g. Mohammad Ahsan SE, Viktor Axelsen VA, Tour, Game)."
       },
       {
         "heading": "How to use this glossary with the finder",
-        "body": "When a result card says head-heavy or extra-stiff, come back here, then go to the balance and tension guides. The glossary is a map, not a shopping list. If a term only exists in a marketing PDF, it does not change how you should buy. Flex, balance, weight class, and grip size do."
+        "body": "When a result card or review says head-heavy, extra-stiff, 4U, or 24 lb, open the [equipment glossary](/guides/glossary/) first — those are hardware specs. Come back here for clear, drop, drive, let, World Tour, or sugar-water. This play glossary is a map for rallies and broadcasts, not a shopping list. Flex, balance, weight class, and grip size still decide what you buy; their definitions sit on the equipment page."
       },
       {
         "heading": "Words reviewers overuse",
-        "body": "Crisp, dead, holding, repulsive — none of those are specs. Pair them with a named string and tension or ignore them. 'Flagship' means price. 'Beginner' should mean a shaft you can load late. If a review cannot say which, it is a catalogue page."
+        "body": "Crisp, dead, holding, repulsive — none of those are specs. Pair them with a named string and tension from the [equipment glossary](/guides/glossary/) or ignore them. 'Flagship' means price. 'Beginner' should mean a shaft you can load late. If a review cannot say which, it is a catalogue page."
       }
     ],
-    "cta": "Not sure which racket or shoe fits your game? Try the finder quiz."
+    "cta": "Need racket or string definitions instead? Open the equipment glossary, or try the finder quiz."
   },
   {
     "slug": "badminton-rules-explained",
