@@ -11,6 +11,10 @@ const BLOG_PATH = `${ROOT}/src/data/blog-articles.json`;
 const GLOSSARY_PATH = `${ROOT}/src/app/guides/glossary/page.tsx`;
 const WARN_ONLY = process.argv.includes("--warn");
 const MIN_OCCURRENCES = 3;
+// The play glossary defines strokes and roles itself. Its stub entries on the
+// equipment page only point back to it, so requiring links to them from the
+// play glossary would create a loop.
+const PLAY_GLOSSARY_SLUG = "badminton-glossary-terms-every-player-should-know";
 
 function escapeRegex(s) {
   return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -24,7 +28,12 @@ async function loadGlossary() {
   while ((m = re.exec(src)) != null) {
     out.push({ id: m[1], term: m[2] });
   }
-  return out;
+  const stubIds = new Set();
+  const stubBlock = /const PLAY_TERM_STUBS[^=]*=\s*\[([\s\S]*?)\n\];/.exec(src);
+  if (stubBlock) {
+    for (const s of stubBlock[1].matchAll(/id:\s*"([^"]+)"/g)) stubIds.add(s[1]);
+  }
+  return { terms: out, stubIds };
 }
 
 async function loadArticles() {
@@ -33,7 +42,7 @@ async function loadArticles() {
 }
 
 async function main() {
-  const glossary = await loadGlossary();
+  const { terms: glossary, stubIds } = await loadGlossary();
   const articles = await loadArticles();
   const findings = [];
 
@@ -46,6 +55,7 @@ async function main() {
     }
     const bodies = (article.sections ?? []).map((s) => s.body).join(" ");
     for (const { id, term } of glossary) {
+      if (article.slug === PLAY_GLOSSARY_SLUG && stubIds.has(id)) continue;
       const re = new RegExp(`\\b${escapeRegex(term)}\\b`, "gi");
       const count = (bodies.match(re) ?? []).length;
       if (count >= MIN_OCCURRENCES && !linkedIds.has(id)) {

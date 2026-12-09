@@ -313,18 +313,6 @@
         "body": "This page is the play, rules, and tactics glossary for club players — strokes, court zones, scoring language, BWF event names, and the forum shorthand you meet when reading match chat or review threads.\n\nEquipment language lives on a separate page. Weight class (3U/4U/5U), balance point, shaft flex, string gauge and tension, shoe compounds, and brand line names are defined in the [badminton equipment glossary](/guides/glossary/). Use that page when a product card or stringer quote mentions a spec. Use this page when a rally, law, or broadcast graphic needs translating.\n\nBoth pages stay published and cross-linked on purpose: one home for equipment terms, one home for on-court and competition terms, so each intent has a clear primary URL.",
         "glossaryLinks": [
           {
-            "term": "Clear",
-            "id": "clear"
-          },
-          {
-            "term": "Smash",
-            "id": "smash"
-          },
-          {
-            "term": "Drive",
-            "id": "drive"
-          },
-          {
             "term": "Head-heavy",
             "id": "head-heavy"
           }
@@ -564,7 +552,7 @@
       },
       {
         "heading": "A short checklist before you open the tube",
-        "body": "1. Feather for match-like flight; nylon for durable volume; synthetic feather only when you know which approved product you are buying.\n2. Read the speed mark (Yonex 1–5, other brands’ 75–79 style codes, or nylon cap colour) against hall temperature, then adjust for altitude.\n3. Run the Law 3 underhand test from the back line; land in the 530–990 mm short band.\n4. Store tubes cool and uncrushed; rotate shuttles during play.\n5. For sanctioned events, check whether “Approved by the BWF for international play” is required and buy that grade.\n\nPrimary sources: [BWF Statutes — Laws of Badminton (Section 4.1)](https://corporate.bwfbadminton.com/statutes/), [BWF Equipment Approval Scheme](https://corporate.bwfbadminton.com/events/equipment-approval-scheme/), [Shuttlecocks Overview (BWF)](https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_165/1%20Shuttlecocks%20Overview.pdf), [BWF synthetic feather announcement (20 January 2020)](https://corporate.bwfbadminton.com/news-single/2020/01/20/bwf-begins-adoption-of-synthetic-feather-shuttlecock-for-long-term-sustainability), [Yonex AEROSENSA 30 speed grades](https://us.yonex.com/products/aerosensa-30), and [Yonex MAVIS 350 cap speeds](https://www.yonex.com/m-350). Working vocabulary for cork, skirt, and related terms sits in the [badminton glossary](/review/badminton-glossary-terms-every-player-should-know/)."
+        "body": "1. Feather for match-like flight; nylon for durable volume; synthetic feather only when you know which approved product you are buying.\n2. Read the speed mark (Yonex 1–5, other brands’ 75–79 style codes, or nylon cap colour) against hall temperature, then adjust for altitude.\n3. Run the Law 3 underhand test from the back line; land in the 530–990 mm short band.\n4. Store tubes cool and uncrushed; rotate shuttles during play.\n5. For sanctioned events, check whether “Approved by the BWF for international play” is required and buy that grade.\n\nPrimary sources: [BWF Statutes — Laws of Badminton (Section 4.1)](https://corporate.bwfbadminton.com/statutes/), [BWF Equipment Approval Scheme](https://corporate.bwfbadminton.com/events/equipment-approval-scheme/), [Shuttlecocks Overview (BWF)](https://system.bwfbadminton.com/documents/folder_1_81/folder_1_140/folder_1_165/1%20Shuttlecocks%20Overview.pdf), [BWF synthetic feather announcement (20 January 2020)](https://corporate.bwfbadminton.com/news-single/2020/01/20/bwf-begins-adoption-of-synthetic-feather-shuttlecock-for-long-term-sustainability), [Yonex AEROSENSA 30 speed grades](https://us.yonex.com/products/aerosensa-30), and [Yonex MAVIS 350 cap speeds](https://www.yonex.com/m-350). Shuttle speed grades and goose-versus-duck feathers are defined in the [equipment glossary](/guides/glossary/)."
       }
     ]
   },
