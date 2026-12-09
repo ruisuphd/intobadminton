@@ -390,7 +390,7 @@
       },
       {
         "heading": "A short decision checklist",
-        "body": "1. Confirm printed grip size first ([G4 / G5 / G6 guide](/review/yonex-grip-sizes-explained/)). Tape cannot fix a handle that is badly wrong for your hand forever.\n2. Keep a sound replacement grip as the base unless you are moving to towel or a new base on purpose.\n3. Use a thin overgrip as the changeable surface for most indoor play.\n4. Pick tacky or dry from the manufacturer label, then judge after two or three sessions in your own hall.\n5. Reach for towel when polyurethane keeps going slick before you want to change it, and account for the extra thickness.\n6. Change tape when feel, seams, or smell say so, not on a made-up session calendar.\n7. Pack a spare overgrip. It weighs almost nothing and saves a club night.\n\nWorking vocabulary for grip size and related racket terms sits in the [badminton glossary](/review/badminton-glossary-terms-every-player-should-know/)."
+        "body": "1. Confirm printed grip size first ([G4 / G5 / G6 guide](/review/yonex-grip-sizes-explained/)). Tape cannot fix a handle that is badly wrong for your hand forever.\n2. Keep a sound replacement grip as the base unless you are moving to towel or a new base on purpose.\n3. Use a thin overgrip as the changeable surface for most indoor play.\n4. Pick tacky or dry from the manufacturer label, then judge after two or three sessions in your own hall.\n5. Reach for towel when polyurethane keeps going slick before you want to change it, and account for the extra thickness.\n6. Change tape when feel, seams, or smell say so, not on a made-up session calendar.\n7. Pack a spare overgrip. It weighs almost nothing and saves a club night.\n\nWorking vocabulary for grip size and related racket terms sits in the [equipment glossary](/guides/glossary/#grip-size)."
       },
       {
         "heading": "Sources and what to read next",
@@ -7964,7 +7964,7 @@
   },
   {
     "slug": "yonex-grip-sizes-explained",
-    "updatedAt": "2026-08-14",
+    "updatedAt": "2026-12-09",
     "title": "Yonex grip sizes (G4, G5, G6) explained — and how to pick yours",
     "dek": "How Yonex grip sizes compare to Victor and Li-Ning, why most adults pick G5 or G6, and what an overgrip actually changes about size.",
     "verdict": "How Yonex grip sizes compare to Victor and Li-Ning, why most adults pick G5 or G6, and what an overgrip actually changes about size.",
@@ -7983,15 +7983,15 @@
       },
       {
         "heading": "How an overgrip changes size",
-        "body": "A standard overgrip adds approximately 0.6mm of thickness, which translates to about half a grip size. A Yonex Super Grap on a G5 racket effectively makes it close to G4. Two overgrips push it past G4 into G3 territory. Towel grips add slightly more thickness — about 0.8mm. Use this as a fine-tuning lever: buy one size smaller than ideal and adjust with overgrips, rather than buying one size larger and trying to make a too-thick handle smaller (which involves removing the underbase grip — risky on most rackets).\n\nFor grip materials, layering, towel grips, and how to wrap an overgrip, see the [overgrip vs replacement grip vs towel grip guide](/review/badminton-overgrip-vs-replacement-grip/)."
+        "body": "Yonex lists its Super Grap overgrip at 0.6 mm thick and Dry Super Grap at 0.45 mm; Victor's GR200 is also 0.6 mm. Yonex's Towel Grip is much thicker at 1.35 mm. Those are thickness figures, not grip-size steps — neither brand publishes a conversion — but the geometry gives a fair estimate.\n\nEach G-step in the circumferences above is about a quarter-inch, roughly 6 mm. Wrapping a layer adds about 2 × π × its thickness to the circumference: around 3.8 mm for a 0.6 mm overgrip, a little more once you overlap the turns. So one overgrip is roughly half to two-thirds of a G-step — a G5 with one overgrip is fuller, but it is not a G4. Two stacked overgrips, or a 1.35 mm towel grip on top of the factory underbase, add about a full size or a bit more. Overlap changes all of this, so check the result with the string test below rather than trusting a fixed rule.\n\nUse this as a fine-tuning lever: buy one size smaller than ideal and adjust with overgrips, rather than buying one size larger and trying to make a too-thick handle smaller (which involves removing the underbase grip — risky on most rackets).\n\nFor grip materials, layering, towel grips, and how to wrap an overgrip, see the [overgrip vs replacement grip vs towel grip guide](/review/badminton-overgrip-vs-replacement-grip/)."
       },
       {
         "heading": "Replacing the underbase vs adding overgrip",
-        "body": "Most rackets ship with a synthetic underbase grip (Yonex Super Grap, Victor Wave, etc.). Players choose to either keep the underbase and add overgrips on top, or strip the underbase entirely and replace with a different replacement grip. Stripping the underbase is reversible but tedious; new players should start with the factory underbase plus one overgrip and only swap to a replacement grip if they find the underbase texture wrong. Towel grips replace the underbase entirely and add 1-2mm — often used by sweaty-handed players in tropical climates."
+        "body": "Most rackets ship with a synthetic underbase grip already on the handle. Players choose to either keep the underbase and add overgrips on top, or strip the underbase entirely and replace it with a different replacement grip. Stripping the underbase is reversible but tedious; new players should start with the factory underbase plus one overgrip and only swap to a replacement grip if they find the underbase texture wrong. Many players who move to a towel grip use it in place of the underbase rather than on top of it: at 1.35 mm, a towel grip stacked over a full underbase builds the handle up quickly. Towel grips are popular with sweaty-handed players in tropical climates."
       },
       {
         "heading": "How often to replace grips",
-        "body": "Replace overgrips every 4-12 sessions of regular play, or whenever they feel slick. Replace underbase grips every 6-12 months — they degrade slowly and are easy to ignore, but a degraded underbase changes the racket's feel meaningfully. Good rule of thumb: if your grip is darker than the day you put it on, treat it as ready for replacement."
+        "body": "Go by condition rather than a session count. Replace an overgrip whenever it feels slick, shines in the palm zone, or its edges start to lift — with sweaty hands and regular play, that can be every few sessions. Underbase grips degrade slowly and are easy to ignore, but a degraded underbase changes the racket's feel meaningfully: replace it when the cushioning has gone flat and harsh, it tears, or it stays damp between sessions. Good rule of thumb: if your grip is darker than the day you put it on, treat it as ready for replacement."
       },
       {
         "heading": "How I pick a grip in the hall",
