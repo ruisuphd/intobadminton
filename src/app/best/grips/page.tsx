@@ -155,7 +155,7 @@ const config: BestPicksConfig = {
     },
     {
       q: "Does overgrip thickness change racket balance?",
-      a: "Marginally — one 0.6 mm wrap shifts balance a fraction of a millimetre. Two wraps or a towel grip can move you half a grip size and noticeably change swing feel. Our grip-sizes guide covers the sizing math.",
+      a: "Marginally — one 0.6 mm wrap shifts balance a fraction of a millimetre. Two wraps or a towel grip on top of the base can move you about a full grip size and noticeably change swing feel. Our grip-sizes guide covers the sizing math.",
     },
     {
       q: "Can I use tennis overgrips on badminton rackets?",

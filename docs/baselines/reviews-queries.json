@@ -120,6 +120,15 @@
       "note": "Footwork explainer — split step, movement patterns, recovery, drills"
     },
     {
+      "id": "explainer-badminton-overgrip-vs-replacement-grip",
+      "slug": "badminton-overgrip-vs-replacement-grip",
+      "expectUnmapped": true,
+      "expectCatalogHref": "/catalog/",
+      "expectMinRelatedReading": 3,
+      "expectKeepReadingShelf": true,
+      "note": "Grip materials explainer — overgrip, replacement, towel, wrapping"
+    },
+    {
       "id": "explainer-badminton-string-selector",
       "slug": "badminton-string-selector",
       "expectUnmapped": true,
