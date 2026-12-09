@@ -337,11 +337,11 @@ const STATIC_ENTRIES: SearchEntry[] = [
     keywords: ["maintenance", "restring", "grip"],
   },
   {
-    title: "Badminton glossary",
+    title: "Badminton equipment glossary",
     href: "/guides/glossary/",
     kind: "guide",
-    summary: "4U, G5, head-heavy, T-throat, and other terms defined.",
-    keywords: ["glossary", "4u", "g5", "terms"],
+    summary: "4U, G5, head-heavy, T-throat, and other equipment terms defined.",
+    keywords: ["glossary", "4u", "g5", "terms", "equipment"],
   },
   {
     title: "Equipment authenticity guide",

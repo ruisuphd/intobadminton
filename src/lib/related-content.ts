@@ -197,8 +197,8 @@ const CLUSTER_ITEMS: Record<string, RelatedReadingItem[]> = {
     },
     {
       href: "/review/badminton-glossary-terms-every-player-should-know/",
-      title: "Badminton glossary",
-      summary: "Service court, tramlines, rally point, let, and other working terms.",
+      title: "Play and rules glossary",
+      summary: "Strokes, court zones, rally point, let, and BWF event names.",
     },
     {
       href: "/guides/doubles-roles/",
