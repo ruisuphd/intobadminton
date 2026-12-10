@@ -183,6 +183,13 @@ jobs:
 
   # Automatic Pages deploy only after lint, Lighthouse, and e2e all pass for
   # this same commit. Manual redeploys stay in pages.yml (workflow_dispatch).
+  #
+  # Overlapping main pushes can finish CI out of order. On 9 Dec 2026, HEAD
+  # 6761896 (#323) deployed successfully, then ancestor 011467f (#322) — which
+  # held the shared `pages` concurrency lock only around pages-build — built
+  # and deployed afterwards and left the newer Pages deployment inactive. The
+  # tip-of-main gates below refuse stale SHAs; concurrency covers build+deploy
+  # and queues instead of cancelling mid-flight.
   pages-build:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: [lint-and-build, lighthouse, e2e-quiz]
@@ -191,19 +198,36 @@ jobs:
       contents: read
       pages: write
       id-token: write
+    outputs:
+      stale: ${{ steps.tip.outputs.stale }}
     concurrency:
       group: pages
-      cancel-in-progress: true
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
+      - name: Skip pages-build if main has moved on
+        id: tip
+        run: |
+          git fetch --depth=1 origin main
+          tip="$(git rev-parse origin/main)"
+          if [ "$tip" != "$GITHUB_SHA" ]; then
+            echo "::notice::Skipping pages-build for stale $GITHUB_SHA (main tip $tip)"
+            echo "stale=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "stale=false" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-node@v4
+        if: steps.tip.outputs.stale != 'true'
         with:
           node-version: "22"
           cache: npm
       - uses: actions/configure-pages@v5
+        if: steps.tip.outputs.stale != 'true'
       - name: Install dependencies
+        if: steps.tip.outputs.stale != 'true'
         run: npm ci
       - name: Build (apex domain, no basePath)
+        if: steps.tip.outputs.stale != 'true'
         run: npm run build
         env:
           NEXT_PUBLIC_BASE_PATH: ""
@@ -213,6 +237,7 @@ jobs:
           NEXT_PUBLIC_BUTTONDOWN_USERNAME: "yoryouyoi"
           NEXT_PUBLIC_REACTIONS_API_URL: ${{ secrets.REACTIONS_API_URL }}
       - name: Reactions worker smoke (when secret set)
+        if: steps.tip.outputs.stale != 'true'
         env:
           REACTIONS_API_URL: ${{ secrets.REACTIONS_API_URL }}
         run: |
@@ -222,21 +247,43 @@ jobs:
           fi
           npm run reactions:smoke
       - name: Disable Jekyll on Pages
+        if: steps.tip.outputs.stale != 'true'
         run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v3
+        if: steps.tip.outputs.stale != 'true'
         with:
           path: out
 
   pages-deploy:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: >-
+      github.event_name == 'push' &&
+      github.ref == 'refs/heads/main' &&
+      needs.pages-build.outputs.stale != 'true'
     needs: pages-build
     runs-on: ubuntu-latest
     permissions:
+      contents: read
       pages: write
       id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v4
+      - name: Skip pages-deploy if main has moved on
+        id: tip
+        run: |
+          git fetch --depth=1 origin main
+          tip="$(git rev-parse origin/main)"
+          if [ "$tip" != "$GITHUB_SHA" ]; then
+            echo "::notice::Skipping pages-deploy for stale $GITHUB_SHA (main tip $tip)"
+            echo "stale=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "stale=false" >> "$GITHUB_OUTPUT"
+          fi
       - id: deployment
+        if: steps.tip.outputs.stale != 'true'
         uses: actions/deploy-pages@v4

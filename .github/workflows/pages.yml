@@ -10,27 +10,47 @@ permissions:
   pages: write
   id-token: write
 
+# Queue deploys; do not cancel an in-flight build so an older overlapping
+# run cannot finish after a newer one and overwrite Pages (see ci.yml).
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      stale: ${{ steps.tip.outputs.stale }}
     steps:
       - uses: actions/checkout@v4
 
+      - name: Skip build if main has moved on
+        id: tip
+        run: |
+          git fetch --depth=1 origin main
+          tip="$(git rev-parse origin/main)"
+          if [ "$tip" != "$GITHUB_SHA" ]; then
+            echo "::notice::Skipping Pages build for stale $GITHUB_SHA (main tip $tip)"
+            echo "stale=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "stale=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-node@v4
+        if: steps.tip.outputs.stale != 'true'
         with:
           node-version: "22"
           cache: npm
 
       - uses: actions/configure-pages@v5
+        if: steps.tip.outputs.stale != 'true'
 
       - name: Install dependencies
+        if: steps.tip.outputs.stale != 'true'
         run: npm ci
 
       - name: Build (apex domain, no basePath)
+        if: steps.tip.outputs.stale != 'true'
         run: npm run build
         env:
           # Apex custom domain → no base path. The custom domain is read from
@@ -44,6 +64,7 @@ jobs:
           NEXT_PUBLIC_REACTIONS_API_URL: ${{ secrets.REACTIONS_API_URL }}
 
       - name: Reactions worker smoke (when secret set)
+        if: steps.tip.outputs.stale != 'true'
         env:
           REACTIONS_API_URL: ${{ secrets.REACTIONS_API_URL }}
         run: |
@@ -54,18 +75,34 @@ jobs:
           npm run reactions:smoke
 
       - name: Disable Jekyll on Pages
+        if: steps.tip.outputs.stale != 'true'
         run: touch out/.nojekyll
 
       - uses: actions/upload-pages-artifact@v3
+        if: steps.tip.outputs.stale != 'true'
         with:
           path: out
 
   deploy:
     needs: build
+    if: needs.build.outputs.stale != 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v4
+      - name: Skip deploy if main has moved on
+        id: tip
+        run: |
+          git fetch --depth=1 origin main
+          tip="$(git rev-parse origin/main)"
+          if [ "$tip" != "$GITHUB_SHA" ]; then
+            echo "::notice::Skipping Pages deploy for stale $GITHUB_SHA (main tip $tip)"
+            echo "stale=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "stale=false" >> "$GITHUB_OUTPUT"
+          fi
       - id: deployment
+        if: steps.tip.outputs.stale != 'true'
         uses: actions/deploy-pages@v4

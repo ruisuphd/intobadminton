@@ -472,6 +472,52 @@ for (const sitemapUrl of sitemapUrls) {
   }
 }
 
+// Original editorials (null in scripts/blog-slug-source-map.json, mirrored by
+// ORIGINAL_EDITORIAL_SLUGS) must export a review page and land in the sitemap.
+// Cheap guard against a build that drops a publication slug from out/.
+const sourceMapPath = path.join(
+  process.cwd(),
+  "scripts",
+  "blog-slug-source-map.json"
+);
+const sourceMap = JSON.parse(fs.readFileSync(sourceMapPath, "utf8"));
+const originalEditorialSlugs = Object.entries(sourceMap)
+  .filter(([, source]) => source === null)
+  .map(([slug]) => slug)
+  .sort();
+const reviewHubHtml =
+  files.find((file) => file.path === "review/index.html")?.html ?? "";
+
+for (const slug of originalEditorialSlugs) {
+  const route = `/review/${slug}/`;
+  const expectedFile = exportFileForRoute(route);
+  if (!filePaths.has(expectedFile)) {
+    issues.push([
+      expectedFile,
+      "original-editorial-missing-export",
+      `${route} not present in out/`,
+    ]);
+  }
+  if (!sitemapRoutes.has(route)) {
+    issues.push([
+      route,
+      "original-editorial-missing-from-sitemap",
+      `${route} not in sitemap.xml`,
+    ]);
+  }
+  if (
+    reviewHubHtml &&
+    !reviewHubHtml.includes(`/review/${slug}/`) &&
+    !reviewHubHtml.includes(`review/${slug}`)
+  ) {
+    issues.push([
+      "review/index.html",
+      "original-editorial-missing-from-review-hub",
+      `${slug} not linked from /review/`,
+    ]);
+  }
+}
+
 for (const redirect of redirects) {
   const expectedFile = exportFileForRoute(redirect.source);
   const file = files.find((entry) => entry.path === expectedFile);
