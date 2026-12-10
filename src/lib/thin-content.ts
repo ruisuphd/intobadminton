@@ -29,6 +29,8 @@ export const ORIGINAL_EDITORIAL_SLUGS: readonly string[] = [
   "how-the-bwf-world-tour-works",
   "how-to-choose-a-badminton-racket",
   "how-to-read-badminton-reviews",
+  "li-ning-lt61-power-string-review",
+  "li-ning-lt66-power-string-review",
   "li-ning-thunder-100-gen-2-vs-gen-1",
   "racket-balance-vs-swing-speed",
   "used-racket-depreciation",

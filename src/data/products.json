@@ -3309,6 +3309,43 @@
     }
   },
   {
+    "id": "ln-lt61-power-string",
+    "category": "string",
+    "name": "LT61 Power String",
+    "brand": "Li-Ning",
+    "priceUsd": 16,
+    "gaugeMm": 0.61,
+    "feel": "medium",
+    "repulsion": "very_high",
+    "control": "high",
+    "durability": "medium",
+    "tensionRangeLbs": {
+      "min": 22,
+      "max": 30
+    },
+    "launchYear": 2026,
+    "regionAvailability": [
+      "cn",
+      "sg"
+    ],
+    "officialSourceUrl": "https://en.lining.com/badminton/strings",
+    "lastVerifiedAt": "2026-12-10",
+    "verificationStatus": "editor_verified",
+    "minRecommendedLevel": "competitive",
+    "maxRecommendedLevel": "pro_oriented",
+    "bestFor": [
+      "high_elasticity",
+      "attack",
+      "crisp_feedback"
+    ],
+    "sourceUrls": [
+      "https://en.lining.com/badminton/strings",
+      "https://www.shopnings.com/li-ning-lt61-power-high-rebound-badminton-string-cnt/"
+    ],
+    "editorNote": "LT61 Power (AXJV059), 0.61 mm. Retailer sheet: high-strength elastic nylon core with CNT; official ratings repulsion 10, sound 10, durability 7, control 8, shock 9.",
+    "reviewCount": 0
+  },
+  {
     "id": "ln-lt66-power-string",
     "category": "string",
     "name": "LT66 Power String",
@@ -3323,13 +3360,13 @@
       "min": 22,
       "max": 30
     },
-    "launchYear": 2025,
+    "launchYear": 2026,
     "regionAvailability": [
       "cn",
       "sg"
     ],
     "officialSourceUrl": "https://en.lining.com/badminton/strings",
-    "lastVerifiedAt": "2026-05-19",
+    "lastVerifiedAt": "2026-12-10",
     "verificationStatus": "editor_verified",
     "minRecommendedLevel": "competitive",
     "maxRecommendedLevel": "pro_oriented",
@@ -3339,9 +3376,10 @@
       "stiff_response"
     ],
     "sourceUrls": [
-      "https://en.lining.com/badminton/strings"
+      "https://en.lining.com/badminton/strings",
+      "https://www.shopnings.com/li-ning-lt66-power-high-rebound-badminton-string-cnt/"
     ],
-    "editorNote": "Power-tier coated 0.66mm string from Li-Ning's new LT (coated) family. Firmer feel than L66, higher repulsion for attack-focused players.",
+    "editorNote": "LT66 Power (AXJV057), 0.66 mm. Retailer sheet: high-strength elastic nylon core with CNT; official ratings repulsion 10, sound 10, durability 9, control 8, shock 9. Retailer listings treat it as a 2026 Power variant of LT66.",
     "reviewCount": 0
   },
   {

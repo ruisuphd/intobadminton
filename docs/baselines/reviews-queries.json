@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated": "2026-11-08",
+  "updated": "2026-12-10",
   "coverage": {
-    "minArticleSlugs": 200,
+    "minArticleSlugs": 205,
     "minE2eGuards": 15,
     "requireReviewMapParity": true,
     "requireFeaturedParity": true,
@@ -2048,6 +2048,16 @@
       "expectProductId": "vic-tk-boom-max",
       "expectEquipmentFinderPanel": true,
       "expectCatalogLinkPattern": "browse victor"
+    },
+    {
+      "id": "li-ning-lt61-power-string-review",
+      "slug": "li-ning-lt61-power-string-review",
+      "expectCatalogHref": "/catalog/?cat=string&brand=Li-Ning",
+      "expectMinRelatedReading": 3,
+      "note": "Auto-synced mapped corpus row — Sprint 61",
+      "expectProductId": "ln-lt61-power-string",
+      "expectEquipmentFinderPanel": true,
+      "expectCatalogLinkPattern": "browse li-ning"
     }
   ],
   "minArticleSlugs": 187
