@@ -3323,13 +3323,11 @@
       "min": 22,
       "max": 30
     },
-    "launchYear": 2026,
     "regionAvailability": [
-      "cn",
-      "sg"
+      "cn"
     ],
     "officialSourceUrl": "https://en.lining.com/badminton/strings",
-    "lastVerifiedAt": "2026-12-10",
+    "lastVerifiedAt": "2026-12-12",
     "verificationStatus": "editor_verified",
     "minRecommendedLevel": "competitive",
     "maxRecommendedLevel": "pro_oriented",
@@ -3340,9 +3338,9 @@
     ],
     "sourceUrls": [
       "https://en.lining.com/badminton/strings",
-      "https://www.shopnings.com/li-ning-lt61-power-high-rebound-badminton-string-cnt/"
+      "https://www.shopnings.com/pub/media/descriptions/2026ssbadmintongear.pdf"
     ],
-    "editorNote": "LT61 Power (AXJV059), 0.61 mm. Retailer sheet: high-strength elastic nylon core with CNT; official ratings repulsion 10, sound 10, durability 7, control 8, shock 9.",
+    "editorNote": "LT61 Power, 0.61 mm. Li-Ning's 2026 spring/summer equipment handbook lists only the standard LT61 (AXJU005-1), not the Power version, and no official spec page for LT61 Power was found as of 2026-12-12. Crisp and very elastic, with a more solid feel than most strings at 0.64 mm and under.",
     "reviewCount": 0
   },
   {
@@ -3360,13 +3358,12 @@
       "min": 22,
       "max": 30
     },
-    "launchYear": 2026,
     "regionAvailability": [
       "cn",
       "sg"
     ],
     "officialSourceUrl": "https://en.lining.com/badminton/strings",
-    "lastVerifiedAt": "2026-12-10",
+    "lastVerifiedAt": "2026-12-12",
     "verificationStatus": "editor_verified",
     "minRecommendedLevel": "competitive",
     "maxRecommendedLevel": "pro_oriented",
@@ -3377,9 +3374,9 @@
     ],
     "sourceUrls": [
       "https://en.lining.com/badminton/strings",
-      "https://www.shopnings.com/li-ning-lt66-power-high-rebound-badminton-string-cnt/"
+      "https://www.shopnings.com/pub/media/descriptions/2026ssbadmintongear.pdf"
     ],
-    "editorNote": "LT66 Power (AXJV057), 0.66 mm. Retailer sheet: high-strength elastic nylon core with CNT; official ratings repulsion 10, sound 10, durability 9, control 8, shock 9. Retailer listings treat it as a 2026 Power variant of LT66.",
+    "editorNote": "LT66 Power, 0.66 mm. Li-Ning's 2026 spring/summer equipment handbook lists only the standard LT66 (AXJU007-1), not the Power version, and no official spec page for LT66 Power was found as of 2026-12-12. Firm and elastic, with a crisp metallic sound and more control on soft downward shots than its firmness suggests.",
     "reviewCount": 0
   },
   {
