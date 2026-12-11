@@ -52,6 +52,6 @@ describe("blog-migrations", () => {
 
   it("splits mapped and editorial inventories", () => {
     expect(mappedProductBlogSlugs().length).toBe(78);
-    expect(editorialSlugs().length).toBe(65);
+    expect(editorialSlugs().length).toBe(66);
   });
 });

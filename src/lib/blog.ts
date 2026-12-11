@@ -117,6 +117,7 @@ export const blogSlugs = [
   "li-ning-l66-string-first-look",
   "li-ning-l69-string-review",
   "li-ning-li-jian-dual-pack-racket-review",
+  "li-ning-lt61-power-string-review",
   "li-ning-lt66-power-string-review",
   "li-ning-mirage-ii-pro-shoes-review",
   "li-ning-no-1-string-review",

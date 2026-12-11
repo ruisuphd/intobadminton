@@ -3309,6 +3309,41 @@
     }
   },
   {
+    "id": "ln-lt61-power-string",
+    "category": "string",
+    "name": "LT61 Power String",
+    "brand": "Li-Ning",
+    "priceUsd": 16,
+    "gaugeMm": 0.61,
+    "feel": "medium",
+    "repulsion": "very_high",
+    "control": "high",
+    "durability": "medium",
+    "tensionRangeLbs": {
+      "min": 22,
+      "max": 30
+    },
+    "regionAvailability": [
+      "cn"
+    ],
+    "officialSourceUrl": "https://en.lining.com/badminton/strings",
+    "lastVerifiedAt": "2026-12-12",
+    "verificationStatus": "editor_verified",
+    "minRecommendedLevel": "competitive",
+    "maxRecommendedLevel": "pro_oriented",
+    "bestFor": [
+      "high_elasticity",
+      "attack",
+      "crisp_feedback"
+    ],
+    "sourceUrls": [
+      "https://en.lining.com/badminton/strings",
+      "https://www.shopnings.com/pub/media/descriptions/2026ssbadmintongear.pdf"
+    ],
+    "editorNote": "LT61 Power, 0.61 mm. Li-Ning's 2026 spring/summer equipment handbook lists only the standard LT61 (AXJU005-1), not the Power version, and no official spec page for LT61 Power was found as of 2026-12-12. Crisp and very elastic, with a more solid feel than most strings at 0.64 mm and under.",
+    "reviewCount": 0
+  },
+  {
     "id": "ln-lt66-power-string",
     "category": "string",
     "name": "LT66 Power String",
@@ -3323,13 +3358,12 @@
       "min": 22,
       "max": 30
     },
-    "launchYear": 2025,
     "regionAvailability": [
       "cn",
       "sg"
     ],
     "officialSourceUrl": "https://en.lining.com/badminton/strings",
-    "lastVerifiedAt": "2026-05-19",
+    "lastVerifiedAt": "2026-12-12",
     "verificationStatus": "editor_verified",
     "minRecommendedLevel": "competitive",
     "maxRecommendedLevel": "pro_oriented",
@@ -3339,9 +3373,10 @@
       "stiff_response"
     ],
     "sourceUrls": [
-      "https://en.lining.com/badminton/strings"
+      "https://en.lining.com/badminton/strings",
+      "https://www.shopnings.com/pub/media/descriptions/2026ssbadmintongear.pdf"
     ],
-    "editorNote": "Power-tier coated 0.66mm string from Li-Ning's new LT (coated) family. Firmer feel than L66, higher repulsion for attack-focused players.",
+    "editorNote": "LT66 Power, 0.66 mm. Li-Ning's 2026 spring/summer equipment handbook lists only the standard LT66 (AXJU007-1), not the Power version, and no official spec page for LT66 Power was found as of 2026-12-12. Firm and elastic, with a crisp metallic sound and more control on soft downward shots than its firmness suggests.",
     "reviewCount": 0
   },
   {
