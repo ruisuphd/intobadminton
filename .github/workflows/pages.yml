@@ -10,27 +10,48 @@ permissions:
   pages: write
   id-token: write
 
+# Shares the `pages` group with ci.yml's pages-build / pages-deploy. Queue
+# rather than cancel an in-flight deploy; the tip-of-main gates below stop a
+# stale SHA from overwriting a newer site (see ci.yml).
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      stale: ${{ steps.tip.outputs.stale }}
     steps:
       - uses: actions/checkout@v4
 
+      - name: Skip build if main has moved on
+        id: tip
+        run: |
+          git fetch --depth=1 origin main
+          tip="$(git rev-parse origin/main)"
+          if [ "$tip" != "$GITHUB_SHA" ]; then
+            echo "::notice::Skipping Pages build for stale $GITHUB_SHA (main tip $tip)"
+            echo "stale=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "stale=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-node@v4
+        if: steps.tip.outputs.stale != 'true'
         with:
           node-version: "22"
           cache: npm
 
       - uses: actions/configure-pages@v5
+        if: steps.tip.outputs.stale != 'true'
 
       - name: Install dependencies
+        if: steps.tip.outputs.stale != 'true'
         run: npm ci
 
       - name: Build (apex domain, no basePath)
+        if: steps.tip.outputs.stale != 'true'
         run: npm run build
         env:
           # Apex custom domain → no base path. The custom domain is read from
@@ -44,6 +65,7 @@ jobs:
           NEXT_PUBLIC_REACTIONS_API_URL: ${{ secrets.REACTIONS_API_URL }}
 
       - name: Reactions worker smoke (when secret set)
+        if: steps.tip.outputs.stale != 'true'
         env:
           REACTIONS_API_URL: ${{ secrets.REACTIONS_API_URL }}
         run: |
@@ -54,18 +76,77 @@ jobs:
           npm run reactions:smoke
 
       - name: Disable Jekyll on Pages
+        if: steps.tip.outputs.stale != 'true'
         run: touch out/.nojekyll
 
       - uses: actions/upload-pages-artifact@v3
+        if: steps.tip.outputs.stale != 'true'
         with:
           path: out
 
   deploy:
     needs: build
+    if: needs.build.outputs.stale != 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v4
+      - name: Skip deploy if main has moved on
+        id: tip
+        run: |
+          git fetch --depth=1 origin main
+          tip="$(git rev-parse origin/main)"
+          if [ "$tip" != "$GITHUB_SHA" ]; then
+            echo "::notice::Skipping Pages deploy for stale $GITHUB_SHA (main tip $tip)"
+            echo "stale=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "stale=false" >> "$GITHUB_OUTPUT"
+          fi
       - id: deployment
+        if: steps.tip.outputs.stale != 'true'
         uses: actions/deploy-pages@v4
+      # Live check after a tip deploy: every original editorial (null in
+      # scripts/blog-slug-source-map.json) must return 200 on the custom
+      # domain. deploy-pages already fails this job if the deployment fails.
+      # There is no deployment status to poll from here: GitHub marks this
+      # job's github-pages deployment "success" only after the job has ended.
+      # The ?smoke=<sha> query string skips CDN copies (max-age=600) cached
+      # before this deploy, such as a 404 for a slug that is new in this SHA.
+      - name: Smoke original editorial URLs
+        if: steps.tip.outputs.stale != 'true'
+        run: |
+          set -euo pipefail
+          mapfile -t slugs < <(
+            node -e '
+              const map = require("./scripts/blog-slug-source-map.json");
+              for (const [slug, source] of Object.entries(map)) {
+                if (source === null) console.log(slug);
+              }
+            ' | sort
+          )
+          if [ "${#slugs[@]}" -eq 0 ]; then
+            echo "::error::No original editorial slugs found in blog-slug-source-map.json"
+            exit 1
+          fi
+          echo "Smoking ${#slugs[@]} original editorial URLs"
+          missing=()
+          for _ in $(seq 1 18); do
+            missing=()
+            for slug in "${slugs[@]}"; do
+              url="https://intobadminton.com/review/${slug}/?smoke=${GITHUB_SHA}"
+              code="$(curl -sS --max-time 20 -o /dev/null -w "%{http_code}" "$url" || true)"
+              if [ "$code" != "200" ]; then
+                missing+=("$slug:$code")
+              fi
+            done
+            if [ "${#missing[@]}" -eq 0 ]; then
+              echo "Live smoke OK for all original editorials"
+              exit 0
+            fi
+            echo "Waiting for Pages/CDN (${#missing[@]} still not 200)..."
+            sleep 10
+          done
+          echo "::error::Live smoke failed for: ${missing[*]}"
+          exit 1
