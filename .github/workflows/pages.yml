@@ -7,12 +7,12 @@ on:
 
 permissions:
   contents: read
-  deployments: read
   pages: write
   id-token: write
 
-# Queue deploys; do not cancel an in-flight build so an older overlapping
-# run cannot finish after a newer one and overwrite Pages (see ci.yml).
+# Shares the `pages` group with ci.yml's pages-build / pages-deploy. Queue
+# rather than cancel an in-flight deploy; the tip-of-main gates below stop a
+# stale SHA from overwriting a newer site (see ci.yml).
 concurrency:
   group: pages
   cancel-in-progress: false
@@ -107,43 +107,17 @@ jobs:
       - id: deployment
         if: steps.tip.outputs.stale != 'true'
         uses: actions/deploy-pages@v4
-      - name: Smoke tip Pages deployment
+      # Live check after a tip deploy: every original editorial (null in
+      # scripts/blog-slug-source-map.json) must return 200 on the custom
+      # domain. deploy-pages already fails this job if the deployment fails.
+      # There is no deployment status to poll from here: GitHub marks this
+      # job's github-pages deployment "success" only after the job has ended.
+      # The ?smoke=<sha> query string skips CDN copies (max-age=600) cached
+      # before this deploy, such as a 404 for a slug that is new in this SHA.
+      - name: Smoke original editorial URLs
         if: steps.tip.outputs.stale != 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          deploy_id=""
-          for _ in $(seq 1 18); do
-            deploy_id="$(
-              gh api "repos/${GITHUB_REPOSITORY}/deployments?environment=github-pages&per_page=10" \
-                --jq --arg sha "$GITHUB_SHA" '
-                  [.[] | select(.sha == $sha)][0].id // empty
-                '
-            )"
-            if [ -n "$deploy_id" ]; then
-              state="$(
-                gh api "repos/${GITHUB_REPOSITORY}/deployments/${deploy_id}/statuses" \
-                  --jq '.[0].state // empty'
-              )"
-              if [ "$state" = "success" ]; then
-                break
-              fi
-            fi
-            sleep 10
-          done
-          if [ -z "$deploy_id" ]; then
-            echo "::error::No github-pages deployment found for $GITHUB_SHA"
-            exit 1
-          fi
-          state="$(
-            gh api "repos/${GITHUB_REPOSITORY}/deployments/${deploy_id}/statuses" \
-              --jq '.[0].state // empty'
-          )"
-          if [ "$state" != "success" ]; then
-            echo "::error::Pages deployment $deploy_id for $GITHUB_SHA is '$state', expected success"
-            exit 1
-          fi
           mapfile -t slugs < <(
             node -e '
               const map = require("./scripts/blog-slug-source-map.json");
@@ -161,8 +135,8 @@ jobs:
           for _ in $(seq 1 18); do
             missing=()
             for slug in "${slugs[@]}"; do
-              url="https://intobadminton.com/review/${slug}/"
-              code="$(curl -sS -o /dev/null -w "%{http_code}" "$url" || true)"
+              url="https://intobadminton.com/review/${slug}/?smoke=${GITHUB_SHA}"
+              code="$(curl -sS --max-time 20 -o /dev/null -w "%{http_code}" "$url" || true)"
               if [ "$code" != "200" ]; then
                 missing+=("$slug:$code")
               fi

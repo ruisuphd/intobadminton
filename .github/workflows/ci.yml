@@ -184,12 +184,14 @@ jobs:
   # Automatic Pages deploy only after lint, Lighthouse, and e2e all pass for
   # this same commit. Manual redeploys stay in pages.yml (workflow_dispatch).
   #
-  # Overlapping main pushes can finish CI out of order. On 9 Dec 2026, HEAD
-  # 6761896 (#323) deployed successfully, then ancestor 011467f (#322) — which
-  # held the shared `pages` concurrency lock only around pages-build — built
-  # and deployed afterwards and left the newer Pages deployment inactive. The
-  # tip-of-main gates below refuse stale SHAs; concurrency covers build+deploy
-  # and queues instead of cancelling mid-flight.
+  # Main pushes a few seconds apart can finish CI out of order. On 9 Dec 2026,
+  # HEAD 6761896 (#323) deployed at 08:23. Its parent 011467f (#322) finished
+  # CI later, started pages-build at 08:24 and deployed at 08:26, replacing
+  # the newer site with an older one. The runs never overlapped, so a
+  # concurrency lock alone cannot prevent this: the tip-of-main gates below
+  # skip any SHA that is no longer origin/main. Build and deploy share the
+  # `pages` group and queue rather than cancel, so the gate-then-deploy pair
+  # in one run cannot interleave with another run's deploy.
   pages-build:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: [lint-and-build, lighthouse, e2e-quiz]
@@ -263,7 +265,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      deployments: read
       pages: write
       id-token: write
     concurrency:
@@ -288,45 +289,17 @@ jobs:
       - id: deployment
         if: steps.tip.outputs.stale != 'true'
         uses: actions/deploy-pages@v4
-      # Catches a stale overwrite the tip gates missed: this SHA must stay the
-      # active Pages success, and every original editorial URL must 200.
-      - name: Smoke tip Pages deployment
+      # Live check after a tip deploy: every original editorial (null in
+      # scripts/blog-slug-source-map.json) must return 200 on the custom
+      # domain. deploy-pages already fails this job if the deployment fails.
+      # There is no deployment status to poll from here: GitHub marks this
+      # job's github-pages deployment "success" only after the job has ended.
+      # The ?smoke=<sha> query string skips CDN copies (max-age=600) cached
+      # before this deploy, such as a 404 for a slug that is new in this SHA.
+      - name: Smoke original editorial URLs
         if: steps.tip.outputs.stale != 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          deploy_id=""
-          for _ in $(seq 1 18); do
-            deploy_id="$(
-              gh api "repos/${GITHUB_REPOSITORY}/deployments?environment=github-pages&per_page=10" \
-                --jq --arg sha "$GITHUB_SHA" '
-                  [.[] | select(.sha == $sha)][0].id // empty
-                '
-            )"
-            if [ -n "$deploy_id" ]; then
-              state="$(
-                gh api "repos/${GITHUB_REPOSITORY}/deployments/${deploy_id}/statuses" \
-                  --jq '.[0].state // empty'
-              )"
-              if [ "$state" = "success" ]; then
-                break
-              fi
-            fi
-            sleep 10
-          done
-          if [ -z "$deploy_id" ]; then
-            echo "::error::No github-pages deployment found for $GITHUB_SHA"
-            exit 1
-          fi
-          state="$(
-            gh api "repos/${GITHUB_REPOSITORY}/deployments/${deploy_id}/statuses" \
-              --jq '.[0].state // empty'
-          )"
-          if [ "$state" != "success" ]; then
-            echo "::error::Pages deployment $deploy_id for $GITHUB_SHA is '$state', expected success"
-            exit 1
-          fi
           mapfile -t slugs < <(
             node -e '
               const map = require("./scripts/blog-slug-source-map.json");
@@ -344,8 +317,8 @@ jobs:
           for _ in $(seq 1 18); do
             missing=()
             for slug in "${slugs[@]}"; do
-              url="https://intobadminton.com/review/${slug}/"
-              code="$(curl -sS -o /dev/null -w "%{http_code}" "$url" || true)"
+              url="https://intobadminton.com/review/${slug}/?smoke=${GITHUB_SHA}"
+              code="$(curl -sS --max-time 20 -o /dev/null -w "%{http_code}" "$url" || true)"
               if [ "$code" != "200" ]; then
                 missing+=("$slug:$code")
               fi

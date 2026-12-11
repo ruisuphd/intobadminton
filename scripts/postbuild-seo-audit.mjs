@@ -473,7 +473,10 @@ for (const sitemapUrl of sitemapUrls) {
 }
 
 // Original editorials (null in scripts/blog-slug-source-map.json, mirrored by
-// ORIGINAL_EDITORIAL_SLUGS) must export a review page and land in the sitemap.
+// ORIGINAL_EDITORIAL_SLUGS) must export a review page and be linked from the
+// /review/ hub. They must also be in the sitemap unless the page is noindexed:
+// an original under the length gate in src/lib/thin-content.ts is noindexed
+// and deliberately left out of the sitemap.
 // Cheap guard against a build that drops a publication slug from out/.
 const sourceMapPath = path.join(
   process.cwd(),
@@ -491,14 +494,15 @@ const reviewHubHtml =
 for (const slug of originalEditorialSlugs) {
   const route = `/review/${slug}/`;
   const expectedFile = exportFileForRoute(route);
-  if (!filePaths.has(expectedFile)) {
+  const exported = files.find((file) => file.path === expectedFile);
+  if (!exported) {
     issues.push([
       expectedFile,
       "original-editorial-missing-export",
       `${route} not present in out/`,
     ]);
   }
-  if (!sitemapRoutes.has(route)) {
+  if (exported && !hasNoindex(exported.html) && !sitemapRoutes.has(route)) {
     issues.push([
       route,
       "original-editorial-missing-from-sitemap",
