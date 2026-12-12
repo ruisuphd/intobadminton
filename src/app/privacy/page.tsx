@@ -49,6 +49,17 @@ export default function PrivacyPage() {
           helps improve the product and advertising supports the site.
         </p>
         <h2 className="text-xl font-semibold text-[var(--text)]">
+          Email updates
+        </h2>
+        <p>
+          If you sign up for email updates on a guide or review, or ask to be
+          notified about a product, your email address is sent to Buttondown,
+          the email service we use, and is stored there, not in your browser
+          or on our side. We use it only to send those updates. Every email
+          has an unsubscribe link, and you can ask us to delete your address
+          at any time using the contact address above.
+        </p>
+        <h2 className="text-xl font-semibold text-[var(--text)]">
           Reviews and source data
         </h2>
         <p>
@@ -80,7 +91,7 @@ export default function PrivacyPage() {
           International transfers and vendors
         </h2>
         <p>
-          Optional vendors include Google Analytics and Google AdSense. If a
+          Optional vendors include Google Analytics, Google AdSense and Buttondown (email updates, only if you sign up). If a
           backend is enabled later, update this policy with hosting, database,
           transfer, retention, and subprocessors. For EEA/UK/Switzerland
           personalized ads, use a Google-certified CMP integrated with IAB TCF.
@@ -94,7 +105,7 @@ export default function PrivacyPage() {
           policy must define server retention periods for profiles, reviews,
           moderation records, logs, and support requests.
         </p>
-        <p className="text-sm">Last reviewed: 2026-08-21.</p>
+        <p className="text-sm">Last reviewed: 2026-12-12.</p>
 
         <section className="mt-16 rounded-2xl bg-[color:var(--color-accent-soft)] p-7 text-center">
           <h2 className="text-xl font-semibold text-[var(--text)]">
