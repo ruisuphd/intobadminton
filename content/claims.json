@@ -240,6 +240,19 @@
         "editorialNote": "Industry consensus places G5 at approximately 3 1/2\" circumference. Same caveat as `yonex-grip-g4-inches`: Yonex does not publish a single dimension chart, so this is Tier 4 derived."
       },
       "usedOn": ["/blog/yonex-grip-sizes-explained/"]
+    },
+    {
+      "id": "yonex-pro-customised-racquet-caveat",
+      "label": "Yonex note that pros may use customised rackets",
+      "value": "Listed model may differ in specification from the racket played",
+      "sourceTier": 3,
+      "source": {
+        "name": "Yonex athlete page (Carolina Marin)",
+        "url": "https://www.yonex.com/athletes/carolina-marin/",
+        "accessedAt": "2026-12-12",
+        "quote": "Yonex professional players may play with a customized racquet with different specifications to the model displayed."
+      },
+      "usedOn": ["/guides/pro-badminton-player-gear/"]
     }
   ]
 }

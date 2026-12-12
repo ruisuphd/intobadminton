@@ -65,6 +65,13 @@ const guides = [
       "Balance points in millimetres, four shaft-flex tiers with worked examples from Yonex, Victor, and Li-Ning, and how the timing window changes when you move from a 4U head-light frame to a 3U head-heavy frame.",
   },
   {
+    href: "/guides/pro-badminton-player-gear/",
+    title: "What rackets pro players use",
+    desc: "Sponsor-listed rackets, strings and shoes for top Yonex players.",
+    long:
+      "The racket, string, shoes and grip that Yonex lists for An Se Young, Shi Yu Qi, Akane Yamaguchi and other top players, with a link to each sponsor page, what Victor says about its players, and why a pro's frame may not suit your game.",
+  },
+  {
     href: "/guides/season-refresh/",
     title: "When to refresh gear",
     desc: "Strings, grips, and honest signs it’s time to recheck your setup.",

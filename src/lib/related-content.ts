@@ -491,6 +491,7 @@ const PATH_CLUSTER: Record<string, string> = {
   "/compare-guides/badminton-vs-tennis-shoes/": "shoe-fit",
 
   "/guides/racket-balance/": "all-round-rackets",
+  "/guides/pro-badminton-player-gear/": "all-round-rackets",
   "/best/all-round-rackets/": "all-round-rackets",
   "/best/intermediate-rackets/": "all-round-rackets",
   "/best/beginner-rackets/": "all-round-rackets",
