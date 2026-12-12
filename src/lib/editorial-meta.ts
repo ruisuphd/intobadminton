@@ -285,6 +285,10 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   },
 
   // Long-form guides (concept pieces, no prices).
+  "/guides/pro-badminton-player-gear/": {
+    publishedAt: "2026-12-12",
+    lastReviewedAt: "2026-12-12",
+  },
   "/guides/racket-balance/": {
     publishedAt: "2025-09-01",
     lastReviewedAt: "2026-05-08",

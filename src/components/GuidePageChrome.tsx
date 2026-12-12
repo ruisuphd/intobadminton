@@ -13,6 +13,7 @@ const GUIDE_HEADLINES: Record<string, string> = {
   "/guides/string-tension/": "Badminton string tension guide",
   "/guides/string-feel-vs-durability/": "String feel vs durability",
   "/guides/racket-balance/": "Racket balance and swing weight",
+  "/guides/pro-badminton-player-gear/": "What rackets pro badminton players use",
   "/guides/shoes-footwork/": "Badminton shoes and footwork",
   "/guides/wide-feet-badminton-shoes/": "Wide feet badminton shoes",
   "/guides/doubles-roles/": "Doubles roles and positioning",

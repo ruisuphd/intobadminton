@@ -266,6 +266,7 @@ const GUIDE_SLUG_CATALOG_FILTERS: Record<string, GuideSlugCatalogFilters> = {
   "badminton-shoes-vs-running-shoes": { category: "shoes" },
   "wide-feet-badminton-shoes": { category: "shoes" },
   "racket-balance": { category: "racket" },
+  "pro-badminton-player-gear": { category: "racket" },
   "doubles-positioning-and-rackets": { category: "racket" },
   "doubles-roles": { category: "racket" },
   "equipment-authenticity": { category: "racket" },
