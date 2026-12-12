@@ -16,14 +16,14 @@
     "id": "lining-official",
     "platform": "official_brand",
     "name": "Li-Ning official product pages",
-    "homepage": "https://shoplining.com/",
+    "homepage": "https://store.lining.com/",
     "language": ["en", "zh"],
     "rightsStatus": "approved",
     "crawlMethod": "manual",
     "allowedUse": ["link", "structured_specs", "short_attribution"],
     "prohibitedUse": ["copy_full_page", "copy_images_without_permission"],
-    "lastCheckedAt": "2026-04-27",
-    "notes": "Confirm regional spec differences before showing availability."
+    "lastCheckedAt": "2026-12-12",
+    "notes": "Li-Ning's official statement (https://en.lining.com/pages/official-statement) names www.lining.com and www.en.lining.com as its official websites. Product-specific pages live on the official China store, store.lining.com/goods/detail?spuId=…, linked from lining.com as its online store. en.lining.com is now a brand site with no product pages: its /badminton/* category URLs redirect to the homepage, so do not cite them. shoplining.com is no longer Li-Ning's (it redirects to a domain-for-sale page). Li-Ning's 2026 spring/summer equipment handbook (2026春夏季器材产品手册) is a Li-Ning document but is hosted by a retailer (shopnings.com); it can support item codes, list prices and launch dates, but Shop Nings product pages themselves are not an approved source. Confirm regional spec differences before showing availability."
   },
   {
     "id": "victor-official",
