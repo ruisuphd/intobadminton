@@ -188,6 +188,7 @@ const BEST_SLUG_CATALOG_FILTERS: Record<string, BestSlugCatalogFilters> = {
   "rackets-for-shoulder-comfort": { category: "racket", balance: "head_light" },
   shoes: { category: "shoes" },
   "wide-feet-badminton-shoes": { category: "shoes" },
+  "badminton-shoe-size-chart": { category: "shoes" },
   "budget-badminton-shoes": { category: "shoes", priceBand: "under150" },
   strings: { category: "string" },
   shuttles: { category: "shuttle" },

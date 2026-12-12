@@ -58,6 +58,13 @@ const guides = [
       "A practical comparison of running-shoe design vs court-shoe design: outsole compounds, heel-to-toe drop, lateral cage, and when it is safe to wear runners at all. Links into the shoe-fit cluster and best-shoes hub.",
   },
   {
+    href: "/guides/badminton-shoe-size-chart/",
+    title: "Badminton shoe size chart",
+    desc: "Yonex's official size chart and Victor's last and width system.",
+    long:
+      "Yonex's published US, Japan (cm), UK and EU shoe sizes in one table, Victor's U, V and F shape lasts matched to foot shape, and how to measure your foot before buying online. Every figure links to the brand's own source.",
+  },
+  {
     href: "/guides/racket-balance/",
     title: "Racket balance and flex",
     desc: "Head weight, shaft stiffness, and how they show up in play.",
