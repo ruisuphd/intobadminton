@@ -15,6 +15,7 @@ const GUIDE_HEADLINES: Record<string, string> = {
   "/guides/racket-balance/": "Racket balance and swing weight",
   "/guides/shoes-footwork/": "Badminton shoes and footwork",
   "/guides/wide-feet-badminton-shoes/": "Wide feet badminton shoes",
+  "/guides/badminton-shoe-size-chart/": "Badminton shoe size chart",
   "/guides/doubles-roles/": "Doubles roles and positioning",
   "/guides/equipment-authenticity/": "Equipment authenticity guide",
   "/guides/glossary/": "Badminton equipment glossary",

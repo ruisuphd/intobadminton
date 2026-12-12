@@ -240,6 +240,32 @@
         "editorialNote": "Industry consensus places G5 at approximately 3 1/2\" circumference. Same caveat as `yonex-grip-g4-inches`: Yonex does not publish a single dimension chart, so this is Tier 4 derived."
       },
       "usedOn": ["/blog/yonex-grip-sizes-explained/"]
+    },
+    {
+      "id": "victor-wide-sole-width-thresholds",
+      "label": "Victor's sole width above which a wide last is suggested",
+      "value": "women 9-9.5 cm (235-260 mm shoes); men 10-11 cm (270-305 mm shoes)",
+      "sourceTier": 3,
+      "source": {
+        "name": "Victor Footwear Development Department, Advanced Shoe-Picking Tips",
+        "url": "https://www.victorsport.com/blog/article/advanced-shoe-picking-tips-that-even-experienced-players-might-have-missed",
+        "accessedAt": "2026-12-12",
+        "quote": "female soles wider than 9-9.5 cm (shoe size 235-260 mm) and male soles wider than 10-11 cm (shoe size 270-305 mm) are considered wide soles and wide-last badminton shoes are a better choice for them"
+      },
+      "usedOn": ["/guides/badminton-shoe-size-chart/"]
+    },
+    {
+      "id": "victor-last-shapes",
+      "label": "Victor shoe last types",
+      "value": "U-Shape and V-Shape lasts in narrow, standard and wide",
+      "sourceTier": 3,
+      "source": {
+        "name": "Victor Footwear R&D, A Guide to Shoe Last",
+        "url": "https://www.victorsport.com/blog/article/aguidetoshoelast",
+        "accessedAt": "2026-12-12",
+        "quote": "VICTOR offers two different lasts, the U-Shape last and the V-Shape last. The two types are further categorized into narrow last, standard last and wide last."
+      },
+      "usedOn": ["/guides/badminton-shoe-size-chart/"]
     }
   ]
 }

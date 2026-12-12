@@ -103,6 +103,11 @@ const CLUSTER_ITEMS: Record<string, RelatedReadingItem[]> = {
       summary: "Why lateral stability and court rubber matter more than running-shoe cushioning.",
     },
     {
+      href: "/guides/badminton-shoe-size-chart/",
+      title: "Badminton shoe size chart",
+      summary: "Yonex's official size chart and Victor's last and width system.",
+    },
+    {
       href: "/best/shoes/",
       title: "Best badminton shoes (2026)",
       summary: "Full shoe shortlist by fit width, stability, and cushioning.",
@@ -485,6 +490,7 @@ const PATH_CLUSTER: Record<string, string> = {
   "/guides/wide-feet-badminton-shoes/": "shoe-fit",
   "/guides/badminton-shoes-vs-running-shoes/": "shoe-fit",
   "/guides/shoes-footwork/": "shoe-fit",
+  "/guides/badminton-shoe-size-chart/": "shoe-fit",
   "/best/shoes/": "shoe-fit",
   "/best/wide-feet-badminton-shoes/": "shoe-fit",
   "/compare-guides/yonex-65z4-vs-eclipsion-z3/": "shoe-fit",

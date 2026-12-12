@@ -305,6 +305,10 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
     publishedAt: "2026-06-04",
     lastReviewedAt: "2026-06-04",
   },
+  "/guides/badminton-shoe-size-chart/": {
+    publishedAt: "2026-12-12",
+    lastReviewedAt: "2026-12-12",
+  },
   "/guides/wide-feet-badminton-shoes/": {
     publishedAt: "2025-09-15",
     lastReviewedAt: "2026-05-08",

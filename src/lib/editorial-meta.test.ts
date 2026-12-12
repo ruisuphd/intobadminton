@@ -66,6 +66,7 @@ describe("editorialMetaByPath registry", () => {
       "/guides/string-feel-vs-durability/",
       "/guides/shoes-footwork/",
       "/guides/wide-feet-badminton-shoes/",
+      "/guides/badminton-shoe-size-chart/",
       "/guides/doubles-roles/",
       "/guides/badminton-shoes-vs-running-shoes/",
       "/guides/doubles-positioning-and-rackets/",
