@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import { GuideInPageToc } from "@/components/GuideInPageToc";
 import { HelpfulReaction } from "@/components/HelpfulReaction";
+import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { ReadingProgress } from "@/components/ReadingProgress";
 import { RelatedReadingShelf } from "@/components/RelatedReadingShelf";
 import { SocialShare } from "@/components/SocialShare";
@@ -56,6 +57,7 @@ export function GuideEngagementFooter() {
       <RelatedReadingShelf items={related} />
       <SocialShare url={canonicalUrl} title={title} />
       <HelpfulReaction key={contentId} contentId={contentId} />
+      <NewsletterSignup placement="guide" contentId={contentId} />
     </div>
   );
 }

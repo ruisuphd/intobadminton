@@ -9,6 +9,7 @@ import { HelpfulReaction } from "@/components/HelpfulReaction";
 import { InArticleAffiliateDisclosure } from "@/components/InArticleAffiliateDisclosure";
 import { JsonLd } from "@/components/JsonLd";
 import { LastArticleTracker } from "@/components/LastArticleTracker";
+import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { ReadingProgress } from "@/components/ReadingProgress";
 import { RelatedPostsGrid } from "@/components/RelatedPostsGrid";
 import { RelatedReadingShelf } from "@/components/RelatedReadingShelf";
@@ -265,6 +266,12 @@ export function EditorialArticlePage({
 
             <SocialShare url={canonicalUrl} title={article.title} />
             <HelpfulReaction key={article.slug} contentId={`review:${article.slug}`} />
+            {allowAds ? (
+              <NewsletterSignup
+                placement="review"
+                contentId={`review:${article.slug}`}
+              />
+            ) : null}
         </div>
 
         {allowAds ? <AdSlot id={`review-end-${article.slug}`} /> : null}

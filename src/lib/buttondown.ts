@@ -10,6 +10,8 @@ export type ButtondownSubscribeInput = {
   email: string;
   /** Tag applied in Buttondown for segmentation, e.g. `product:yy-arcsaber-11-pro`. */
   tag: string;
+  /** Where the signup came from, stored as Buttondown metadata. */
+  source?: string;
 };
 
 export type ButtondownSubscribeResult =
@@ -43,7 +45,7 @@ export async function subscribeViaButtondown(
       body: JSON.stringify({
         email: input.email.trim(),
         tags: [input.tag],
-        metadata: { source: "intobadminton-saved-shelf" },
+        metadata: { source: input.source ?? "intobadminton-saved-shelf" },
       }),
     }
   );
@@ -66,6 +68,9 @@ export async function subscribeViaButtondown(
 
   return { ok: false, message: detail };
 }
+
+/** Tag for the general reading-list newsletter (guides and reviews). */
+export const NEWSLETTER_TAG = "newsletter";
 
 export function notifyTagForProduct(productId: string): string {
   return `product:${productId}`;
