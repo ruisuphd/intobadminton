@@ -15,10 +15,8 @@ import { RelatedReadingShelf } from "@/components/RelatedReadingShelf";
 import { ReviewProductPanel } from "@/components/ReviewProductPanel";
 import { SocialShare } from "@/components/SocialShare";
 import {
-  blogArticles,
   getBlogArticle,
   readingTimeMinutes,
-  relatedArticles,
   sectionAnchorId,
 } from "@/lib/blog";
 import { articlePathForSlug } from "@/lib/blog-migrations";
@@ -27,6 +25,7 @@ import { buildLocalizedPath, type SiteLocale } from "@/lib/locale";
 import { companyInfo, organizationJsonLd } from "@/lib/company";
 import { enrichmentForReviewArticle } from "@/lib/review-article-enrichment";
 import { relatedReadingForReviewSlug } from "@/lib/related-content";
+import { relatedPublicationReviews } from "@/lib/related-reviews";
 import { datasetJsonLd } from "@/lib/structured-data";
 
 function isSpecLikeHeading(heading: string) {
@@ -79,13 +78,10 @@ export function EditorialArticlePage({
    * noindexed court notes.
    */
   const allowAds = adsAllowedOnReview(article.slug);
-  // Oversample affinity candidates, then keep indexable siblings only.
-  // Otherwise noindex neighbours fill the top-3 slot and orphan live reviews.
-  const related = allowAds
-    ? relatedArticles(blogArticles[locale], article, 12)
-        .filter((entry) => adsAllowedOnReview(entry.slug))
-        .slice(0, 3)
-    : [];
+  // Indexable siblings only, scored by family, topic and brand, with a
+  // coverage pass so no indexable review is left without an inbound link.
+  // Noindexed court notes keep an empty grid, as before.
+  const related = relatedPublicationReviews(locale, article.slug);
   const inArticleAdAfterIndex =
     allowAds && sections.length >= 5 ? 2 : -1;
 
