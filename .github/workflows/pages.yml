@@ -88,6 +88,8 @@ jobs:
     needs: build
     if: needs.build.outputs.stale != 'true'
     runs-on: ubuntu-latest
+    # Bound how long this job can hold the `pages` concurrency lock.
+    timeout-minutes: 30
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -112,10 +114,12 @@ jobs:
       # domain. deploy-pages already fails this job if the deployment fails.
       # There is no deployment status to poll from here: GitHub marks this
       # job's github-pages deployment "success" only after the job has ended.
-      # The ?smoke=<sha> query string skips CDN copies (max-age=600) cached
-      # before this deploy, such as a 404 for a slug that is new in this SHA.
+      # Pages can take up to 10 minutes to publish, and the CDN may serve a
+      # cached 404 for up to max-age=600 (query strings do not bypass it),
+      # so retry for 15 minutes before calling the deploy broken.
       - name: Smoke original editorial URLs
         if: steps.tip.outputs.stale != 'true'
+        timeout-minutes: 20
         run: |
           set -euo pipefail
           mapfile -t slugs < <(
@@ -132,11 +136,12 @@ jobs:
           fi
           echo "Smoking ${#slugs[@]} original editorial URLs"
           missing=()
-          for _ in $(seq 1 18); do
+          deadline=$((SECONDS + 900))
+          while :; do
             missing=()
             for slug in "${slugs[@]}"; do
-              url="https://intobadminton.com/review/${slug}/?smoke=${GITHUB_SHA}"
-              code="$(curl -sS --max-time 20 -o /dev/null -w "%{http_code}" "$url" || true)"
+              url="https://intobadminton.com/review/${slug}/"
+              code="$(curl -sS --max-time 10 -o /dev/null -w "%{http_code}" "$url" || true)"
               if [ "$code" != "200" ]; then
                 missing+=("$slug:$code")
               fi
@@ -145,8 +150,11 @@ jobs:
               echo "Live smoke OK for all original editorials"
               exit 0
             fi
+            if [ "$SECONDS" -ge "$deadline" ]; then
+              break
+            fi
             echo "Waiting for Pages/CDN (${#missing[@]} still not 200)..."
-            sleep 10
+            sleep 20
           done
-          echo "::error::Live smoke failed for: ${missing[*]}"
+          echo "::error::Live smoke still failing after 15 minutes: ${missing[*]}"
           exit 1
