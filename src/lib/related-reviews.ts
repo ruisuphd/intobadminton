@@ -41,7 +41,7 @@ const TOPIC_PATTERNS: ReadonlyArray<readonly [ReviewTopic, RegExp]> = [
     "racket",
     /racket|balance|astrox|nanoflare|arcsaber|thunder|drivex|tour-series|halbertec|axforce|bladex|auraspeed/,
   ],
-  ["play", /rules|footwork|glossary|world-tour/],
+  ["play", /rules|footwork|glossary|world-tour|scoring/],
   ["gear", /bag|equipment|depreciation|reviews/],
 ];
 

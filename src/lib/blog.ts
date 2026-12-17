@@ -7,6 +7,7 @@ export const blogSlugs = [
   "anta-dingyin-1000-racket-review",
   "asics-blast-ff-3-badminton-shoes-review",
   "babolat-satelite-blast-racket-review",
+  "badminton-3x15-scoring-explained",
   "badminton-bag-loadout",
   "badminton-equipment-for-kids",
   "badminton-footwork-fundamentals-and-drills",
