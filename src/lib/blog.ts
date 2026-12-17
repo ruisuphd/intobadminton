@@ -1,4 +1,5 @@
 import type { SiteLocale } from "@/lib/locale";
+import type { EquipmentCategory } from "@/lib/taxonomy";
 import blogArticlesData from "@/data/blog-articles.json";
 
 export const blogSlugs = [
@@ -117,6 +118,7 @@ export const blogSlugs = [
   "li-ning-l66-string-first-look",
   "li-ning-l69-string-review",
   "li-ning-li-jian-dual-pack-racket-review",
+  "li-ning-lt61-power-string-review",
   "li-ning-lt66-power-string-review",
   "li-ning-mirage-ii-pro-shoes-review",
   "li-ning-no-1-string-review",
@@ -247,6 +249,7 @@ export type BlogArticle = {
   factChecks?: BlogFactCheck[];
   comparison?: BlogComparison;
   relatedReviewProductId?: string;
+  catalogFilter?: { brand: string; category: EquipmentCategory };
 };
 
 export const blogArticles: Record<SiteLocale, BlogArticle[]> = {

@@ -21,6 +21,7 @@ import {
   sectionAnchorId,
 } from "@/lib/blog";
 import { articlePathForSlug } from "@/lib/blog-migrations";
+import { catalogCtaLabelFromProduct, catalogHrefFromProduct } from "@/lib/catalog-url";
 import { adsAllowedOnReview } from "@/lib/thin-content";
 import { buildLocalizedPath, type SiteLocale } from "@/lib/locale";
 import { companyInfo, organizationJsonLd } from "@/lib/company";
@@ -183,6 +184,16 @@ export function EditorialArticlePage({
                 product={enrichment.product}
                 quizPath={buildLocalizedPath(locale, "/quiz/")}
               />
+            )}
+            {!enrichment && article.catalogFilter && (
+              <div className="flex flex-wrap gap-3">
+                <Link href={catalogHrefFromProduct(article.catalogFilter)} className="btn-secondary">
+                  {catalogCtaLabelFromProduct(article.catalogFilter)}
+                </Link>
+                <Link href={buildLocalizedPath(locale, "/quiz/")} className="btn-primary">
+                  Start the finder
+                </Link>
+              </div>
             )}
             {tocItems.length > 0 && <ArticleToc items={tocItems} />}
             {article.comparison && article.comparison.rows.length > 0 && (

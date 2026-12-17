@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated": "2026-11-08",
+  "updated": "2026-12-17",
   "coverage": {
-    "minArticleSlugs": 200,
+    "minArticleSlugs": 205,
     "minE2eGuards": 15,
     "requireReviewMapParity": true,
     "requireFeaturedParity": true,
@@ -870,7 +870,8 @@
       "slug": "li-ning-lt66-power-string-review",
       "expectCatalogHref": "/catalog/?cat=string&brand=Li-Ning",
       "expectMinRelatedReading": 3,
-      "note": "Auto-synced mapped corpus row — Sprint 61"
+      "expectUnmapped": true,
+      "note": "Editorial only until the Power variant has verified pricing and tension data."
     },
     {
       "id": "li-ning-thunder-100-gen-2-vs-gen-1",
@@ -2048,6 +2049,15 @@
       "expectProductId": "vic-tk-boom-max",
       "expectEquipmentFinderPanel": true,
       "expectCatalogLinkPattern": "browse victor"
+    },
+    {
+      "id": "li-ning-lt61-power-string-review",
+      "slug": "li-ning-lt61-power-string-review",
+      "expectCatalogHref": "/catalog/?cat=string&brand=Li-Ning",
+      "expectMinRelatedReading": 3,
+      "note": "Editorial only until the Power variant has verified pricing and tension data.",
+      "expectUnmapped": true,
+      "expectCatalogLinkPattern": "browse li-ning"
     }
   ],
   "minArticleSlugs": 187

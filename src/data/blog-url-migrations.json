@@ -451,6 +451,11 @@
       "destination": "/review/bonny-snake-breath/"
     },
     {
+      "slug": "li-ning-lt61-power-string-review",
+      "type": "editorial",
+      "destination": "/comparisons/li-ning-lt61-power-string-review/"
+    },
+    {
       "slug": "li-ning-lt66-power-string-review",
       "type": "editorial",
       "destination": "/comparisons/li-ning-lt66-power-string-review/"
@@ -842,6 +847,14 @@
     {
       "source": "/comparisons/li-ning-axforce-90-new-5u-deep-dive/",
       "destination": "/review/li-ning-axforce-90-new-review/"
+    },
+    {
+      "source": "/product/ln-lt66-power-string/",
+      "destination": "/review/li-ning-lt66-power-string-review/"
+    },
+    {
+      "source": "/review/ln-lt66-power-string/",
+      "destination": "/review/li-ning-lt66-power-string-review/"
     }
   ]
 }

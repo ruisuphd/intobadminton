@@ -3,8 +3,7 @@
  * Reports review articles without a catalogue mapping in
  * `src/data/blog-review-product-map.json`.
  *
- * Explainer slugs in `src/data/explainer-review-slugs.json` are intentional
- * (no single catalogue SKU) and excluded from actionable unmapped counts.
+ * Explainers and reviews with a brand/category filter have no single SKU.
  *
  * Exit 0 with warnings (default) or exit 1 when --strict.
  */
@@ -34,14 +33,25 @@ const explainerSlugs = new Set(
   )
 );
 const catalogIds = new Set(products.map((p) => p.id));
+const intentionallyUnmapped = new Set(explainerSlugs);
+for (const { slug, catalogFilter } of articles) {
+  if (!catalogFilter) continue;
+  const hasAlternatives = products.some(
+    (p) => p.brand === catalogFilter.brand && p.category === catalogFilter.category
+  );
+  if (!hasAlternatives || map[slug]) {
+    throw new Error(`${slug}: invalid category-only review link`);
+  }
+  intentionallyUnmapped.add(slug);
+}
 
 const slugs = articles.map((a) => a.slug);
 const mapped = new Set(Object.keys(map));
 const unmapped = slugs.filter((slug) => !mapped.has(slug));
-const actionableUnmapped = unmapped.filter((slug) => !explainerSlugs.has(slug));
-const intentionalUnmapped = unmapped.filter((slug) => explainerSlugs.has(slug));
+const actionableUnmapped = unmapped.filter((slug) => !intentionallyUnmapped.has(slug));
+const intentionalUnmapped = unmapped.filter((slug) => intentionallyUnmapped.has(slug));
 
-const mappableTotal = slugs.length - explainerSlugs.size;
+const mappableTotal = slugs.length - intentionalUnmapped.length;
 const pct = mappableTotal
   ? Math.round((mapped.size / mappableTotal) * 100)
   : 0;
@@ -50,7 +60,7 @@ console.log(
   `Review product map: ${mapped.size}/${mappableTotal} mappable slugs mapped (${pct}%)`
 );
 console.log(
-  `Intentional explainer slugs without map: ${intentionalUnmapped.length}`
+  `Intentional slugs without map: ${intentionalUnmapped.length}`
 );
 
 if (actionableUnmapped.length > 0) {
@@ -64,7 +74,7 @@ if (actionableUnmapped.length > 0) {
 }
 
 if (intentionalUnmapped.length > 0 && actionableUnmapped.length === 0) {
-  console.log("Explainer slugs (intentional, no product map):");
+  console.log("Explainers and category-only reviews:");
   for (const slug of intentionalUnmapped) {
     console.log(`  - ${slug}`);
   }

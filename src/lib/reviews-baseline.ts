@@ -113,7 +113,7 @@ export function reviewArticleCount(): number {
   return blogArticles.en.length;
 }
 
-/** Product-mapped review slug → brand+category catalog exit; otherwise `/catalog/`. */
+/** Reviews can link to a brand and category without recommending a specific product. */
 export function catalogHrefFromReviewSlug(slug: string): string {
   const productId = reviewProductIdForBlog(slug);
   if (productId) {
@@ -127,7 +127,8 @@ export function catalogHrefFromReviewSlug(slug: string): string {
     if (product) return catalogHrefFromProduct(product);
   }
 
-  return "/catalog/";
+  const filter = getBlogArticle("en", slug)?.catalogFilter;
+  return filter ? catalogHrefFromProduct(filter) : "/catalog/";
 }
 
 export function validateReviewsBaselineFile(

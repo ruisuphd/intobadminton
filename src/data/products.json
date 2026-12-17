@@ -3292,42 +3292,6 @@
     }
   },
   {
-    "id": "ln-lt66-power-string",
-    "category": "string",
-    "name": "LT66 Power String",
-    "brand": "Li-Ning",
-    "priceUsd": 12,
-    "gaugeMm": 0.66,
-    "feel": "hard",
-    "repulsion": "very_high",
-    "control": "high",
-    "durability": "high",
-    "tensionRangeLbs": {
-      "min": 22,
-      "max": 30
-    },
-    "launchYear": 2025,
-    "regionAvailability": [
-      "cn",
-      "sg"
-    ],
-    "officialSourceUrl": "https://en.lining.com/badminton/strings",
-    "lastVerifiedAt": "2026-05-19",
-    "verificationStatus": "editor_verified",
-    "minRecommendedLevel": "competitive",
-    "maxRecommendedLevel": "pro_oriented",
-    "bestFor": [
-      "power",
-      "attack",
-      "stiff_response"
-    ],
-    "sourceUrls": [
-      "https://en.lining.com/badminton/strings"
-    ],
-    "editorNote": "Power-tier coated 0.66mm string from Li-Ning's new LT (coated) family. Firmer feel than L66, higher repulsion for attack-focused players.",
-    "reviewCount": 0
-  },
-  {
     "id": "ln-okay-1-shuttle",
     "category": "shuttle",
     "name": "OKAY 1 Synthetic Shuttle",
