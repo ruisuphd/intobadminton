@@ -309,6 +309,13 @@ const STATIC_ENTRIES: SearchEntry[] = [
     keywords: ["running shoes", "trainers", "heel drop", "grip"],
   },
   {
+    title: "Badminton shoe size chart",
+    href: "/guides/badminton-shoe-size-chart/",
+    kind: "guide",
+    summary: "Yonex's official size chart and Victor's last and width system.",
+    keywords: ["size chart", "shoe size", "sizing", "eu", "uk", "us", "cm"],
+  },
+  {
     title: "Wide feet badminton shoes",
     href: "/guides/wide-feet-badminton-shoes/",
     kind: "guide",

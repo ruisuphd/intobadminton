@@ -58,6 +58,13 @@ const guides = [
       "A practical comparison of running-shoe design vs court-shoe design: outsole compounds, heel-to-toe drop, lateral cage, and when it is safe to wear runners at all. Links into the shoe-fit cluster and best-shoes hub.",
   },
   {
+    href: "/guides/badminton-shoe-size-chart/",
+    title: "Badminton shoe size chart",
+    desc: "Yonex's official size chart and Victor's last and width system.",
+    long:
+      "Convert Yonex shoe sizes between Japan, the US, the UK and the EU. Read Victor's width codes, compare regional size ranges and check how the shoes fit.",
+  },
+  {
     href: "/guides/racket-balance/",
     title: "Racket balance and flex",
     desc: "Head weight, shaft stiffness, and how they show up in play.",
