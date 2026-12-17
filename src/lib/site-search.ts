@@ -298,8 +298,12 @@ const STATIC_ENTRIES: SearchEntry[] = [
     title: "What rackets pro badminton players use",
     href: "/guides/pro-badminton-player-gear/",
     kind: "guide",
-    summary: "Sponsor-listed rackets, strings and shoes for top Yonex players.",
-    keywords: ["pro", "players", "an se young", "shi yu qi", "yamaguchi", "chen yu fei", "what racket", "sponsor"],
+    summary: "Compare the kit Yonex lists for ten badminton players.",
+    keywords: [
+      "pro", "players", "what racket", "sponsor", "an se young", "shi yu qi",
+      "akane yamaguchi", "viktor axelsen", "chen yu fei", "kunlavut vitidsarn",
+      "alex lanier", "carolina marin", "carolina marín", "seo seung jae", "aaron chia",
+    ],
   },
   {
     title: "Badminton shoes and footwork",

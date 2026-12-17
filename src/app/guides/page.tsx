@@ -67,9 +67,9 @@ const guides = [
   {
     href: "/guides/pro-badminton-player-gear/",
     title: "What rackets pro players use",
-    desc: "Sponsor-listed rackets, strings and shoes for top Yonex players.",
+    desc: "Compare the kit Yonex lists for ten badminton players.",
     long:
-      "The racket, string, shoes and grip that Yonex lists for An Se Young, Shi Yu Qi, Akane Yamaguchi and other top players, with a link to each sponsor page, what Victor says about its players, and why a pro's frame may not suit your game.",
+      "See which rackets Yonex lists for An Se Young, Shi Yu Qi and Viktor Axelsen, then try three shots to compare a new racket with your own.",
   },
   {
     href: "/guides/season-refresh/",
