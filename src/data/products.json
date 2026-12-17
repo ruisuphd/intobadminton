@@ -9581,7 +9581,7 @@
     "officialSourceUrl": "https://lining.com/badminton/",
     "lastVerifiedAt": "2026-07-21",
     "verificationStatus": "needs_review",
-    "minRecommendedLevel": "beginner",
+    "minRecommendedLevel": "recreational",
     "maxRecommendedLevel": "club",
     "bestFor": [
       "beginner_attack",
@@ -9813,7 +9813,7 @@
     "officialSourceUrl": "https://store.lining.com/goods/detail?spuId=10351325",
     "lastVerifiedAt": "2026-12-12",
     "verificationStatus": "editor_verified",
-    "minRecommendedLevel": "beginner",
+    "minRecommendedLevel": "recreational",
     "maxRecommendedLevel": "club",
     "bestFor": [
       "control",
