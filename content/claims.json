@@ -242,15 +242,29 @@
       "usedOn": ["/blog/yonex-grip-sizes-explained/"]
     },
     {
-      "id": "victor-wide-sole-width-thresholds",
-      "label": "Victor's sole width above which a wide last is suggested",
-      "value": "women 9-9.5 cm (235-260 mm shoes); men 10-11 cm (270-305 mm shoes)",
+      "id": "yonex-usa-shoe-size-chart",
+      "label": "Yonex USA shoe size conversions",
+      "value": "Japan 22 to 32; US men 4 to 14; US women 5.5 to 11; UK 2.5 to 13; EU 35 to 48",
       "sourceTier": 3,
       "source": {
-        "name": "Victor Footwear Development Department, Advanced Shoe-Picking Tips",
-        "url": "https://www.victorsport.com/blog/article/advanced-shoe-picking-tips-that-even-experienced-players-might-have-missed",
-        "accessedAt": "2026-12-12",
-        "quote": "female soles wider than 9-9.5 cm (shoe size 235-260 mm) and male soles wider than 10-11 cm (shoe size 270-305 mm) are considered wide soles and wide-last badminton shoes are a better choice for them"
+        "name": "Yonex USA, Shoe Size Chart",
+        "url": "https://cdn.shopify.com/s/files/1/0710/8457/2893/files/DTC_SizeChart_Shoes.pdf",
+        "accessedAt": "2026-12-17",
+        "quote": "MEN’S SHOE SIZE CHART",
+        "editorialNote": "The PDF linked from the Yonex USA Power Cushion 65 Z4 men's page contains both charts. Japan, UK and EU match across all 19 columns. The women's US row has seven bullets after 11. The PDF gives no fitting instructions."
+      },
+      "usedOn": ["/guides/badminton-shoe-size-chart/"]
+    },
+    {
+      "id": "victor-last-width-codes",
+      "label": "Victor shoe last width codes",
+      "value": "2.0 Slim, 2.5 Standard, 3.0 Wide, 3.5 Square Toe Wide",
+      "sourceTier": 3,
+      "source": {
+        "name": "Victor US and Canada, Three Tips for Choosing the Right Badminton Shoes",
+        "url": "https://ca.victorsport.com/blog/article/threetipsforchoosingtherightbadmintonshoes-4",
+        "accessedAt": "2026-12-17",
+        "quote": "Slim 2.0, Standard 2.5, Wide 3.0, and Square Toe Wide 3.5"
       },
       "usedOn": ["/guides/badminton-shoe-size-chart/"]
     },
@@ -260,10 +274,36 @@
       "value": "U-Shape and V-Shape lasts in narrow, standard and wide",
       "sourceTier": 3,
       "source": {
-        "name": "Victor Footwear R&D, A Guide to Shoe Last",
-        "url": "https://www.victorsport.com/blog/article/aguidetoshoelast",
-        "accessedAt": "2026-12-12",
-        "quote": "VICTOR offers two different lasts, the U-Shape last and the V-Shape last. The two types are further categorized into narrow last, standard last and wide last."
+        "name": "Victor US and Canada, A Guide to Shoe Last",
+        "url": "https://ca.victorsport.com/blog/article/aguidetoshoelast-5",
+        "accessedAt": "2026-12-17",
+        "quote": "the U-Shape last and the V-Shape last. The two types are further categorized into narrow last, standard last and wide last."
+      },
+      "usedOn": ["/guides/badminton-shoe-size-chart/"]
+    },
+    {
+      "id": "victor-a970-nitrolite-cps-i-australia",
+      "label": "Victor A970 NitroLite CPS I size range in Australia",
+      "value": "EU 35 to 48 (220 to 315 mm)",
+      "sourceTier": 1,
+      "source": {
+        "name": "Victor Australia, A970NITROLITE CPS I",
+        "url": "https://shop.au.victorsport.com/products/a970nitrolite-cps-i",
+        "accessedAt": "2026-12-17",
+        "quote": "EUR 35-48 220-315mm"
+      },
+      "usedOn": ["/guides/badminton-shoe-size-chart/"]
+    },
+    {
+      "id": "victor-a970-nitrolite-cps-i-us-canada",
+      "label": "Victor A970 NitroLite CPS I size range in the US and Canada",
+      "value": "230 to 300 mm",
+      "sourceTier": 1,
+      "source": {
+        "name": "Victor US and Canada, A970 Nitro Lite CPS I",
+        "url": "https://ca.victorsport.com/product/victor-capsule-collection-badminton-shoes-a970nitrolite-cps-i",
+        "accessedAt": "2026-12-17",
+        "quote": "230-300mm"
       },
       "usedOn": ["/guides/badminton-shoe-size-chart/"]
     }

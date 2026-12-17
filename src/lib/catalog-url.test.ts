@@ -269,4 +269,11 @@ describe("catalog-url", () => {
   it("builds glossary guide catalog href", () => {
     expect(catalogHrefFromGuideSlug("glossary")).toBe("/catalog/?cat=racket");
   });
+
+  it("routes the shoe size chart CTA through the guide filters only", () => {
+    const slug = "badminton-shoe-size-chart";
+    expect(catalogHrefFromGuideSlug(slug)).toBe("/catalog/?cat=shoes");
+    expect(catalogCtaLabelFromGuideSlug(slug)).toBe("Browse shoes in catalog");
+    expect(catalogHrefFromBestSlug(slug)).toBe("/catalog/");
+  });
 });

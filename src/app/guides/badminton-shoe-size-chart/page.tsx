@@ -8,16 +8,16 @@ import { GuideTocAnchor } from "@/components/GuideTocAnchor";
 const PATH = "/guides/badminton-shoe-size-chart/";
 const HEADLINE = "Badminton shoe size chart: Yonex and Victor";
 const DESCRIPTION =
-  "Yonex's official US, Japan (cm), UK and EU shoe size chart, Victor's last and width system, and how to measure your foot before you buy badminton shoes online.";
+  "Convert Yonex shoe sizes between Japan, the US, the UK and the EU. Learn how to read Victor width codes and check the fit of badminton shoes.";
 
 const LINK = "text-[var(--color-accent)] underline";
 
-/** Source: Yonex USA "Shoe Size Chart" PDF, read 2026-12-12. */
+/** Size labels from the Yonex USA chart, checked 2026-12-17. */
 const YONEX_MEN_US = [
   "4", "4.5", "5", "5.5", "6", "6.5", "7", "7.5", "8", "8.5",
   "9", "9.5", "10", "10.5", "11", "11.5", "12", "13", "14",
 ];
-const YONEX_JAPAN_CM = [
+const YONEX_JAPAN = [
   "22", "22.5", "23", "23.5", "24", "24.5", "25", "25.5", "26", "26.5",
   "27", "27.5", "28", "28.5", "29", "29.5", "30", "31", "32",
 ];
@@ -29,7 +29,7 @@ const YONEX_EU = [
   "35", "36", "37", "37.5", "38", "39", "39.5", "40", "40.5", "41",
   "42", "43", "44", "44.5", "45", "45.5", "46", "47", "48",
 ];
-/** Women's US sizes cover the first 12 Japan sizes (22 to 27.5 cm). */
+/** Women's US sizes cover the first 12 Japanese sizes. */
 const YONEX_WOMEN_US = [
   "5.5", "6", "6.5", "7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11",
 ];
@@ -38,10 +38,14 @@ const YONEX_CHART_URL =
   "https://cdn.shopify.com/s/files/1/0710/8457/2893/files/DTC_SizeChart_Shoes.pdf";
 const YONEX_CHART_PAGE_URL =
   "https://us.yonex.com/products/power-cushion-65-z4-mens";
-const VICTOR_LAST_GUIDE_URL =
-  "https://www.victorsport.com/blog/article/advanced-shoe-picking-tips-that-even-experienced-players-might-have-missed";
+const VICTOR_FIT_URL =
+  "https://ca.victorsport.com/blog/article/threetipsforchoosingtherightbadmintonshoes-4";
 const VICTOR_SHOE_LAST_URL =
-  "https://www.victorsport.com/blog/article/aguidetoshoelast";
+  "https://ca.victorsport.com/blog/article/aguidetoshoelast-5";
+const VICTOR_A970_AU_URL =
+  "https://shop.au.victorsport.com/products/a970nitrolite-cps-i";
+const VICTOR_A970_CA_URL =
+  "https://ca.victorsport.com/product/victor-capsule-collection-badminton-shoes-a970nitrolite-cps-i";
 
 export const metadata: Metadata = editorialPageMetadata({
   path: PATH,
@@ -63,16 +67,16 @@ export default function BadmintonShoeSizeChartGuide() {
             text: "Stand on paper with your weight on the foot, mark the back of the heel and the tip of the longest toe, and measure the distance. Do both feet and use the longer one.",
           },
           {
-            name: "Find that length in the brand's own chart",
-            text: "Yonex lists a Japan size in centimetres beside its US, UK and EU sizes. Start from the centimetre row rather than from the size you wear in another brand.",
+            name: "Check which size the shop uses",
+            text: "For Yonex, find the size on a pair that fits and read across to the shop's sizing system. The Japan column lists shoe sizes. The chart does not say how to convert a foot measurement into a size.",
           },
           {
-            name: "Check the last and width",
-            text: "Victor labels each shoe with a last type (U, V or F shape) and a width number. Match those to your foot shape before you pick a length.",
+            name: "Check the shape and width",
+            text: "For Victor, check the model's last and width code. For example, V-Shape 2.5 means a V-shaped last with a standard width.",
           },
           {
             name: "Try the shoe on with your playing socks",
-            text: "Charts give a starting point only. Both brands say fit varies by model, so try on in a shop or buy where returns are easy.",
+            text: "Try both shoes on. Check for space in front of your toes, pressure across your forefoot and movement at the heel.",
           },
         ]}
       />
@@ -90,51 +94,53 @@ export default function BadmintonShoeSizeChartGuide() {
         </h1>
         <GuideTocAnchor />
         <p className="text-[var(--color-muted)] leading-relaxed">
-          Badminton shoes are often bought online, and a size that fits in
-          one brand can be wrong in another. This page puts the size
-          information each brand publishes on its own website in one place,
-          with a link to every source so you can check the original. It only
-          includes figures the brands publish themselves; where a brand does
-          not publish a chart, this page says so rather than filling the gap.
+          If your Yonex shoes say US 9, check whether that means men&rsquo;s
+          or women&rsquo;s before you order the same size online. In the
+          Yonex chart, a men&rsquo;s US 9 is EU 42 and a women&rsquo;s US 9
+          is EU 40. If you are switching to Victor, check the shape and width
+          of the model as well as the size.
         </p>
 
         <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Measure your foot first
         </h2>
         <p className="text-[var(--color-muted)] leading-relaxed">
-          Measure in centimetres, late in the day, wearing the socks you play
-          in. Stand with your weight on the foot, mark the back of the heel
-          and the tip of the longest toe on a sheet of paper, and measure
-          between the marks. Measure both feet and use the longer one. The
-          centimetre figure is the most useful number you can take into a
-          size chart, because it does not change between countries.
+          Wear your playing socks and stand on a sheet of paper. Ask someone
+          to mark the back of your heel and the tip of your longest toe while
+          you keep your weight on that foot. Measure the distance between the
+          marks in centimetres. Repeat for the other foot and keep the longer
+          measurement handy.
+        </p>
+        <p className="text-[var(--color-muted)] leading-relaxed">
+          If a shop asks for foot length, give it that measurement. If it
+          asks for a shoe size, check the label on a pair that fits you.
+          When you have only a foot measurement, ask the shop which size to
+          try in the exact model you want.
         </p>
 
         <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Yonex shoe size chart
         </h2>
         <p className="text-[var(--color-muted)] leading-relaxed">
-          Yonex USA links a shoe size chart from its product pages (for
-          example the{" "}
-          <a href={YONEX_CHART_PAGE_URL} className={LINK} rel="noopener noreferrer">
-            Power Cushion 65 Z4 men&rsquo;s page
-          </a>
-          ). The table below copies the{" "}
+          Find your current Yonex size in the table and read across to the
+          column the shop uses. For example, UK 8.5 corresponds to Japan 27,
+          US men&rsquo;s 9, US women&rsquo;s 10.5 and EU 42. The{" "}
           <a href={YONEX_CHART_URL} className={LINK} rel="noopener noreferrer">
-            Yonex chart
+            Yonex USA chart
           </a>{" "}
-          as published, read on 12 December 2026. The Japan row is the foot
-          length in centimetres.
+          lists Japanese shoe sizes. It gives no instructions for choosing
+          a size from foot length, so a measurement of 27 cm alone cannot
+          tell you whether Japan 27 will fit.
         </p>
 
         <div className="overflow-x-auto card">
           <table className="w-full min-w-[30rem] text-left text-sm">
             <caption className="p-4 text-left text-[var(--text)] font-medium">
-              Yonex men&rsquo;s shoe sizes (source: Yonex USA size chart)
+              Yonex USA shoe size conversions for men and women
             </caption>
             <thead className="border-b border-[color:var(--line-strong)] text-[var(--text)]">
               <tr>
-                <th className="p-3">Japan (cm)</th>
+                <th className="p-3">Japan</th>
                 <th className="p-3">US men</th>
                 <th className="p-3">US women</th>
                 <th className="p-3">UK</th>
@@ -142,12 +148,12 @@ export default function BadmintonShoeSizeChartGuide() {
               </tr>
             </thead>
             <tbody className="text-[var(--color-muted)]">
-              {YONEX_JAPAN_CM.map((cm, i) => (
+              {YONEX_JAPAN.map((size, i) => (
                 <tr
-                  key={cm}
+                  key={size}
                   className="border-b border-[color:var(--line)]"
                 >
-                  <td className="p-3 font-medium text-[var(--text)]">{cm}</td>
+                  <td className="p-3 font-medium text-[var(--text)]">{size}</td>
                   <td className="p-3">{YONEX_MEN_US[i]}</td>
                   <td className="p-3">{YONEX_WOMEN_US[i] ?? "–"}</td>
                   <td className="p-3">{YONEX_UK[i]}</td>
@@ -166,108 +172,100 @@ export default function BadmintonShoeSizeChartGuide() {
         </p>
 
         <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
-          Victor: last shape and width matter as much as length
+          How to read Victor shoe width codes
         </h2>
         <p className="text-[var(--color-muted)] leading-relaxed">
-          Victor&rsquo;s own site does not publish a single cross-country
-          conversion table that this page could find. Its product pages list
-          each model&rsquo;s range in EU sizes and millimetres instead (for
-          example, the A970 NitroLite CPS I page lists EU 35 to 48 and 220 to
-          315 mm). What Victor does publish is a last system: every shoe is
-          built on a{" "}
+          A last is the mould that gives a shoe its shape. Victor&rsquo;s{" "}
           <a href={VICTOR_SHOE_LAST_URL} className={LINK} rel="noopener noreferrer">
-            U shape or V shape last
-          </a>
-          , in narrow, standard or wide versions, plus a women&rsquo;s last
-          marked F. Victor&rsquo;s{" "}
-          <a href={VICTOR_LAST_GUIDE_URL} className={LINK} rel="noopener noreferrer">
-            footwear team&rsquo;s guide
+            guide to shoe lasts
           </a>{" "}
-          matches foot shapes to lasts like this:
+          describes U-shaped and V-shaped lasts. If you like a snug fit,
+          try the V shape first. If you need more room, try the U shape.
+          Look for a number alongside the letter. That is the width code.
         </p>
 
         <div className="overflow-x-auto card">
-          <table className="w-full min-w-[30rem] text-left text-sm">
+          <table className="w-full text-left text-sm">
             <caption className="p-4 text-left text-[var(--text)] font-medium">
-              Victor last by foot shape (source: Victor footwear guide)
+              Width codes from Victor&rsquo;s{" "}
+              <a href={VICTOR_FIT_URL} className={LINK} rel="noopener noreferrer">
+                footwear guide
+              </a>
             </caption>
             <thead className="border-b border-[color:var(--line-strong)] text-[var(--text)]">
               <tr>
-                <th className="p-3">Toe shape</th>
-                <th className="p-3">Standard width</th>
-                <th className="p-3">Wide</th>
+                <th className="p-3">Code</th>
+                <th className="p-3">Victor width</th>
               </tr>
             </thead>
             <tbody className="text-[var(--color-muted)]">
               <tr className="border-b border-[color:var(--line)]">
-                <td className="p-3 font-medium text-[var(--text)]">
-                  Square (toes of similar length)
-                </td>
-                <td className="p-3">U shape 2.5 or 3.0, by how it feels on</td>
-                <td className="p-3">U shape 3.5</td>
+                <td className="p-3 font-medium text-[var(--text)]">2.0</td>
+                <td className="p-3">Slim</td>
               </tr>
               <tr className="border-b border-[color:var(--line)]">
-                <td className="p-3 font-medium text-[var(--text)]">Round</td>
-                <td className="p-3">U shape 2.5</td>
-                <td className="p-3">U shape 3.0</td>
+                <td className="p-3 font-medium text-[var(--text)]">2.5</td>
+                <td className="p-3">Standard</td>
               </tr>
               <tr className="border-b border-[color:var(--line)]">
-                <td className="p-3 font-medium text-[var(--text)]">
-                  Pointed (longest toe stands out)
-                </td>
-                <td className="p-3">V shape 2.5</td>
-                <td className="p-3">V shape 3.0</td>
+                <td className="p-3 font-medium text-[var(--text)]">3.0</td>
+                <td className="p-3">Wide</td>
               </tr>
               <tr>
-                <td className="p-3 font-medium text-[var(--text)]">
-                  Women&rsquo;s last
-                </td>
-                <td className="p-3">F shape 2.5</td>
-                <td className="p-3">Not listed</td>
+                <td className="p-3 font-medium text-[var(--text)]">3.5</td>
+                <td className="p-3">Square Toe Wide</td>
               </tr>
             </tbody>
           </table>
         </div>
         <p className="text-[var(--color-muted)] leading-relaxed">
-          The same Victor guide gives a rough line for a wide foot: a
-          women&rsquo;s sole wider than 9 to 9.5 cm (for shoe sizes 235 to
-          260 mm) or a men&rsquo;s sole wider than 10 to 11 cm (for 270 to
-          305 mm). It adds that the line should move for very small or very
-          large feet, and recommends trying shoes on at a Victor stockist.
-          You can find the last code on the label inside a Victor shoe.
+          Take the Victor A970 NitroLite CPS I. Both regional pages below
+          describe it as V-Shape 2.5, which means a V-shaped last with a
+          standard width. The size ranges differ:
+        </p>
+        <ul className="list-disc pl-6 space-y-2 text-[var(--color-muted)] leading-relaxed">
+          <li>
+            <a href={VICTOR_A970_AU_URL} className={LINK} rel="noopener noreferrer">
+              Victor Australia
+            </a>{" "}
+            lists EU 35 to 48 (220 to 315 mm).
+          </li>
+          <li>
+            <a href={VICTOR_A970_CA_URL} className={LINK} rel="noopener noreferrer">
+              Victor US and Canada
+            </a>{" "}
+            lists 230 to 300 mm.
+          </li>
+        </ul>
+        <p className="text-[var(--color-muted)] leading-relaxed">
+          For example, 305 mm falls within the Australian range but outside
+          the North American one. Check the sizes on offer where you plan to
+          buy. The endpoints of a range alone cannot tell you which EU size
+          corresponds to 305 mm.
         </p>
 
         <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
-          Li-Ning
+          What to check when you try the shoes on
         </h2>
         <p className="text-[var(--color-muted)] leading-relaxed">
-          This page could not find a shoe size chart on Li-Ning&rsquo;s own
-          website, so it does not reproduce one. Charts on shop and
-          distributor sites are not included here because they cannot be
-          checked against a Li-Ning source. If you are buying Li-Ning shoes,
-          use the chart on the page of the shop you buy from, compare it in
-          centimetres with your measured foot, and check the shop&rsquo;s
-          returns policy before you order.
+          Put on both shoes with your playing socks and lace them up. Stand
+          and check the space in front of your longest toe. Walk a few steps
+          and bend your forefoot. Does the upper press on your toes? Does
+          your heel lift as you step forward?
         </p>
-
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
-          Why the same EU size can fit differently
-        </h2>
         <p className="text-[var(--color-muted)] leading-relaxed">
-          A size label is a brand&rsquo;s own conversion, and brands do not
-          all round the same way. Width is a separate question again, which
-          is why Victor numbers its lasts and why Yonex sells some models in
-          a wide version. If you are between sizes, or your forefoot feels
-          tight, read the{" "}
+          If there is room in front of your toes but the sides pinch, try
+          a wider fit at the same length. Compare it with the next size up
+          and check whether your heel slips in the longer pair. The{" "}
           <Link href="/guides/wide-feet-badminton-shoes/" className={LINK}>
             wide feet guide
           </Link>{" "}
-          before you size up: a longer shoe can fix a tight forefoot but
-          leave your heel slipping.
+          covers other options. If you order online, check whether the shop
+          accepts returns after an indoor fitting.
         </p>
 
         <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
-          Sources
+          Sources checked on 17 December 2026
         </h2>
         <ul className="list-disc pl-6 space-y-2 text-[var(--color-muted)] leading-relaxed">
           <li>
@@ -275,27 +273,36 @@ export default function BadmintonShoeSizeChartGuide() {
             <a href={YONEX_CHART_URL} className={LINK} rel="noopener noreferrer">
               Shoe Size Chart (PDF)
             </a>
-            , linked from Yonex USA shoe product pages. Read 12 December 2026.
+            , linked from the{" "}
+            <a href={YONEX_CHART_PAGE_URL} className={LINK} rel="noopener noreferrer">
+              Power Cushion 65 Z4 men&rsquo;s page
+            </a>
+            .
           </li>
           <li>
-            Victor,{" "}
-            <a href={VICTOR_LAST_GUIDE_URL} className={LINK} rel="noopener noreferrer">
-              Advanced Shoe-Picking Tips That Even Experienced Players Might
-              Have Missed
+            Victor US and Canada,{" "}
+            <a href={VICTOR_FIT_URL} className={LINK} rel="noopener noreferrer">
+              Three Tips for Choosing the Right Badminton Shoes
             </a>{" "}
-            (Footwear Development Department, 19 December 2022). Read 12
-            December 2026.
+            (Footwear Development Department, 2 October 2025).
           </li>
           <li>
-            Victor,{" "}
+            Victor US and Canada,{" "}
             <a href={VICTOR_SHOE_LAST_URL} className={LINK} rel="noopener noreferrer">
               A Guide to Shoe Last
             </a>{" "}
-            (Footwear R&amp;D, 18 September 2025). Read 12 December 2026.
+            (Footwear R&amp;D, 2 October 2025).
           </li>
           <li>
-            Victor A970 NitroLite CPS I product page, victorsport.com, for
-            the EU and millimetre size range. Read 12 December 2026.
+            Victor A970 NitroLite CPS I specifications for{" "}
+            <a href={VICTOR_A970_AU_URL} className={LINK} rel="noopener noreferrer">
+              Australia
+            </a>{" "}
+            and the{" "}
+            <a href={VICTOR_A970_CA_URL} className={LINK} rel="noopener noreferrer">
+              US and Canada
+            </a>
+            .
           </li>
         </ul>
 
@@ -315,7 +322,11 @@ export default function BadmintonShoeSizeChartGuide() {
           list.
         </p>
 
-        <GuideCatalogCta slug="badminton-shoe-size-chart" />
+        <GuideCatalogCta
+          slug="badminton-shoe-size-chart"
+          heading="Compare badminton shoes"
+          body="Browse shoes by brand and price, or use the finder to narrow down your options."
+        />
       </article>
     </main>
   );

@@ -62,7 +62,7 @@ const guides = [
     title: "Badminton shoe size chart",
     desc: "Yonex's official size chart and Victor's last and width system.",
     long:
-      "Yonex's published US, Japan (cm), UK and EU shoe sizes in one table, Victor's U, V and F shape lasts matched to foot shape, and how to measure your foot before buying online. Every figure links to the brand's own source.",
+      "Convert Yonex shoe sizes between Japan, the US, the UK and the EU. Read Victor's width codes, compare regional size ranges and check how the shoes fit.",
   },
   {
     href: "/guides/racket-balance/",
