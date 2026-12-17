@@ -72,6 +72,13 @@ const guides = [
       "Balance points in millimetres, four shaft-flex tiers with worked examples from Yonex, Victor, and Li-Ning, and how the timing window changes when you move from a 4U head-light frame to a 3U head-heavy frame.",
   },
   {
+    href: "/guides/pro-badminton-player-gear/",
+    title: "What rackets pro players use",
+    desc: "Compare the kit Yonex lists for ten badminton players.",
+    long:
+      "See which rackets Yonex lists for An Se Young, Shi Yu Qi and Viktor Axelsen, then try three shots to compare a new racket with your own.",
+  },
+  {
     href: "/guides/season-refresh/",
     title: "When to refresh gear",
     desc: "Strings, grips, and honest signs it’s time to recheck your setup.",

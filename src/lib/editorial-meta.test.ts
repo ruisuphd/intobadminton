@@ -62,6 +62,7 @@ describe("editorialMetaByPath registry", () => {
       "/compare-guides/yonex-victor-li-ning/",
       "/compare-guides/badminton-vs-tennis-shoes/",
       "/guides/racket-balance/",
+      "/guides/pro-badminton-player-gear/",
       "/guides/string-tension/",
       "/guides/string-feel-vs-durability/",
       "/guides/shoes-footwork/",
