@@ -69,7 +69,12 @@ export function sourceAuthorityForProduct(product: ProductRecord): SourceAuthori
   }
 
   const path = url.pathname.replace(/\/+$/, "") || "/";
-  if (GENERIC_OFFICIAL_PATHS.has(path)) {
+  const genericLiNingPage =
+    product.brand === "Li-Ning" &&
+    (/^\/badminton\/[^/]+$/.test(path) ||
+      path === "/goods/list" ||
+      (path === "/goods/detail" && !/^[1-9]\d*$/.test(url.searchParams.get("spuId") ?? "")));
+  if (GENERIC_OFFICIAL_PATHS.has(path) || genericLiNingPage) {
     return {
       level: "official_brand_page",
       label: "Official brand page, not product-specific",

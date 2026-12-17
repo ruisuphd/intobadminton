@@ -16,14 +16,14 @@
     "id": "lining-official",
     "platform": "official_brand",
     "name": "Li-Ning official product pages",
-    "homepage": "https://shoplining.com/",
+    "homepage": "https://store.lining.com/",
     "language": ["en", "zh"],
     "rightsStatus": "approved",
     "crawlMethod": "manual",
     "allowedUse": ["link", "structured_specs", "short_attribution"],
     "prohibitedUse": ["copy_full_page", "copy_images_without_permission"],
-    "lastCheckedAt": "2026-04-27",
-    "notes": "Confirm regional spec differences before showing availability."
+    "lastCheckedAt": "2026-12-17",
+    "notes": "Li-Ning links to its China store from https://lining.com/badminton/. Use product pages at store.lining.com/goods/detail?spuId=… and check the item code, weight and region. A listed season applies to that item and may differ from the model's first release. Category and search pages cannot verify specifications. This approval does not cover distributors, retailers or retailer-hosted handbooks."
   },
   {
     "id": "victor-official",
