@@ -34,6 +34,60 @@ describe("product data integrity", () => {
     }
   });
 
+  it("distinguishes Li-Ning product pages from category and search links", () => {
+    const product = racket("ln-axforce-10");
+    expect(sourceAuthorityForProduct(product).canVerifySpecs).toBe(true);
+    for (const officialSourceUrl of [
+      "https://en.lining.com/badminton/strings/",
+      "https://www.lining.com/badminton/rackets",
+      "https://w.store.lining.com/goods/list?key=AYAW037",
+      "https://store.lining.com/goods/detail?spuId=",
+    ]) {
+      expect(sourceAuthorityForProduct({ ...product, officialSourceUrl })).toMatchObject({
+        level: "official_brand_page",
+        canVerifySpecs: false,
+      });
+    }
+  });
+
+  it("keeps Li-Ning frame limits separate from the common tension range", () => {
+    const ten = racket("ln-axforce-10");
+    expect(ten.commonStringTensionLbs.max).toBe(26);
+    expect(ten.editorNote).toContain("29 lb for the 4U");
+    expect(ten.editorNote).toContain("28 lb for the 5U");
+    expect(racket("ln-axforce-70").commonStringTensionLbs.max).toBeLessThanOrEqual(29);
+    expect(racket("ln-axforce-cannon").weightClass).toBe("6U");
+  });
+
+  it("does not use a different variant or distributor to verify a Li-Ning product", () => {
+    for (const id of [
+      "ln-axforce-70",
+      "ln-axforce-cannon",
+      "ln-gp100-pro-grip",
+      "li-3d-calibar-900b",
+      "li-aeronaut-9000c",
+    ]) {
+      const product = CATALOGUE.find((candidate) => candidate.id === id)!;
+      expect(product.verificationStatus).toBe("needs_review");
+      expect(sourceAuthorityForProduct(product).canVerifySpecs).toBe(false);
+      for (const url of product.sourceUrls) {
+        expect(["lining.com", "store.lining.com", "intobadminton.com"]).toContain(new URL(url).hostname);
+      }
+    }
+  });
+
+  it("keeps Li-Ning string citations specific to the model", () => {
+    for (const id of ["ln-l64-string", "ln-l66-string", "ln-l69-string", "ln-no-1-string"]) {
+      const product = stringProduct(id);
+      expect(product.sourceUrls).toContain(product.officialSourceUrl);
+      for (const url of product.sourceUrls) {
+        expect(["store.lining.com", "intobadminton.com"]).toContain(new URL(url).hostname);
+      }
+    }
+    expect(stringProduct("ln-l66-string").bestFor).toContain("high_elasticity");
+    expect(stringProduct("ln-l66-string").verificationStatus).toBe("needs_review");
+  });
+
   it("keeps high-traffic Yonex racket specs aligned to official product pages", () => {
     expect(racket("yy-nanoflare-1000z")).toMatchObject({
       name: "Nanoflare 1000 Z",

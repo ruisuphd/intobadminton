@@ -1826,7 +1826,7 @@
       "sg",
       "cn"
     ],
-    "officialSourceUrl": "https://li-ningsports.co.uk/products/li-ning-3d-calibar-900b-black-and-red-racket-aypt383-3",
+    "officialSourceUrl": "https://lining.com/badminton/",
     "lastVerifiedAt": "2026-05-17",
     "verificationStatus": "needs_review",
     "minRecommendedLevel": "club",
@@ -1837,7 +1837,7 @@
       "power"
     ],
     "sourceUrls": [
-      "https://li-ningsports.co.uk/products/li-ning-3d-calibar-900b-black-and-red-racket-aypt383-3"
+      "https://lining.com/badminton/"
     ],
     "editorNote": "Power profile retained pending official page-level verification.",
     "reviewCount": 0,
@@ -1879,7 +1879,7 @@
       "global",
       "cn"
     ],
-    "officialSourceUrl": "https://li-ningsports.co.uk/products/li-ning-aeronaut-9000c-twilight-navy-racket-aypt405-4",
+    "officialSourceUrl": "https://lining.com/badminton/",
     "lastVerifiedAt": "2026-05-17",
     "verificationStatus": "needs_review",
     "minRecommendedLevel": "competitive",
@@ -1890,7 +1890,7 @@
       "power"
     ],
     "sourceUrls": [
-      "https://li-ningsports.co.uk/products/li-ning-aeronaut-9000c-twilight-navy-racket-aypt405-4"
+      "https://lining.com/badminton/"
     ],
     "editorNote": "Advanced power/control profile; confirm exact regional spec before launch.",
     "reviewCount": 0,
@@ -1971,7 +1971,7 @@
     "swingWeightEstimate": "medium",
     "commonStringTensionLbs": {
       "min": 18,
-      "max": 29
+      "max": 26
     },
     "shaftFlexSource": "editor_estimate",
     "launchYear": 2024,
@@ -1993,7 +1993,7 @@
       "https://store.lining.com/goods/detail?spuId=11239212",
       "https://store.lining.com/goods/detail?spuId=11239211"
     ],
-    "editorNote": "Entry-tier of the AxForce (Thunder) family. STD high-elasticity carbon, large frame head, soft shaft, audio explosion contact feedback. Designed as a teaching racket — gives new players real attack experience without flagship-frame punishment. Pearl-white, dark-purple, and black colourways.",
+    "editorNote": "An entry-level attacking racket. Li-Ning lists a maximum of 29 lb for the 4U (AYPU109-4) and 28 lb for the 5U (AYPU105-5). Check the weight on your frame before stringing.",
     "reviewCount": 0
   },
   {
@@ -2043,7 +2043,7 @@
     "sourceUrls": [
       "https://store.lining.com/goods/detail?spuId=9398118"
     ],
-    "editorNote": "First-generation Thunder 100 (2022). Stiff shaft, head-heavy, demanding sweet spot. Gen 2 (2024) lowers the entry threshold meaningfully while preserving attack identity.",
+    "editorNote": "First-generation Thunder 100. Stiff shaft, head-heavy, demanding sweet spot. Li-Ning lists a maximum of 30 lb for the 4U (AYPT235-4).",
     "reviewCount": 0
   },
   {
@@ -2775,7 +2775,7 @@
     "sourceUrls": [
       "https://store.lining.com/goods/detail?spuId=11239205"
     ],
-    "editorNote": "Speed-tier Bladex above the 800 line. Faster swing, head-light, stiff shaft. Doubles speed weapon with attack credibility.",
+    "editorNote": "Fast swing and a head-light feel for doubles. Li-Ning lists a maximum of 30 lb for the 4U (AYPU047-4).",
     "reviewCount": 0
   },
   {
@@ -2809,7 +2809,7 @@
     ],
     "officialSourceUrl": "https://lining.com/badminton/",
     "lastVerifiedAt": "2026-05-19",
-    "verificationStatus": "editor_verified",
+    "verificationStatus": "needs_review",
     "minRecommendedLevel": "recreational",
     "maxRecommendedLevel": "club",
     "bestFor": [
@@ -2820,7 +2820,7 @@
     "sourceUrls": [
       "https://lining.com/badminton/"
     ],
-    "editorNote": "Entry-tier of the Bladex (锋影) speed line. 5U super-light, low balance, flexible-control speed shaft, mechanical-optimised frame. Specialist front-court doubles weapon with credible mid-court burst attack. 30 lb tension support unusual for entry tier.",
+    "editorNote": "A light option for fast doubles exchanges at the front of the court. Check the tension limit printed on your frame.",
     "reviewCount": 0
   },
   {
@@ -2831,17 +2831,15 @@
     "priceUsd": 6,
     "gripType": "overgrip",
     "feel": "dry",
-    "thicknessMm": 0.6,
     "sweatAbsorption": "high",
     "packCount": 3,
-    "launchYear": 2025,
     "regionAvailability": [
       "cn",
       "sg"
     ],
     "officialSourceUrl": "https://lining.com/badminton/",
     "lastVerifiedAt": "2026-10-13",
-    "verificationStatus": "editor_verified",
+    "verificationStatus": "needs_review",
     "minRecommendedLevel": "recreational",
     "maxRecommendedLevel": "competitive",
     "bestFor": [
@@ -2850,9 +2848,10 @@
       "value"
     ],
     "sourceUrls": [
-      "https://lining.com/badminton/"
+      "https://lining.com/badminton/",
+      "https://intobadminton.com/review/li-ning-gp100-pro-overgrip-review/"
     ],
-    "editorNote": "Dry when fresh, grip increases once the hand sweats. Firmer and less tacky than GP1000 New. Dry hands can find the tooth abrasive until there is a little moisture. International three-pack about $9; China street about 17–20 yuan for three.",
+    "editorNote": "Dry when fresh, grip increases once the hand sweats. Firmer and less tacky than GP1000 New. Dry hands can find the tooth abrasive until there is a little moisture.",
     "reviewCount": 0
   },
   {
@@ -2880,14 +2879,13 @@
       "max": 28
     },
     "shaftFlexSource": "editor_estimate",
-    "launchYear": 2023,
     "regionAvailability": [
       "cn",
       "sg"
     ],
     "officialSourceUrl": "https://store.lining.com/goods/detail?spuId=10872900",
-    "lastVerifiedAt": "2026-12-12",
-    "verificationStatus": "editor_verified",
+    "lastVerifiedAt": "2026-05-19",
+    "verificationStatus": "needs_review",
     "minRecommendedLevel": "club",
     "maxRecommendedLevel": "competitive",
     "bestFor": [
@@ -2898,7 +2896,7 @@
     "sourceUrls": [
       "https://store.lining.com/goods/detail?spuId=10872900"
     ],
-    "editorNote": "Original Halbertec 7000 — balanced all-rounder with attack lean. Entry to the Halbertec family below 8000/9000 flagship tier.",
+    "editorNote": "The original Halbertec 7000 is a balanced all-rounder. Li-Ning's title and description for AYPU013-4 say 4U, but the weight field says 3U. Check the marking on the racket.",
     "reviewCount": 0
   },
   {
@@ -2933,7 +2931,7 @@
     ],
     "officialSourceUrl": "https://lining.com/badminton/",
     "lastVerifiedAt": "2026-05-19",
-    "verificationStatus": "editor_verified",
+    "verificationStatus": "needs_review",
     "minRecommendedLevel": "club",
     "maxRecommendedLevel": "competitive",
     "bestFor": [
@@ -3189,7 +3187,6 @@
       "min": 22,
       "max": 28
     },
-    "launchYear": 2024,
     "regionAvailability": [
       "cn",
       "asia"
@@ -3205,10 +3202,9 @@
       "value"
     ],
     "sourceUrls": [
-      "https://store.lining.com/goods/detail?spuId=11928727",
-      "https://www.shopnings.com/pub/media/descriptions/2026ssbadmintongear.pdf"
+      "https://store.lining.com/goods/detail?spuId=11928727"
     ],
-    "editorNote": "Official L64, item AXJU011, not AP64. Li-Ning 2026 gear list: China list 43 yuan for 10 m. Li-Ning store page: 0.64 mm, a high-elasticity nylon core inside a high-density, high-strength nylon braid. International shelf about $8. Easy power and a loud crack; durability falls off if you smash hard.",
+    "editorNote": "Li-Ning lists L64 (AXJU011-14) at 43 yuan for 10 m in China. The 0.64 mm string has a high-elasticity nylon core and a dense braid of high-strength nylon. Easy power and a loud crack; durability falls off if you smash hard.",
     "reviewCount": 0
   },
   {
@@ -3226,7 +3222,6 @@
       "min": 20,
       "max": 30
     },
-    "launchYear": 2025,
     "regionAvailability": [
       "cn",
       "sg"
@@ -3237,14 +3232,15 @@
     "minRecommendedLevel": "club",
     "maxRecommendedLevel": "competitive",
     "bestFor": [
-      "balanced",
+      "high_elasticity",
       "tension_hold",
       "audio_feedback"
     ],
     "sourceUrls": [
-      "https://store.lining.com/goods/detail?spuId=12075203"
+      "https://store.lining.com/goods/detail?spuId=12075203",
+      "https://intobadminton.com/review/li-ning-l66-string-first-look/"
     ],
-    "editorNote": "Balanced 0.66mm string finally fixing the L-series 'soft and slow' reputation. Sharp audio signature, strong tension hold, BG65-class durability with better playing character.",
+    "editorNote": "Li-Ning classifies L66 (AXJW003-2) as a high-elasticity string. The 0.66 mm gauge comes from the IntoBadminton review. Li-Ning's listing leaves the gauge blank.",
     "reviewCount": 0
   },
   {
@@ -3262,7 +3258,6 @@
       "min": 22,
       "max": 30
     },
-    "launchYear": 2026,
     "regionAvailability": [
       "global",
       "cn",
@@ -3282,20 +3277,10 @@
       "high_tension_27_29lb"
     ],
     "sourceUrls": [
-      "https://store.lining.com/goods/detail?spuId=12065330",
-      "https://www.shopnings.com/pub/media/descriptions/2026ssbadmintongear.pdf"
+      "https://store.lining.com/goods/detail?spuId=12065330"
     ],
-    "editorNote": "AXJV033. Li-Ning 2026 gear list: balanced type, 38 yuan list, expected on sale January 2026. Li-Ning store page: 0.69 mm, good durability with some repulsion. At 25–26 lb it plays stable and a bit muted; at 27–28 lb on a stiff attack frame it crisps up. International shelf about $8.",
+    "editorNote": "Li-Ning lists L69 (AXJV033-3) at 38 yuan in China and describes it as a balanced 0.69 mm string with good durability and some repulsion. At 25–26 lb it plays stable and a bit muted; at 27–28 lb on a stiff attack frame it crisps up.",
     "reviewCount": 0,
-    "marketSignals": [
-      {
-        "source": "badmintoncn",
-        "label": "BadmintonCN: L69 first-impression review (Apr 2026)",
-        "summary": "27 lb / four-knot test on a Yonex Astrox 99 Pro 2 (jewel blue). Crisp output, low elasticity (loads under hard force), strong net-play touch comparable to ABBT. Smash audio and drop angle both rated as high; outperforms BG66 / 66N on attack. Marketed as durable balanced; real-world use leans more attack-oriented when paired with stiff-shaft attack rackets.",
-        "href": "https://bbs.badmintoncn.com/",
-        "confidence": "high"
-      }
-    ],
     "image": {
       "url": "https://cdn.shopify.com/s/files/1/0086/4101/9967/files/L69.png?v=1776754606",
       "source": "retailer",
@@ -3387,14 +3372,13 @@
     "stability": "high",
     "weightFeel": "medium",
     "hasWideOption": false,
-    "launchYear": 2024,
     "regionAvailability": [
       "cn",
       "sg"
     ],
     "officialSourceUrl": "https://store.lining.com/goods/detail?spuId=11468415",
-    "lastVerifiedAt": "2026-12-12",
-    "verificationStatus": "editor_verified",
+    "lastVerifiedAt": "2026-05-19",
+    "verificationStatus": "needs_review",
     "minRecommendedLevel": "club",
     "maxRecommendedLevel": "competitive",
     "bestFor": [
@@ -9239,7 +9223,6 @@
       "max": 31
     },
     "shaftFlexSource": "editor_estimate",
-    "launchYear": 2025,
     "regionAvailability": [
       "cn",
       "asia",
@@ -9590,13 +9573,12 @@
     "priceUsd": 35,
     "headWeight": "head_heavy",
     "weightClass": "6U",
-    "launchYear": 2024,
     "regionAvailability": [
       "cn",
       "sg",
       "asia"
     ],
-    "officialSourceUrl": "https://store.lining.com/goods/detail?spuId=11239202",
+    "officialSourceUrl": "https://lining.com/badminton/",
     "lastVerifiedAt": "2026-07-21",
     "verificationStatus": "needs_review",
     "minRecommendedLevel": "beginner",
@@ -9606,13 +9588,15 @@
       "value"
     ],
     "sourceUrls": [
+      "https://intobadminton.com/review/li-ning-axforce-cannon-racket-review/",
       "https://store.lining.com/goods/detail?spuId=11239202",
       "https://store.lining.com/goods/detail?spuId=12030822"
     ],
-    "editorNote": "Entry AxForce Cannon (~¥200). Not Thunder Cannon Pro.",
+    "editorNote": "The IntoBadminton review covers the 6U G6 Cannon. Li-Ning's 32 lb limit applies to the 4U (AYPU039-4). The other China listing is a 5U G6 edition (AYPW043-50). Neither listing gives a limit for the 6U.",
     "reviewCount": 0,
     "shaftFlex": "flexible",
     "weightVariants": [
+      "4U",
       "5U",
       "6U"
     ],
@@ -9720,7 +9704,7 @@
     "swingWeightEstimate": "medium",
     "commonStringTensionLbs": {
       "min": 20,
-      "max": 30
+      "max": 29
     },
     "shaftFlexSource": "editor_estimate",
     "launchYear": 2023,
@@ -9730,9 +9714,9 @@
       "asia",
       "global"
     ],
-    "officialSourceUrl": "https://store.lining.com/goods/detail?spuId=10700387",
-    "lastVerifiedAt": "2026-12-12",
-    "verificationStatus": "editor_verified",
+    "officialSourceUrl": "https://lining.com/badminton/",
+    "lastVerifiedAt": "2026-07-22",
+    "verificationStatus": "needs_review",
     "minRecommendedLevel": "club",
     "maxRecommendedLevel": "competitive",
     "bestFor": [
@@ -9741,9 +9725,10 @@
       "value"
     ],
     "sourceUrls": [
+      "https://intobadminton.com/review/li-ning-axforce-70-racket-review/",
       "https://store.lining.com/goods/detail?spuId=10700387"
     ],
-    "editorNote": "AxForce 70 — M40X frame, 6.6 mm shaft. Below 80 / 90 Dragon Max.",
+    "editorNote": "The IntoBadminton review describes the 4U G5. Li-Ning lists a maximum of 29 lb for the 5U G6 (AYPT277-5). Check the 4U frame for its own limit.",
     "reviewCount": 0
   },
   {
@@ -9836,10 +9821,9 @@
       "value"
     ],
     "sourceUrls": [
-      "https://store.lining.com/goods/detail?spuId=10351325",
-      "https://in.lining.studio/products/halbertec-5000-4u"
+      "https://store.lining.com/goods/detail?spuId=10351325"
     ],
-    "editorNote": "Halbertec 5000 — soft-balance control mid-tier.",
+    "editorNote": "A flexible racket for control. Li-Ning lists a maximum of 30 lb for the 4U (AYPT373-4).",
     "reviewCount": 0
   },
   {
@@ -9857,7 +9841,6 @@
       "min": 20,
       "max": 30
     },
-    "launchYear": 2014,
     "regionAvailability": [
       "cn",
       "sg",
@@ -9865,8 +9848,8 @@
       "global"
     ],
     "officialSourceUrl": "https://store.lining.com/goods/detail?spuId=12070091",
-    "lastVerifiedAt": "2026-12-12",
-    "verificationStatus": "editor_verified",
+    "lastVerifiedAt": "2026-07-22",
+    "verificationStatus": "needs_review",
     "minRecommendedLevel": "recreational",
     "maxRecommendedLevel": "club",
     "bestFor": [
@@ -9875,10 +9858,9 @@
     ],
     "sourceUrls": [
       "https://store.lining.com/goods/detail?spuId=12070091",
-      "https://sg.lining.studio/products/no-1",
-      "https://www.shopnings.com/pub/media/descriptions/2026ssbadmintongear.pdf"
+      "https://intobadminton.com/review/li-ning-no-1-string-review/"
     ],
-    "editorNote": "Li-Ning No. 1 — ~0.65 mm budget thin string (AXJJ018).",
+    "editorNote": "Li-Ning lists the bright lemon yellow No. 1 (AXJT017-13) as a high-repulsion string. The IntoBadminton review puts the gauge at about 0.65 mm.",
     "reviewCount": 0
   }
 ]
