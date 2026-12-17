@@ -56,7 +56,23 @@ describe("production QA: 128-product catalogue + finder integration", () => {
     }
   });
 
-  it("club doubles offensive player sees 0.66mm strings (L66 / LT66) in the shortlist", () => {
+  it("keeps unverified LT Power prices and tension ranges out of the finder", () => {
+    const rows = scoreProductCatalog(
+      profile({
+        level: "competitive",
+        discipline: "doubles",
+        styles: ["offensive"],
+        category: "string",
+        body: { budgetMaxUsd: 16, stringTensionLbs: 30, injuryFlags: ["none"] },
+      })
+    );
+    expect(rows.length).toBeGreaterThan(0);
+    const ids = rows.map((row) => row.id);
+    expect(ids).not.toContain("ln-lt61-power-string");
+    expect(ids).not.toContain("ln-lt66-power-string");
+  });
+
+  it("club doubles offensive player sees 0.66mm strings in the shortlist", () => {
     const rows = scoreProductCatalog(
       profile({
         level: "club",
@@ -71,7 +87,6 @@ describe("production QA: 128-product catalogue + finder integration", () => {
     // At least one of the new 0.66mm strings should appear
     const hasNew = ids.some((id) =>
       id.includes("ln-l66-string") ||
-      id.includes("ln-lt66-power") ||
       id.includes("kumpoo-js-67") ||
       id.includes("jujiang-mzs-66un")
     );

@@ -1,4 +1,5 @@
 import type { SiteLocale } from "@/lib/locale";
+import type { EquipmentCategory } from "@/lib/taxonomy";
 import blogArticlesData from "@/data/blog-articles.json";
 
 export const blogSlugs = [
@@ -248,6 +249,7 @@ export type BlogArticle = {
   factChecks?: BlogFactCheck[];
   comparison?: BlogComparison;
   relatedReviewProductId?: string;
+  catalogFilter?: { brand: string; category: EquipmentCategory };
 };
 
 export const blogArticles: Record<SiteLocale, BlogArticle[]> = {

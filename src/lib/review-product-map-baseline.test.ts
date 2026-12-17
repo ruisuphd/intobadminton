@@ -23,9 +23,22 @@ const BASELINE_PATH = resolve(
 const catalog = products as ProductRecord[];
 const map = blogReviewMap as Record<string, string>;
 const explainerSet = new Set(explainerSlugs as string[]);
-const articleSlugs = blogArticles.en.map((a) => a.slug);
+const articleSlugs = blogArticles.en.filter((a) => !a.catalogFilter).map((a) => a.slug);
 
 describe("review-product-map-baseline", () => {
+  it("links category-only reviews to actual alternatives without a product offer", () => {
+    for (const article of blogArticles.en) {
+      const filter = article.catalogFilter;
+      if (!filter) continue;
+      expect(article.relatedReviewProductId, article.slug).toBeUndefined();
+      expect(map[article.slug], article.slug).toBeUndefined();
+      expect(explainerSet.has(article.slug), article.slug).toBe(false);
+      expect(catalog.some((p) =>
+        p.brand === filter.brand && p.category === filter.category
+      ), article.slug).toBe(true);
+    }
+  });
+
   it("validates committed golden-profile JSON structure", () => {
     const raw = JSON.parse(readFileSync(BASELINE_PATH, "utf8"));
     const parsed = validateReviewProductMapBaselineFile(raw);

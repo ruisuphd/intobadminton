@@ -54,4 +54,13 @@ describe("blog-migrations", () => {
     expect(mappedProductBlogSlugs().length).toBe(78);
     expect(editorialSlugs().length).toBe(66);
   });
+
+  it("keeps the old LT66 product addresses pointing to the review", () => {
+    for (const prefix of ["product", "review"]) {
+      expect(blogRedirects()).toContainEqual({
+        source: `/${prefix}/ln-lt66-power-string/`,
+        destination: "/review/li-ning-lt66-power-string-review/",
+      });
+    }
+  });
 });

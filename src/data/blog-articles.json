@@ -4495,7 +4495,7 @@
       }
     ],
     "cta": "Not sure which string fits your game? Try the string finder.",
-    "relatedReviewProductId": "ln-lt61-power-string"
+    "catalogFilter": { "brand": "Li-Ning", "category": "string" }
   },
   {
     "slug": "li-ning-lt66-power-string-review",
@@ -4540,7 +4540,7 @@
       }
     ],
     "cta": "Not sure which string fits your game? Try the string finder.",
-    "relatedReviewProductId": "ln-lt66-power-string"
+    "catalogFilter": { "brand": "Li-Ning", "category": "string" }
   },
   {
     "slug": "li-ning-mirage-ii-pro-shoes-review",
