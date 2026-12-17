@@ -16,6 +16,7 @@ export const REVIEW_INDEX_MIN_BODY_WORDS = 800;
  * `scripts/blog-slug-source-map.json`.
  */
 export const ORIGINAL_EDITORIAL_SLUGS: readonly string[] = [
+  "badminton-3x15-scoring-explained",
   "badminton-bag-loadout",
   "badminton-equipment-for-kids",
   "badminton-footwork-fundamentals-and-drills",

@@ -196,6 +196,11 @@ const CLUSTER_ITEMS: Record<string, RelatedReadingItem[]> = {
   ],
   rules: [
     {
+      href: "/review/badminton-3x15-scoring-explained/",
+      title: "3×15 scoring explained",
+      summary: "What changes on 4 January 2027, and the 21-point option organisers can still agree.",
+    },
+    {
       href: "/tools/court-diagram/",
       title: "Court dimensions diagram",
       summary: "Interactive BWF court measurements for singles vs doubles lines.",
@@ -599,6 +604,18 @@ const PATH_RELATED_EXTRAS: Record<string, RelatedReadingItem[]> = {
 
 /** Review-slug extras for pages that affinity shelves alone do not cover. */
 const REVIEW_SLUG_RELATED_EXTRAS: Record<string, RelatedReadingItem[]> = {
+  "badminton-3x15-scoring-explained": [
+    {
+      href: "/review/badminton-rules-explained/",
+      title: "Badminton rules explained",
+      summary: "Court lines, the 1.15 m service height, faults, and lets under the current Laws.",
+    },
+    {
+      href: "/review/how-the-bwf-world-tour-works/",
+      title: "How the BWF World Tour works",
+      summary: "Tiers, rankings, and the 2027-2028 calendar that uses 3×15.",
+    },
+  ],
   "yonex-nanoflare-700-review": [reviewCard("yonex-nanoflare-1000z-review")],
   "yonex-nanoflare-1000z-review": [reviewCard("yonex-nanoflare-700-review")],
   "yonex-aerus-z2-shoes-review": [reviewCard("yonex-comfort-z3-shoes-review")],
