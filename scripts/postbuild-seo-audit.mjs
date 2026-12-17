@@ -265,11 +265,34 @@ function findJsonLdIssues(root) {
     if (!isNonEmptyString(node.name)) {
       issues.push({ code: "product-missing-name", detail: "Product missing name" });
     }
-    // Google requires at least one of offers, aggregateRating, or review for
-    // Product rich result eligibility. We warn (via issue) if none are
-    // present so the editor can decide whether to add or remove the schema.
-    if (!node.offers && !node.aggregateRating && !node.review) {
-      issues.push({ code: "product-no-rich-signal", detail: `Product "${node.name ?? "(unnamed)"}" has no offers, aggregateRating, or review` });
+    // A Product with a nested Review is valid without offers. We do not
+    // require offers, aggregateRating, or review here: an unsourced price or
+    // a stock claim would be worse than leaving the Offer off. Catalogue
+    // pages that have no critic review simply publish Product without one.
+  }
+
+  // Any availability property is a stock claim. Offer nodes must carry the
+  // day the price was sourced (`priceValidUntil`) and the citation URL.
+  walkJsonLd(root, (node) => {
+    if (Object.prototype.hasOwnProperty.call(node, "availability")) {
+      issues.push({
+        code: "availability-claim",
+        detail: "Structured data claims availability. A static page cannot know stock.",
+      });
+    }
+  });
+
+  for (const node of buckets.get("Offer") ?? []) {
+    const dated =
+      typeof node.priceValidUntil === "string" &&
+      /^\d{4}-\d{2}-\d{2}$/.test(node.priceValidUntil);
+    const sourced =
+      typeof node.url === "string" && /^https?:\/\//.test(node.url);
+    if (!dated || !sourced) {
+      issues.push({
+        code: "offer-unsourced",
+        detail: "Offer is missing a sourced date (priceValidUntil) or a source url",
+      });
     }
   }
 
