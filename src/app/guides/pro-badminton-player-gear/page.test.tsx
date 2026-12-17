@@ -6,11 +6,21 @@ import Guide from "./page";
 const html = renderToStaticMarkup(<Guide />);
 const rows = html.match(/<tr\b[^>]*>.*?<\/tr>/g) ?? [];
 
+function stripTags(markup: string) {
+  let text = markup;
+  let previous: string;
+  do {
+    previous = text;
+    text = text.replace(/<[^>]*>/g, "");
+  } while (text !== previous);
+  return text;
+}
+
 function kit(player: string) {
   const row = rows.find((entry) => entry.includes(`>${player}</a>`));
   if (!row) throw new Error(`Missing kit for ${player}`);
   return Array.from(row.matchAll(/<td\b[^>]*>(.*?)<\/td>/g), (match) =>
-    match[1].replace(/<[^>]+>/g, "")
+    stripTags(match[1])
   );
 }
 
