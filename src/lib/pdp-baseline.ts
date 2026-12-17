@@ -16,7 +16,11 @@ import {
 import { relatedReadingForProductCategory } from "@/lib/related-content";
 import { specRowsForProduct } from "@/lib/product-spec-rows";
 import { companyInfo } from "@/lib/company";
-import { videoObjectJsonLd } from "@/lib/structured-data";
+import {
+  sourcedOfferJsonLd,
+  videoObjectJsonLd,
+  type SourcedVisiblePrice,
+} from "@/lib/structured-data";
 import type { ProductRecord } from "@/lib/types/product";
 import { youtubeEvidenceForProduct } from "@/lib/youtube-evidence";
 
@@ -33,7 +37,7 @@ export type PdpBaselineQuery = {
   expectNoReviewSlug?: boolean;
   expectMinSpecRows?: number;
   expectMinRelatedReading?: number;
-  /** Product JSON-LD must build with @type Product and offers. */
+  /** Product JSON-LD must build as Product, with no stock claim and no undated Offer. */
   expectProductJsonLd?: boolean;
   /** Product JSON-LD must include subjectOf VideoObject for YouTube evidence. */
   expectVideoObjectJsonLd?: boolean;
@@ -82,7 +86,11 @@ export function reviewSlugForProductId(
   return entry?.[0];
 }
 
-export function buildPdpProductJsonLd(product: ProductRecord, path: string) {
+export function buildPdpProductJsonLd(
+  product: ProductRecord,
+  path: string,
+  sourcedPrice?: SourcedVisiblePrice | null
+) {
   const schema: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -90,14 +98,13 @@ export function buildPdpProductJsonLd(product: ProductRecord, path: string) {
     name: `${product.brand} ${product.name}`,
     brand: { "@type": "Brand", name: product.brand },
     category: product.category,
-    offers: {
-      "@type": "Offer",
-      price: product.priceUsd,
-      priceCurrency: "USD",
-      url: product.officialSourceUrl,
-      availability: "https://schema.org/InStock",
-    },
   };
+
+  // Catalogue priceUsd is a finder estimate, not a dated price citation.
+  // The visible "$N typical retail" line is that estimate. Do not promote it
+  // to an Offer unless the caller passes an explicit sourced price.
+  const offer = sourcedOfferJsonLd(sourcedPrice);
+  if (offer) schema.offers = offer;
 
   const youtube = youtubeEvidenceForProduct(product);
   if (youtube) {
@@ -105,6 +112,46 @@ export function buildPdpProductJsonLd(product: ProductRecord, path: string) {
   }
 
   return schema;
+}
+
+const OFFER_DATE = /^\d{4}-\d{2}-\d{2}$/;
+
+/** First stock claim or undated Offer in a Product JSON-LD tree, if any. */
+function firstOfferPolicyIssue(value: unknown): string | null {
+  let issue: string | null = null;
+
+  const walk = (node: unknown) => {
+    if (issue) return;
+    if (Array.isArray(node)) {
+      for (const item of node) walk(item);
+      return;
+    }
+    if (node == null || typeof node !== "object") return;
+
+    const record = node as Record<string, unknown>;
+    if ("availability" in record) {
+      issue = "Product JSON-LD must not claim availability or stock";
+      return;
+    }
+
+    const types = record["@type"];
+    const typeList = Array.isArray(types) ? types : [types];
+    if (typeList.includes("Offer")) {
+      const dated =
+        typeof record.priceValidUntil === "string" &&
+        OFFER_DATE.test(record.priceValidUntil);
+      const sourced = typeof record.url === "string" && record.url.length > 0;
+      if (!dated || !sourced) {
+        issue = "Product JSON-LD Offer is missing a sourced date";
+        return;
+      }
+    }
+
+    for (const child of Object.values(record)) walk(child);
+  };
+
+  walk(value);
+  return issue;
 }
 
 export function validatePdpBaselineFile(
@@ -304,11 +351,11 @@ export function evaluatePdpBaselineQuery(
       };
     }
     if (spec.expectProductJsonLd) {
-      const offers = schema.offers as Record<string, unknown> | undefined;
-      if (offers?.["@type"] !== "Offer") {
+      const offerIssue = firstOfferPolicyIssue(schema);
+      if (offerIssue) {
         return {
           id: spec.id,
-          message: "Product JSON-LD missing nested Offer node",
+          message: offerIssue,
           note: spec.note,
         };
       }

@@ -35,8 +35,8 @@ export function enrichmentForReviewArticle(
   const product = reviewProductById(productId);
   if (!product) return null;
 
-  // A missing rating must NOT suppress the Product schema. Offers, brand and
-  // spec data are what earn product rich results; the star is optional garnish.
+  // A missing rating must NOT suppress the Product schema. The nested Review
+  // is the rich-result signal. We do not invent an Offer to fill the gap.
   const rating = computeEditorialRating(product);
 
   const path = articlePathForSlug(slug);

@@ -126,6 +126,26 @@ export function articleJsonLd(input: ArticleJsonLdInput) {
   };
 }
 
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+
+/**
+ * A price we are willing to publish as an Offer.
+ *
+ * Every field is required. `priceUsd` on a catalogue row is not this:
+ * it has no price citation, and `lastVerifiedAt` dates the spec check.
+ * `shownOnPage` must be true only when the same amount and currency are
+ * visible in the HTML that embeds the Offer.
+ */
+export type SourcedVisiblePrice = {
+  price: number;
+  priceCurrency: string;
+  /** Day the price was taken from `sourceUrl` (YYYY-MM-DD). */
+  checkedAt: string;
+  /** Page the price was taken from. */
+  sourceUrl: string;
+  shownOnPage: boolean;
+};
+
 export type ProductReviewJsonLdInput = {
   product: ProductRecord;
   /** Route path with trailing slash, e.g. "/review/yonex-aerosensa-50-shuttle-review/". */
@@ -133,7 +153,57 @@ export type ProductReviewJsonLdInput = {
   description: string;
   reviewBody: string;
   rating?: EditorialRating | null;
+  /**
+   * Dated, sourced price that this page also shows. Omit it and the Product
+   * is published with no `offers`. Never fill this from `product.priceUsd`.
+   */
+  sourcedPrice?: SourcedVisiblePrice | null;
 };
+
+/**
+ * Offer JSON-LD for a price we can stand behind. Returns undefined when any
+ * required fact is missing. Never sets `availability`: a static export
+ * cannot know current stock.
+ *
+ * `priceValidUntil` is the check date. We do not claim the price after the
+ * day we sourced it.
+ */
+export function sourcedOfferJsonLd(
+  price: SourcedVisiblePrice | null | undefined
+): Record<string, unknown> | undefined {
+  if (!price || price.shownOnPage !== true) return undefined;
+  if (
+    typeof price.price !== "number" ||
+    !Number.isFinite(price.price) ||
+    price.price < 0
+  ) {
+    return undefined;
+  }
+  if (typeof price.priceCurrency !== "string" || price.priceCurrency.trim() === "") {
+    return undefined;
+  }
+  if (typeof price.checkedAt !== "string" || !ISO_DATE.test(price.checkedAt)) {
+    return undefined;
+  }
+
+  let source: URL;
+  try {
+    source = new URL(price.sourceUrl);
+  } catch {
+    return undefined;
+  }
+  if (source.protocol !== "https:" && source.protocol !== "http:") {
+    return undefined;
+  }
+
+  return {
+    "@type": "Offer",
+    priceCurrency: price.priceCurrency.trim(),
+    price: price.price,
+    url: source.toString(),
+    priceValidUntil: price.checkedAt,
+  };
+}
 
 export type DatasetJsonLdInput = {
   path: string;
@@ -209,6 +279,8 @@ export function datasetJsonLd(input: DatasetJsonLdInput) {
  * Product + nested Review JSON-LD for `/review/[slug]/` pages.
  * Emits a single editorial `reviewRating` from one named critic — never an
  * `aggregateRating`, which would claim ratings we collected from other people.
+ * `offers` is included only when the caller passes a dated, sourced price
+ * that the page also shows. Stock is never claimed.
  */
 export function productReviewJsonLd(input: ProductReviewJsonLdInput) {
   const url = `${companyInfo.siteUrl}${input.path}`;
@@ -245,16 +317,11 @@ export function productReviewJsonLd(input: ProductReviewJsonLdInput) {
     category: input.product.category,
     description: input.description,
     url,
-    offers: {
-      "@type": "Offer",
-      priceCurrency: "USD",
-      price: input.product.priceUsd,
-      availability: "https://schema.org/InStock",
-      url: input.product.officialSourceUrl,
-      description: input.description,
-    },
     review,
   };
+
+  const offer = sourcedOfferJsonLd(input.sourcedPrice);
+  if (offer) schema.offers = offer;
 
   if (input.product.image?.url) {
     schema.image = input.product.image.url;
