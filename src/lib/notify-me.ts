@@ -1,7 +1,4 @@
-/**
- * Per-product notify-me intent (client-only until Buttondown wiring).
- * Stores hashed email + product id locally; never sent to a server in this phase.
- */
+/** Product reminders saved on this device only, with the address in plain text. */
 
 const STORAGE_KEY = "intobadminton.notify-me.v1";
 
@@ -13,18 +10,13 @@ export type NotifyMeIntent = {
   at: string;
 };
 
-function hasStorage(): boolean {
-  return typeof localStorage !== "undefined";
-}
-
-function loadAll(): NotifyMeIntent[] {
-  if (!hasStorage()) return [];
+function loadAll(): NotifyMeIntent[] | null {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return [];
     const parsed = JSON.parse(raw) as unknown;
-    if (!Array.isArray(parsed)) return [];
-    return parsed.filter(
+    if (!Array.isArray(parsed)) return null;
+    const valid = parsed.every(
       (row): row is NotifyMeIntent =>
         row != null &&
         typeof row === "object" &&
@@ -32,41 +24,39 @@ function loadAll(): NotifyMeIntent[] {
         typeof (row as NotifyMeIntent).email === "string" &&
         typeof (row as NotifyMeIntent).at === "string"
     );
+    return valid ? parsed : null;
   } catch {
-    return [];
+    return null;
   }
 }
 
-function saveAll(rows: NotifyMeIntent[]) {
-  if (!hasStorage()) return;
+function saveAll(rows: NotifyMeIntent[]): boolean {
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(rows));
+    return true;
   } catch {
-    /* quota / private mode — caller still shows thanks */
+    return false;
   }
 }
 
 export function getNotifyMeIntent(productId: string): NotifyMeIntent | null {
-  const email = loadAll().find((r) => r.productId === productId);
-  return email ?? null;
+  return loadAll()?.find((row) => row.productId === productId) ?? null;
 }
 
-export function setNotifyMeIntent(productId: string, email: string): NotifyMeIntent {
-  const normalized = email.trim().toLowerCase();
+export function setNotifyMeIntent(productId: string, email: string): NotifyMeIntent | null {
+  const rows = loadAll();
+  if (!rows) return null;
   const next: NotifyMeIntent = {
     productId,
-    email: normalized,
+    email: email.trim().toLowerCase(),
     at: new Date().toISOString(),
   };
-  const rest = loadAll().filter((r) => r.productId !== productId);
-  saveAll([next, ...rest]);
-  return next;
+  const rest = rows.filter((row) => row.productId !== productId);
+  return saveAll([next, ...rest]) ? next : null;
 }
 
-export function clearNotifyMeIntent(productId: string) {
-  saveAll(loadAll().filter((r) => r.productId !== productId));
-}
-
-export function listNotifyMeIntents(): NotifyMeIntent[] {
-  return loadAll();
+export function clearNotifyMeIntent(productId: string): boolean {
+  const rows = loadAll();
+  if (!rows) return false;
+  return saveAll(rows.filter((row) => row.productId !== productId));
 }

@@ -52,12 +52,22 @@ export default function PrivacyPage() {
           Email updates
         </h2>
         <p>
-          If you sign up for email updates on a guide or review, or ask to be
-          notified about a product, your email address is sent to Buttondown,
-          the email service we use, and is stored there, not in your browser
-          or on our side. We use it only to send those updates. Every email
-          has an unsubscribe link, and you can ask us to delete your address
-          at any time using the contact address above.
+          When you choose “Sign up” or “Notify me”, your browser sends your
+          email address, the type of page and your choice of updates to
+          Buttondown, our email service. Buttondown stores these details so
+          we can send the updates you requested. Product alerts include the
+          product ID and do not sign you up for the guides and reviews
+          newsletter. You can unsubscribe using the link in an email or
+          contact us at the address above to request deletion.
+        </p>
+        <p>
+          When product alerts are unavailable, “Save interest” stores your
+          email address, product ID and the date and time in this browser’s{" "}
+          <code>localStorage</code>. The address stays on this device unless
+          you choose “Notify me” later. The local copy remains even after
+          you submit the form or the item leaves your shelf. To delete it,
+          choose “Remove local copy” on the saved item or clear this site’s
+          browser data. This won’t cancel an existing subscription.
         </p>
         <h2 className="text-xl font-semibold text-[var(--text)]">
           Reviews and source data
@@ -91,10 +101,17 @@ export default function PrivacyPage() {
           International transfers and vendors
         </h2>
         <p>
-          Optional vendors include Google Analytics, Google AdSense and Buttondown (email updates, only if you sign up). If a
-          backend is enabled later, update this policy with hosting, database,
-          transfer, retention, and subprocessors. For EEA/UK/Switzerland
-          personalized ads, use a Google-certified CMP integrated with IAB TCF.
+          Optional vendors include Google Analytics, Google AdSense and
+          Buttondown, a US email service. When you submit an email signup
+          form, Buttondown may also collect your IP address and browser
+          details. See{" "}
+          <a
+            href="https://buttondown.com/legal/privacy"
+            className="text-[var(--color-accent)] underline"
+          >
+            Buttondown’s privacy policy
+          </a>{" "}
+          for details about how it handles and retains personal data.
         </p>
         <h2 className="text-xl font-semibold text-[var(--text)]">
           Retention
@@ -105,7 +122,7 @@ export default function PrivacyPage() {
           policy must define server retention periods for profiles, reviews,
           moderation records, logs, and support requests.
         </p>
-        <p className="text-sm">Last reviewed: 2026-12-12.</p>
+        <p className="text-sm">Last reviewed: 2026-12-17.</p>
 
         <section className="mt-16 rounded-2xl bg-[color:var(--color-accent-soft)] p-7 text-center">
           <h2 className="text-xl font-semibold text-[var(--text)]">

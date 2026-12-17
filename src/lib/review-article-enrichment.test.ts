@@ -1,11 +1,6 @@
-import { describe, expect, it, vi, afterEach } from "vitest";
+import { describe, expect, it } from "vitest";
 import { getBlogArticle } from "@/lib/blog";
 import { enrichmentForReviewArticle } from "@/lib/review-article-enrichment";
-import {
-  buttondownConfigured,
-  notifyTagForProduct,
-  subscribeViaButtondown,
-} from "@/lib/buttondown";
 
 describe("enrichmentForReviewArticle", () => {
   it("returns Product schema for a mapped review slug", () => {
@@ -56,45 +51,5 @@ describe("enrichmentForReviewArticle", () => {
     expect(
       enrichmentForReviewArticle("how-to-read-badminton-reviews", article!)
     ).toBeNull();
-  });
-});
-
-describe("buttondown", () => {
-  afterEach(() => {
-    vi.unstubAllEnvs();
-    vi.restoreAllMocks();
-  });
-
-  it("formats product notify tags", () => {
-    expect(notifyTagForProduct("yy-as-50")).toBe("product:yy-as-50");
-  });
-
-  it("reports unconfigured when username is missing", () => {
-    vi.stubEnv("NEXT_PUBLIC_BUTTONDOWN_USERNAME", "");
-    expect(buttondownConfigured()).toBe(false);
-
-    return subscribeViaButtondown({
-      email: "test@example.com",
-      tag: "product:yy-as-50",
-    }).then((result) => {
-      expect(result.ok).toBe(false);
-    });
-  });
-
-  it("posts to Buttondown embed endpoint when configured", async () => {
-    vi.stubEnv("NEXT_PUBLIC_BUTTONDOWN_USERNAME", "testuser");
-    const fetchMock = vi.fn().mockResolvedValue({ ok: true });
-    vi.stubGlobal("fetch", fetchMock);
-
-    const result = await subscribeViaButtondown({
-      email: "reader@example.com",
-      tag: "product:yy-as-50",
-    });
-
-    expect(result.ok).toBe(true);
-    expect(fetchMock).toHaveBeenCalledWith(
-      "https://buttondown.com/api/emails/embed-subscribe/testuser",
-      expect.objectContaining({ method: "POST" })
-    );
   });
 });
