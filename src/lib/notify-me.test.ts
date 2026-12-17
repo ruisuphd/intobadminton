@@ -26,6 +26,7 @@ describe("notify-me", () => {
   });
 
   afterEach(() => {
+    vi.restoreAllMocks();
     localStorage.clear();
   });
 
@@ -38,7 +39,29 @@ describe("notify-me", () => {
 
   it("clears intent", () => {
     setNotifyMeIntent("victor-aurora", "a@b.co");
-    clearNotifyMeIntent("victor-aurora");
+    const other = setNotifyMeIntent("yy-as-50", "c@d.co");
+    expect(clearNotifyMeIntent("victor-aurora")).toBe(true);
     expect(getNotifyMeIntent("victor-aurora")).toBeNull();
+    expect(getNotifyMeIntent("yy-as-50")).toEqual(other);
+  });
+
+  it("reports write failures and keeps existing reminders", () => {
+    const pending = setNotifyMeIntent("yy-as-50", "player@example.com");
+    vi.spyOn(localStorage, "setItem").mockImplementation(() => {
+      throw new Error("Storage full");
+    });
+    expect(setNotifyMeIntent("another", "other@example.com")).toBeNull();
+    expect(clearNotifyMeIntent("yy-as-50")).toBe(false);
+    expect(getNotifyMeIntent("yy-as-50")).toEqual(pending);
+  });
+
+  it("does not overwrite the queue when storage cannot be read", () => {
+    vi.spyOn(localStorage, "getItem").mockImplementation(() => {
+      throw new Error("Storage unavailable");
+    });
+    const write = vi.spyOn(localStorage, "setItem");
+    expect(setNotifyMeIntent("yy-as-50", "player@example.com")).toBeNull();
+    expect(clearNotifyMeIntent("yy-as-50")).toBe(false);
+    expect(write).not.toHaveBeenCalled();
   });
 });
