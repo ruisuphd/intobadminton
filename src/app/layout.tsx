@@ -9,6 +9,7 @@ import { PwaRegistration } from "@/components/PwaRegistration";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { StructuredData } from "@/components/StructuredData";
+import { defaultOgImages } from "@/lib/og";
 import { Providers } from "./providers";
 
 // Self-hosted Inter (latin variable). Avoids build-time fetches to
@@ -39,21 +40,14 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "IntoBadminton",
     locale: "en_US",
-    images: [
-      {
-        url: "/intobadminton-og.jpg",
-        width: 512,
-        height: 512,
-        alt: "IntoBadminton — badminton equipment recommendations",
-      },
-    ],
+    images: [...defaultOgImages],
   },
   twitter: {
     card: "summary_large_image",
     title: "IntoBadminton — Badminton Equipment Finder",
     description:
       "Personal badminton reviews and an equipment finder with fit scores and source labels.",
-    images: ["/intobadminton-og.jpg"],
+    images: [defaultOgImages[0].url],
   },
   robots: {
     index: true,

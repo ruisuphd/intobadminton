@@ -66,7 +66,7 @@ export default function EquipmentAuthenticityGuide() {
       url: companyInfo.siteUrl,
       logo: {
         "@type": "ImageObject",
-        url: `${companyInfo.siteUrl}/intobadminton-og.jpg`,
+        url: `${companyInfo.siteUrl}/intobadminton-icon-512.png`,
         width: 512,
         height: 512,
       },

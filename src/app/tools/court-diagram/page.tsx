@@ -76,6 +76,14 @@ export default function CourtDiagramPage() {
             >
               badminton rules explained
             </Link>
+            . From 4 January 2027 the standard game is first to 15; that change
+            is in{" "}
+            <Link
+              href="/review/badminton-3x15-scoring-explained/"
+              className="text-[var(--color-accent)] underline"
+            >
+              3×15 scoring explained
+            </Link>
             .
           </p>
         </header>

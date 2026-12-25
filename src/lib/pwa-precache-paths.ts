@@ -122,4 +122,5 @@ export const PRECACHE_ASSERT_PATHS = [
   // only add shells that are not already listed (cache.addAll rejects
   // duplicate URLs and would leave the SW cache empty).
   "/review/badminton-string-selector/",
+  "/review/badminton-3x15-scoring-explained/",
 ] as const;

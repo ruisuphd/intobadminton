@@ -42,6 +42,11 @@ export const homePopularSearches: HomePopularSearch[] = [
   { label: "Yonex vs Victor vs Li-Ning", href: "/compare-guides/yonex-victor-li-ning/", tag: "Compare" },
   { label: "Spot fake rackets — authenticity check", href: "/guides/equipment-authenticity/", tag: "Authenticity" },
   { label: "Glossary — 4U, head-heavy, T-throat explained", href: "/guides/glossary/", tag: "Glossary" },
+  {
+    label: "3×15 scoring from 4 January 2027",
+    href: "/review/badminton-3x15-scoring-explained/",
+    tag: "Rules",
+  },
   { label: "String tension — a practical guide", href: "/guides/string-tension/", tag: "Strings" },
   { label: "Reviews hub", href: "/review/", tag: "Reviews" },
   { label: "Nanoflare 1000 Z review", href: "/review/yonex-nanoflare-1000z-review/", tag: "Reviews" },
@@ -79,6 +84,8 @@ const POPULAR_SEARCH_OFFLINE_DESCRIPTIONS: Record<string, string> = {
     "Precached — homepage popular-search flagship speed racket review.",
   "/review/yonex-tour-series-buying-guide/":
     "Precached — homepage popular-search Tour vs Pro value guide.",
+  "/review/badminton-3x15-scoring-explained/":
+    "Precached — homepage popular-search 3×15 scoring explainer.",
 };
 
 /** Popular-search review deep links for `/offline/` recovery sidebar — shared with parity CI. */

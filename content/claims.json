@@ -102,15 +102,29 @@
     {
       "id": "bwf-match-format",
       "label": "BWF standard match format",
-      "value": "best of 3 games to 21",
+      "value": "best of 3 games to 21 until 3 January 2027",
       "sourceTier": 2,
       "source": {
         "name": "BWF Laws of Badminton (Scoring System)",
-        "url": "https://bwfbadminton.com/laws-of-the-game/",
-        "accessedAt": "2026-05-15",
-        "quote": "A match shall consist of the best of 3 games... A game is won by the side that first scores 21 points (with 2 clear points lead from 20-20 and game won at 30 by single-point lead)."
+        "url": "https://corporate.bwfbadminton.com/statutes/",
+        "accessedAt": "2026-12-25",
+        "quote": "A match shall consist of the best of 3 games... A game is won by the side that first scores 21 points (with 2 clear points lead from 20-20 and game won at 30 by single-point lead).",
+        "editorialNote": "Until 3 January 2027 the standard game is still first to 21 under Laws Version 5.0. From 4 January 2027 the standard game is first to 15. See claim bwf-3x15-scoring."
       },
-      "usedOn": ["/faq/", "/guides/glossary/"]
+      "usedOn": ["/faq/", "/guides/glossary/", "/review/badminton-rules-explained/"]
+    },
+    {
+      "id": "bwf-3x15-scoring",
+      "label": "BWF 3×15 scoring from 4 January 2027",
+      "value": "best of 3 games to 15 from 4 January 2027",
+      "sourceTier": 2,
+      "source": {
+        "name": "BWF key changes under the 3×15 scoring system",
+        "url": "https://bwfbadminton.com/news-single/2026/04/26/key-changes-under-the-3x15-scoring-system",
+        "accessedAt": "2026-12-25",
+        "quote": "Each game is played to 15 points, replacing the previous 21-point target."
+      },
+      "usedOn": ["/faq/", "/review/badminton-3x15-scoring-explained/"]
     },
     {
       "id": "yonex-astrox-99-pro-flex",

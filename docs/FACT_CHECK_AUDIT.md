@@ -165,7 +165,8 @@ validates the registry shape on every test run.
 - `bwf-net-height-centre-m`: 1.524 m
 - `bwf-shuttle-weight-g`: 4.74–5.50 g
 - `bwf-shuttle-feathers`: 16 feathers
-- `bwf-match-format`: best of 3 games to 21
+- `bwf-match-format`: best of 3 games to 21 until 3 January 2027
+- `bwf-3x15-scoring`: best of 3 games to 15 from 4 January 2027
 
 **Yonex manufacturer product pages (Tier 1):**
 

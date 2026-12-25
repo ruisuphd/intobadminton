@@ -177,6 +177,14 @@
       "e2e": true
     },
     {
+      "query": "3x15 scoring",
+      "expectHrefContains": "badminton-3x15-scoring-explained",
+      "minResults": 1,
+      "expectSubmitHrefContains": "/search/?q=",
+      "note": "Timely rules explainer for the 4 January 2027 scoring change",
+      "e2e": true
+    },
+    {
       "query": "xyzzyplughnotreal",
       "maxResults": 0,
       "expectSubmitHrefContains": "/search/?q=",
@@ -203,6 +211,6 @@
     }
   ],
   "coverage": {
-    "minE2eGuards": 26
+    "minE2eGuards": 27
   }
 }

@@ -135,6 +135,13 @@ describe("site-search", () => {
     ).toBe(true);
   });
 
+  it("finds the 3x15 scoring explainer", () => {
+    const hits = searchSite("3x15 scoring");
+    expect(
+      hits.some((h) => h.href.includes("badminton-3x15-scoring-explained"))
+    ).toBe(true);
+  });
+
   it("finds equipment catalog", () => {
     const hits = searchSite("equipment catalog");
     expect(hits.some((h) => h.href === "/catalog/")).toBe(true);

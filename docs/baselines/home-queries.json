@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated": "2026-08-14",
+  "updated": "2026-12-25",
   "coverage": {
-    "minPopularSearchHrefs": 33,
+    "minPopularSearchHrefs": 34,
     "minE2eGuards": 1
   },
   "queries": [
@@ -42,6 +42,7 @@
         "/compare-guides/yonex-victor-li-ning/",
         "/guides/equipment-authenticity/",
         "/guides/glossary/",
+        "/review/badminton-3x15-scoring-explained/",
         "/guides/string-tension/",
         "/review/",
         "/review/yonex-nanoflare-1000z-review/",
@@ -60,7 +61,7 @@
       "expectContinueReadingSlot": true,
       "expectHeadingPattern": "badminton",
       "expectCatalogLinkPattern": "browse full catalog",
-      "note": "CrUX priority homepage — full popular-search grid parity (33 chips)"
+      "note": "CrUX priority homepage — full popular-search grid parity (34 chips)"
     }
   ]
 }

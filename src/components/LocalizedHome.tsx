@@ -142,6 +142,16 @@ export function LocalizedHome({ locale }: { locale: SiteLocale }) {
               </Link>
               , Division 4 Ireland — original guides, not a catalogue dump.
             </p>
+            <p className="mt-3 text-sm text-[var(--color-muted)]">
+              From Monday 4 January 2027, standard games go to 15.{" "}
+              <Link
+                href={localized("/review/badminton-3x15-scoring-explained/")}
+                className="font-medium text-[var(--color-accent)] hover:underline"
+              >
+                Read what changes
+              </Link>
+              .
+            </p>
             <div className="mt-7 flex flex-wrap items-center gap-3">
               <Link href={localized("/guides/")} className="btn-primary">
                 {copy.home.guides}
@@ -168,6 +178,30 @@ export function LocalizedHome({ locale }: { locale: SiteLocale }) {
                 </li>
               ))}
             </ul>
+          </div>
+        </div>
+      </section>
+
+      <section className="section-tight border-t border-[color:var(--line)]">
+        <div className="layout-band max-w-6xl">
+          <div className="card p-6 md:flex md:items-center md:justify-between md:gap-8">
+            <div className="max-w-3xl">
+              <span className="eyebrow">Rules change · 4 January 2027</span>
+              <h2 className="mt-2 text-xl font-semibold text-[var(--text)]">
+                Standard badminton games go to 15
+              </h2>
+              <p className="mt-2 text-sm leading-relaxed text-[var(--color-muted)]">
+                Until that Monday, club games are still first to 21. The
+                explainer covers the 15-point game, the interval at 8, and the
+                21-point option a league can still agree in advance.
+              </p>
+            </div>
+            <Link
+              href={localized("/review/badminton-3x15-scoring-explained/")}
+              className="btn-primary mt-5 inline-flex shrink-0 md:mt-0"
+            >
+              Read the 3×15 scoring explainer
+            </Link>
           </div>
         </div>
       </section>
