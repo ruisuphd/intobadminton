@@ -13,9 +13,9 @@ import { companyInfo } from "@/lib/company";
 export const defaultOgImages = [
   {
     url: "/intobadminton-og.jpg",
-    width: 512,
-    height: 512,
-    alt: "IntoBadminton — badminton equipment recommendations",
+    width: 1200,
+    height: 630,
+    alt: "IntoBadminton — badminton reviews and equipment finder",
   },
 ] as const;
 

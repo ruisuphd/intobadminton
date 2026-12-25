@@ -102,6 +102,15 @@
       "note": "BWF Laws explainer — court, scoring, service height, faults and lets"
     },
     {
+      "id": "explainer-badminton-3x15-scoring",
+      "slug": "badminton-3x15-scoring-explained",
+      "expectUnmapped": true,
+      "expectCatalogHref": "/catalog/",
+      "expectMinRelatedReading": 3,
+      "expectKeepReadingShelf": true,
+      "note": "Homepage popular-search grid — 3×15 scoring explainer from 4 January 2027"
+    },
+    {
       "id": "explainer-how-the-bwf-world-tour-works",
       "slug": "how-the-bwf-world-tour-works",
       "expectUnmapped": true,
