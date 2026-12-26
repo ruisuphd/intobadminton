@@ -31,6 +31,34 @@ describe("claims registry", () => {
     }
   });
 
+  it("BWF court and shuttle claims cite the current Laws PDF, not the retired laws page", () => {
+    const retired = "https://bwfbadminton.com/laws-of-the-game/";
+    const currentLawsPdf =
+      "https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1%20-%20Laws%20of%20Badminton%20-%2026%20April%202025%20V5.0%20%282%29%20.pdf";
+    const ids = [
+      "bwf-court-length-m",
+      "bwf-court-width-doubles-m",
+      "bwf-court-width-singles-m",
+      "bwf-net-height-posts-m",
+      "bwf-net-height-centre-m",
+      "bwf-shuttle-weight-g",
+      "bwf-shuttle-feathers",
+    ];
+    for (const id of ids) {
+      const claim = getClaim(id);
+      expect(claim, `${id} should exist`).toBeDefined();
+      expect(claim!.source.url).toBe(currentLawsPdf);
+      expect(claim!.source.url).not.toBe(retired);
+      expect(claim!.source.accessedAt).toBe("2026-12-26");
+    }
+    expect(getClaim("bwf-court-length-m")?.source.quote).toBe("13.40m");
+    expect(getClaim("bwf-court-width-doubles-m")?.source.quote).toBe("6.10m");
+    expect(getClaim("bwf-court-width-singles-m")?.source.quote).toBe("5.18m");
+    expect(getClaim("bwf-shuttle-feathers")?.source.quote).toBe(
+      "The shuttle shall have 16 feathers fixed in the base."
+    );
+  });
+
   it("derived-convention claims (weight bands, grip ladder) are tier 4 with editorialNote", () => {
     const conventionIds = [
       "weight-class-3u-g",

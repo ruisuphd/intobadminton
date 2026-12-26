@@ -30,5 +30,19 @@ export function indexableExplainerGuides(): ExplainerGuideCard[] {
     });
   }
 
-  return cards.sort((a, b) => a.title.localeCompare(b.title));
+  const pinOrder = [
+    "badminton-3x15-scoring-explained",
+    "badminton-rules-explained",
+  ];
+
+  return cards.sort((a, b) => {
+    const aPin = pinOrder.indexOf(a.slug);
+    const bPin = pinOrder.indexOf(b.slug);
+    if (aPin !== -1 || bPin !== -1) {
+      if (aPin === -1) return 1;
+      if (bPin === -1) return -1;
+      return aPin - bPin;
+    }
+    return a.title.localeCompare(b.title);
+  });
 }

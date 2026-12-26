@@ -19,7 +19,8 @@ export function ReviewsIndex({ locale }: { locale: SiteLocale }) {
     "@type": "Blog",
     "@id": `${companyInfo.siteUrl}/review/#reviews`,
     name: "IntoBadminton reviews",
-    description: "Equipment notes from club play.",
+    description:
+      "Original badminton equipment reviews from club play, plus sourced explainers on BWF rules and 3×15 scoring.",
     inLanguage: "en",
     publisher: organizationJsonLd,
     url: `${companyInfo.siteUrl}/review/`,
@@ -33,7 +34,16 @@ export function ReviewsIndex({ locale }: { locale: SiteLocale }) {
         <header className="space-y-3">
           <h1 className="text-display text-[var(--text)]">Reviews</h1>
           <p className="text-lg leading-relaxed text-[var(--color-muted)]">
-            Equipment notes from club play.{" "}
+            Original equipment notes from club play, plus sourced explainers on
+            BWF rules. From 4 January 2027 the standard game goes to 15; start
+            with{" "}
+            <Link
+              href="/review/badminton-3x15-scoring-explained/"
+              className="text-[var(--color-accent)] underline"
+            >
+              3×15 scoring explained
+            </Link>
+            .{" "}
             <span className="text-[var(--color-subtle)]">
               {articles.length} articles, newest first.
             </span>

@@ -8,9 +8,9 @@ import { t } from "@/lib/i18n";
 import { relatedReadingForPath } from "@/lib/related-content";
 
 export const metadata: Metadata = {
-  title: "Badminton equipment guides",
+  title: "Badminton guides — equipment, rules, and 3×15 scoring",
   description:
-    "Practical badminton guides — string tension, racket balance, shoes, doubles positioning, season refresh, authenticity checks, plus topic explainers and an equipment glossary.",
+    "Practical badminton guides on string tension, racket balance, shoes, and doubles, plus sourced explainers on BWF rules and the 3×15 scoring change from 4 January 2027.",
   alternates: pageAlternates("/guides/"),
 };
 
@@ -134,7 +134,15 @@ export function GuidesShell({ locale = "en" }: { locale?: SiteLocale }) {
             shaft flex, shoe fit, doubles role, refresh cadence, width-aware
             sizing, authenticity risk, or vocabulary. Skim the summary, then
             click into a guide for the full breakdown with manufacturer-spec
-            links and cited community evidence.
+            links and cited community evidence. Rules explainers sit below,
+            including{" "}
+            <Link
+              href={localized("/review/badminton-3x15-scoring-explained/")}
+              className="text-[var(--color-accent)] underline"
+            >
+              3×15 scoring from 4 January 2027
+            </Link>
+            .
           </p>
         </header>
 

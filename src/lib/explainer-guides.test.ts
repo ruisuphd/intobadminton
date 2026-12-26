@@ -21,8 +21,11 @@ describe("indexableExplainerGuides", () => {
     }
   });
 
-  it("sorts cards by title", () => {
-    const titles = indexableExplainerGuides().map((c) => c.title);
-    expect(titles).toEqual([...titles].sort((a, b) => a.localeCompare(b)));
+  it("pins the 3×15 and rules explainers ahead of the alphabetical list", () => {
+    const cards = indexableExplainerGuides();
+    expect(cards[0]?.slug).toBe("badminton-3x15-scoring-explained");
+    expect(cards[1]?.slug).toBe("badminton-rules-explained");
+    const rest = cards.slice(2).map((c) => c.title);
+    expect(rest).toEqual([...rest].sort((a, b) => a.localeCompare(b)));
   });
 });

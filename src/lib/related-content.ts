@@ -12,6 +12,11 @@ export type RelatedReadingItem = {
  * drifts from `blog-articles.json` or points at a noindexed article.
  */
 export const REVIEW_CARD_TEXT = {
+  "badminton-3x15-scoring-explained": {
+    title: "3×15 scoring explained: what changes on 4 January 2027 and what doesn't",
+    summary:
+      "How BWF's standard game moves to 15 points on Monday 4 January 2027: two points from 14-all, a cap at 21, the interval at 8, and the 21-point option a domestic competition can still choose.",
+  },
   "badminton-shoe-fit-stability": {
     title: "Badminton shoe fit: why width and stability beat brand loyalty",
     summary: "The best shoe locks the heel in a lunge without crushing the forefoot. Brand is a last shape, not a personality.",
@@ -571,6 +576,8 @@ const QUIZ_CATEGORY_CLUSTER: Record<string, string> = {
  * rewriting every guide page by hand.
  */
 const PATH_RELATED_EXTRAS: Record<string, RelatedReadingItem[]> = {
+  "/review/": [reviewCard("badminton-3x15-scoring-explained")],
+  "/guides/": [reviewCard("badminton-3x15-scoring-explained")],
   "/guides/racket-balance/": [
     reviewCard("racket-balance-vs-swing-speed"),
     reviewCard("yonex-arcsaber-7-pro-review"),

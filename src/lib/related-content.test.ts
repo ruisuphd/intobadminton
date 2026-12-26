@@ -190,6 +190,7 @@ describe("relatedReadingForPath extended clusters", () => {
 
   it("returns guides-hub cluster for guides index", () => {
     const items = relatedReadingForPath("/guides/");
+    expect(items[0]?.href).toBe("/review/badminton-3x15-scoring-explained/");
     expect(items.some((i) => i.href.includes("string-tension"))).toBe(true);
     expect(items.every((i) => i.href !== "/guides/")).toBe(true);
   });
@@ -210,9 +211,9 @@ describe("relatedReadingForPath extended clusters", () => {
     const items = relatedReadingForPath("/review/");
     expect(items.length).toBe(3);
     expect(items.every((i) => i.href !== "/review/")).toBe(true);
+    expect(items[0]?.href).toBe("/review/badminton-3x15-scoring-explained/");
     expect(items.some((i) => i.href === "/best/")).toBe(true);
     expect(items.some((i) => i.href === "/compare-guides/")).toBe(true);
-    expect(items.some((i) => i.href === "/quiz/")).toBe(true);
   });
 });
 

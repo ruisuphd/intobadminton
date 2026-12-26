@@ -20,7 +20,7 @@ const RECOVERY_LINKS = [
   {
     href: "/review/",
     label: "Reviews",
-    description: "Equipment notes from club play.",
+    description: "Equipment reviews and sourced rules explainers.",
   },
   {
     href: "/best/",
