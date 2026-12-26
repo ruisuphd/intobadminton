@@ -138,6 +138,11 @@ describe("lastModifiedForRoute", () => {
 
   it("returns hub freshness for primary navigation routes", () => {
     expect(lastModifiedForRoute("/quiz/")).toBe("2026-05-24");
-    expect(lastModifiedForRoute("/review/")).toBe("2026-05-24");
+    expect(lastModifiedForRoute("/review/")).toBe("2026-12-26");
+    expect(lastModifiedForRoute("/")).toBe("2026-12-25");
+    expect(lastModifiedForRoute("/faq/")).toBe("2026-12-26");
+    expect(lastModifiedForRoute("/guides/")).toBe("2026-12-26");
+    expect(lastModifiedForRoute("/data/")).toBe("2026-12-26");
+    expect(lastModifiedForRoute("/tools/court-diagram/")).toBe("2026-12-25");
   });
 });

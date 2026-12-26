@@ -42,7 +42,7 @@
     {
       "name": "Reviews",
       "short_name": "Reviews",
-      "description": "Equipment notes from club play",
+      "description": "Equipment reviews and sourced rules explainers",
       "url": "/review/",
       "icons": [{ "src": "/intobadminton-mark.png", "sizes": "128x128" }]
     },

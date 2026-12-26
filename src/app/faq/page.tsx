@@ -6,14 +6,14 @@ import { companyInfo } from "@/lib/company";
 import { defaultOgImages } from "@/lib/og";
 
 export const metadata: Metadata = {
-  title: "Badminton Equipment FAQ — Plain-English Answers",
+  title: "Badminton FAQ — rackets, shoes, and 3×15 scoring",
   description:
-    "Practical badminton FAQ — racket fit, 3U/4U/5U weight, shaft flex, balance, string tension, shoe fit width, restringing cadence — answered in plain English.",
+    "Plain-English badminton FAQ: racket fit, 3U/4U/5U weight, string tension, shoe width, and the 3×15 scoring change from 4 January 2027.",
   alternates: pageAlternates("/faq/"),
   openGraph: {
-    title: "Badminton Equipment FAQ — Plain-English Answers",
+    title: "Badminton FAQ — rackets, shoes, and 3×15 scoring",
     description:
-      "Plain-English answers to the questions players actually ask about rackets, strings, shoes, and tension.",
+      "Plain-English answers on rackets, strings, shoes, tension, and the 15-point scoring change from 4 January 2027.",
     url: "/faq/",
     type: "article",
     siteName: "IntoBadminton",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Badminton Equipment FAQ — Plain Answers",
+    title: "Badminton FAQ — rackets, shoes, and 3×15 scoring",
     description:
-      "Racket level fit, 3U vs 4U, shaft flex, string tension, shoe fit width — all answered.",
+      "Racket fit, 3U vs 4U, string tension, shoe width, and 3×15 scoring from 4 January 2027.",
   },
 };
 
@@ -150,7 +150,7 @@ export default function FaqPage() {
 
         <header className="mt-6 space-y-3">
           <h1 className="text-display text-[var(--text)]">
-            Badminton equipment FAQ
+            Badminton FAQ
           </h1>
           <p className="text-lg leading-relaxed text-[var(--color-muted)]">
             Honest answers from a competitive player. For deeper context, jump into the finder or read a deep-dive. The 15-point scoring change from 4 January 2027 is covered in the{" "}

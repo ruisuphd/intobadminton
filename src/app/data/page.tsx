@@ -71,7 +71,7 @@ export default function DataRegistryPage() {
       name: companyInfo.siteName,
       url: companyInfo.siteUrl,
     },
-    dateModified: "2026-06-05",
+    dateModified: "2026-12-26",
     variableMeasured: claims.map((c) => c.label),
   };
 

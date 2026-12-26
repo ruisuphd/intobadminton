@@ -8,10 +8,11 @@
       "unit": "m",
       "sourceTier": 2,
       "source": {
-        "name": "BWF Laws of Badminton",
-        "url": "https://bwfbadminton.com/laws-of-the-game/",
-        "accessedAt": "2026-05-15",
-        "quote": "The court shall be a rectangle laid out with lines... the length of 13.40 m and a width of 6.10 m for doubles, 5.18 m for singles."
+        "name": "BWF Laws of Badminton, Version 5.0 (2)",
+        "url": "https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1%20-%20Laws%20of%20Badminton%20-%2026%20April%202025%20V5.0%20%282%29%20.pdf",
+        "accessedAt": "2026-12-26",
+        "quote": "13.40m",
+        "editorialNote": "Law 1.1 says the court is a rectangle marked out as shown in Diagram A. Diagram A labels the full-court length as 13.40m. Checked against the current Laws PDF linked from the BWF statutes page."
       },
       "usedOn": ["/guides/glossary/", "/faq/"]
     },
@@ -22,10 +23,11 @@
       "unit": "m",
       "sourceTier": 2,
       "source": {
-        "name": "BWF Laws of Badminton",
-        "url": "https://bwfbadminton.com/laws-of-the-game/",
-        "accessedAt": "2026-05-15",
-        "quote": "6.10 m for doubles"
+        "name": "BWF Laws of Badminton, Version 5.0 (2)",
+        "url": "https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1%20-%20Laws%20of%20Badminton%20-%2026%20April%202025%20V5.0%20%282%29%20.pdf",
+        "accessedAt": "2026-12-26",
+        "quote": "6.10m",
+        "editorialNote": "Diagram A labels the doubles width as 6.10m. The posts sit on the doubles side lines even when singles is played."
       },
       "usedOn": ["/guides/glossary/"]
     },
@@ -36,10 +38,11 @@
       "unit": "m",
       "sourceTier": 2,
       "source": {
-        "name": "BWF Laws of Badminton",
-        "url": "https://bwfbadminton.com/laws-of-the-game/",
-        "accessedAt": "2026-05-15",
-        "quote": "5.18 m for singles"
+        "name": "BWF Laws of Badminton, Version 5.0 (2)",
+        "url": "https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1%20-%20Laws%20of%20Badminton%20-%2026%20April%202025%20V5.0%20%282%29%20.pdf",
+        "accessedAt": "2026-12-26",
+        "quote": "5.18m",
+        "editorialNote": "Diagram A labels the singles width as 5.18m, inside the doubles tramlines."
       },
       "usedOn": ["/guides/glossary/"]
     },
@@ -50,10 +53,10 @@
       "unit": "m",
       "sourceTier": 2,
       "source": {
-        "name": "BWF Laws of Badminton",
-        "url": "https://bwfbadminton.com/laws-of-the-game/",
-        "accessedAt": "2026-05-15",
-        "quote": "The top of the net from the surface of the court shall be 1.524 m at the centre of the court and 1.55 m over the side lines for doubles."
+        "name": "BWF Laws of Badminton, Version 5.0 (2)",
+        "url": "https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1%20-%20Laws%20of%20Badminton%20-%2026%20April%202025%20V5.0%20%282%29%20.pdf",
+        "accessedAt": "2026-12-26",
+        "quote": "The posts shall be 1.55 metres in height from the surface of the court and shall remain vertical when the net is strained as provided in Law 1.10."
       },
       "usedOn": ["/guides/glossary/"]
     },
@@ -64,10 +67,10 @@
       "unit": "m",
       "sourceTier": 2,
       "source": {
-        "name": "BWF Laws of Badminton",
-        "url": "https://bwfbadminton.com/laws-of-the-game/",
-        "accessedAt": "2026-05-15",
-        "quote": "1.524 m at the centre of the court"
+        "name": "BWF Laws of Badminton, Version 5.0 (2)",
+        "url": "https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1%20-%20Laws%20of%20Badminton%20-%2026%20April%202025%20V5.0%20%282%29%20.pdf",
+        "accessedAt": "2026-12-26",
+        "quote": "The top of the net from the surface of the court shall be 1.524 metres at the centre of the court and 1.55 metres over the side lines for doubles."
       },
       "usedOn": ["/guides/glossary/"]
     },
@@ -78,9 +81,9 @@
       "unit": "g",
       "sourceTier": 2,
       "source": {
-        "name": "BWF Laws of Badminton (Shuttle specification)",
-        "url": "https://bwfbadminton.com/laws-of-the-game/",
-        "accessedAt": "2026-05-15",
+        "name": "BWF Laws of Badminton, Version 5.0 (2)",
+        "url": "https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1%20-%20Laws%20of%20Badminton%20-%2026%20April%202025%20V5.0%20%282%29%20.pdf",
+        "accessedAt": "2026-12-26",
         "quote": "The shuttle shall weigh from 4.74 to 5.50 grams."
       },
       "usedOn": ["/guides/glossary/"]
@@ -92,9 +95,9 @@
       "unit": "feathers",
       "sourceTier": 2,
       "source": {
-        "name": "BWF Laws of Badminton (Shuttle specification)",
-        "url": "https://bwfbadminton.com/laws-of-the-game/",
-        "accessedAt": "2026-05-15",
+        "name": "BWF Laws of Badminton, Version 5.0 (2)",
+        "url": "https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1%20-%20Laws%20of%20Badminton%20-%2026%20April%202025%20V5.0%20%282%29%20.pdf",
+        "accessedAt": "2026-12-26",
         "quote": "The shuttle shall have 16 feathers fixed in the base."
       },
       "usedOn": ["/guides/glossary/"]

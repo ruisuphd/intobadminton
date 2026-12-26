@@ -29,7 +29,7 @@ export type EditorialMeta = {
 export const editorialMetaByPath: Record<string, EditorialMeta> = {
   "/": {
     publishedAt: "2025-08-01",
-    lastReviewedAt: "2026-05-24",
+    lastReviewedAt: "2026-12-25",
   },
   "/quiz/": {
     publishedAt: "2025-08-15",
@@ -37,11 +37,11 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   },
   "/review/": {
     publishedAt: "2025-09-01",
-    lastReviewedAt: "2026-05-24",
+    lastReviewedAt: "2026-12-26",
   },
   "/faq/": {
     publishedAt: "2025-09-01",
-    lastReviewedAt: "2026-05-24",
+    lastReviewedAt: "2026-12-26",
   },
   "/about/": {
     publishedAt: "2025-08-01",
@@ -65,7 +65,7 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   },
   "/guides/": {
     publishedAt: "2025-09-01",
-    lastReviewedAt: "2026-05-18",
+    lastReviewedAt: "2026-12-26",
   },
   "/search/": {
     publishedAt: "2026-06-04",
@@ -78,7 +78,7 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   },
   "/data/": {
     publishedAt: "2026-06-05",
-    lastReviewedAt: "2026-06-05",
+    lastReviewedAt: "2026-12-26",
   },
   "/methodology/": {
     publishedAt: "2025-09-01",
@@ -367,7 +367,7 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   },
   "/tools/court-diagram/": {
     publishedAt: "2026-05-17",
-    lastReviewedAt: "2026-05-17",
+    lastReviewedAt: "2026-12-25",
   },
   "/tools/authenticity-checker/": {
     publishedAt: "2026-05-17",
