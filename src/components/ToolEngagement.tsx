@@ -25,6 +25,10 @@ const TOOL_META: Record<string, { title: string; contentId: string }> = {
     title: "Court dimensions diagram",
     contentId: "tool:court-diagram",
   },
+  "/tools/scoring-checker/": {
+    title: "Badminton score checker",
+    contentId: "tool:scoring-checker",
+  },
   "/tools/authenticity-checker/": {
     title: "Authenticity checker",
     contentId: "tool:authenticity-checker",

@@ -40,6 +40,9 @@ describe("site-search", () => {
   it("finds tools", () => {
     const hits = searchSite("authenticity checker");
     expect(hits.some((h) => h.href.includes("authenticity-checker"))).toBe(true);
+    expect(
+      searchSite("score checker").some((h) => h.href.includes("scoring-checker"))
+    ).toBe(true);
   });
 
   it("finds tools hub", () => {

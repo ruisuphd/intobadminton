@@ -167,6 +167,11 @@ const CORE_OFFLINE_RECOVERY_LINKS = [
     description: "Precached — recommended tension by level and arm comfort.",
   },
   {
+    href: "/tools/scoring-checker/",
+    label: "Score checker",
+    description: "Precached — 3×21 and 3×15 game point, interval, and ends.",
+  },
+  {
     href: "/best/doubles-rackets/",
     label: "Best doubles rackets",
     description: "Precached — doubles buying guide for front and rear court.",

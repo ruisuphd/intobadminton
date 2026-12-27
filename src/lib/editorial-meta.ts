@@ -37,11 +37,11 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   },
   "/review/": {
     publishedAt: "2025-09-01",
-    lastReviewedAt: "2026-12-26",
+    lastReviewedAt: "2026-12-27",
   },
   "/faq/": {
     publishedAt: "2025-09-01",
-    lastReviewedAt: "2026-12-26",
+    lastReviewedAt: "2026-12-27",
   },
   "/about/": {
     publishedAt: "2025-08-01",
@@ -78,7 +78,7 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   },
   "/data/": {
     publishedAt: "2026-06-05",
-    lastReviewedAt: "2026-12-26",
+    lastReviewedAt: "2026-12-27",
   },
   "/methodology/": {
     publishedAt: "2025-09-01",
@@ -351,7 +351,7 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   // Interactive tools (Sprint 4 of IMPROVEMENT_PLAN_2026Q2).
   "/tools/": {
     publishedAt: "2026-05-17",
-    lastReviewedAt: "2026-05-17",
+    lastReviewedAt: "2026-12-27",
   },
   "/tools/skill-level-converter/": {
     publishedAt: "2026-05-17",
@@ -367,7 +367,11 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   },
   "/tools/court-diagram/": {
     publishedAt: "2026-05-17",
-    lastReviewedAt: "2026-12-25",
+    lastReviewedAt: "2026-12-27",
+  },
+  "/tools/scoring-checker/": {
+    publishedAt: "2026-12-27",
+    lastReviewedAt: "2026-12-27",
   },
   "/tools/authenticity-checker/": {
     publishedAt: "2026-05-17",

@@ -57,6 +57,7 @@ export function ReviewsIndexClient({
   const [query, setQuery] = useState("");
   const [kind, setKind] = useState<ReviewHubFilter>("all");
   const [equipment, setEquipment] = useState<ReviewEquipmentFilter>("all");
+  const [publicationOnly, setPublicationOnly] = useState(false);
 
   const filtered = useMemo(
     () =>
@@ -64,8 +65,9 @@ export function ReviewsIndexClient({
         query,
         kind,
         equipment,
+        publicationOnly,
       }),
-    [articles, query, kind, equipment]
+    [articles, query, kind, equipment, publicationOnly]
   );
 
   return (
@@ -116,6 +118,15 @@ export function ReviewsIndexClient({
         <p className="text-sm text-[var(--color-subtle)]">
           Showing {filtered.length} of {articles.length}
         </p>
+        <label className="flex items-center gap-2 text-sm text-[var(--color-muted)]">
+          <input
+            type="checkbox"
+            checked={publicationOnly}
+            onChange={(event) => setPublicationOnly(event.target.checked)}
+            className="h-4 w-4 rounded border-[color:var(--line)]"
+          />
+          Original pieces only
+        </label>
       </div>
 
       <div className="mt-6">
@@ -129,6 +140,7 @@ export function ReviewsIndexClient({
                 setQuery("");
                 setKind("all");
                 setEquipment("all");
+                setPublicationOnly(false);
               }}
             >
               Clear filters

@@ -42,7 +42,7 @@ test.describe("review blog style", () => {
   test("review hub lists posts in blog style", async ({ page }) => {
     await page.goto("/review/");
     await expect(page.getByRole("heading", { level: 1 })).toContainText(
-      "Reviews"
+      "Badminton reviews and rules explainers"
     );
     await expect(page.getByRole("link").first()).toBeVisible();
   });

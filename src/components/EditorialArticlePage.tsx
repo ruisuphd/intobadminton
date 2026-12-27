@@ -21,6 +21,7 @@ import {
   sectionAnchorId,
 } from "@/lib/blog";
 import { articlePathForSlug } from "@/lib/blog-migrations";
+import { routeOgImages } from "@/lib/og";
 import { catalogCtaLabelFromProduct, catalogHrefFromProduct } from "@/lib/catalog-url";
 import { adsAllowedOnReview } from "@/lib/thin-content";
 import { buildLocalizedPath, type SiteLocale } from "@/lib/locale";
@@ -102,6 +103,9 @@ export function EditorialArticlePage({
     publisher: organizationJsonLd,
     mainEntityOfPage: canonicalUrl,
     inLanguage: "en",
+    image: routeOgImages(path).map(
+      (img) => `${companyInfo.siteUrl}${img.url}`
+    ),
   };
 
   const comparisonDatasetJsonLd =

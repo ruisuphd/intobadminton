@@ -321,6 +321,7 @@ const TOOL_SLUG_CATALOG_FILTERS: Record<string, ToolSlugCatalogFilters> = {
   "skill-level-converter": { category: "racket" },
   "racket-balance-explainer": { category: "racket" },
   "court-diagram": {},
+  "scoring-checker": {},
   "authenticity-checker": { category: "racket" },
 };
 

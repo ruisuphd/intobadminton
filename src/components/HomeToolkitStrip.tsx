@@ -23,6 +23,11 @@ const TOOL_LINKS = [
     tag: "Reference",
   },
   {
+    href: "/tools/scoring-checker/",
+    title: "Score checker",
+    tag: "Checker",
+  },
+  {
     href: "/tools/authenticity-checker/",
     title: "Authenticity checker",
     tag: "Triage",

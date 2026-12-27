@@ -108,10 +108,10 @@
       "value": "best of 3 games to 21 until 3 January 2027",
       "sourceTier": 2,
       "source": {
-        "name": "BWF Laws of Badminton (Scoring System)",
-        "url": "https://corporate.bwfbadminton.com/statutes/",
-        "accessedAt": "2026-12-25",
-        "quote": "A match shall consist of the best of 3 games... A game is won by the side that first scores 21 points (with 2 clear points lead from 20-20 and game won at 30 by single-point lead).",
+        "name": "BWF Laws of Badminton, Version 5.0 (2)",
+        "url": "https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1%20-%20Laws%20of%20Badminton%20-%2026%20April%202025%20V5.0%20%282%29%20.pdf",
+        "accessedAt": "2026-12-27",
+        "quote": "A game shall be won by the side which first scores 21 points, except as provided in Law 7.4 and 7.5.",
         "editorialNote": "Until 3 January 2027 the standard game is still first to 21 under Laws Version 5.0. From 4 January 2027 the standard game is first to 15. See claim bwf-3x15-scoring."
       },
       "usedOn": ["/faq/", "/guides/glossary/", "/review/badminton-rules-explained/"]
@@ -124,7 +124,7 @@
       "source": {
         "name": "BWF key changes under the 3×15 scoring system",
         "url": "https://bwfbadminton.com/news-single/2026/04/26/key-changes-under-the-3x15-scoring-system",
-        "accessedAt": "2026-12-25",
+        "accessedAt": "2026-12-27",
         "quote": "Each game is played to 15 points, replacing the previous 21-point target."
       },
       "usedOn": ["/faq/", "/review/badminton-3x15-scoring-explained/"]
@@ -132,13 +132,14 @@
     {
       "id": "yonex-astrox-99-pro-flex",
       "label": "Yonex Astrox 99 Pro shaft flex",
-      "value": "Stiff",
+      "value": "Extra Stiff",
       "sourceTier": 1,
       "source": {
         "name": "Yonex ASTROX 99 PRO product page",
-        "url": "https://www.yonex.com/astrox-99-pro-3ax99-p",
-        "accessedAt": "2026-05-09",
-        "quote": "Flex | STIFF"
+        "url": "https://www.yonex.com/products/astrox-99-pro",
+        "accessedAt": "2026-12-27",
+        "quote": "Shaft Flex Extra Stiff",
+        "editorialNote": "The old URL https://www.yonex.com/astrox-99-pro-3ax99-p now redirects here. On 27 December 2026 the live shop page lists Shaft Flex Extra Stiff. The catalogue row yy-astrox-99-pro still records stiff from the May 2026 check and is labelled as the 2021 first-generation frame. Rui should confirm which generation that catalogue row represents before changing finder scoring."
       },
       "usedOn": ["/review/yy-astrox-99-pro/", "/blog/yonex-astrox-99-pro-2-deep-dive/"]
     },
@@ -150,9 +151,9 @@
       "sourceTier": 1,
       "source": {
         "name": "Yonex ASTROX 99 PRO product page",
-        "url": "https://www.yonex.com/astrox-99-pro-3ax99-p",
-        "accessedAt": "2026-05-09",
-        "quote": "Stringing Advice | 4U: 20 - 28 lbs"
+        "url": "https://www.yonex.com/products/astrox-99-pro",
+        "accessedAt": "2026-12-27",
+        "quote": "Stringing Advice 20-28lbs"
       },
       "usedOn": ["/review/yy-astrox-99-pro/"]
     },
@@ -163,9 +164,9 @@
       "sourceTier": 1,
       "source": {
         "name": "Yonex NANOFLARE 1000 Z product page",
-        "url": "https://www.yonex.com/nf-1000z",
-        "accessedAt": "2026-05-09",
-        "quote": "Flex | Extra Stiff"
+        "url": "https://www.yonex.com/products/nanoflare-1000-z",
+        "accessedAt": "2026-12-27",
+        "quote": "Shaft Flex Extra Stiff"
       },
       "usedOn": ["/review/yy-nanoflare-1000z/"]
     },
@@ -177,9 +178,9 @@
       "sourceTier": 1,
       "source": {
         "name": "Yonex NANOFLARE 1000 Z product page",
-        "url": "https://www.yonex.com/nf-1000z",
-        "accessedAt": "2026-05-09",
-        "quote": "Stringing Advice | 4U: 20 - 28 lbs 3U: 21 - 29 lbs"
+        "url": "https://www.yonex.com/products/nanoflare-1000-z",
+        "accessedAt": "2026-12-27",
+        "quote": "Stringing Advice 20-28lbs"
       },
       "usedOn": ["/review/yy-nanoflare-1000z/"]
     },
@@ -190,10 +191,10 @@
       "unit": "g",
       "sourceTier": 4,
       "source": {
-        "name": "Yonex Astrox 99 Pro product page (representative 3U row)",
-        "url": "https://www.yonex.com/astrox-99-pro-3ax99-p",
-        "accessedAt": "2026-05-09",
-        "quote": "3U (Avg. 88g)",
+        "name": "Yonex NANOFLARE E13 product page (representative 3U row)",
+        "url": "https://www.yonex.com/products/nanoflare-e13",
+        "accessedAt": "2026-12-27",
+        "quote": "3U (88g avg.)",
         "editorialNote": "Industry convention derived by sampling Yonex per-line product pages. Specific 3U averages range from ~85g to ~89g across SKUs; the band 85–89g is the consensus reading. No single Yonex page lists the band itself."
       },
       "usedOn": ["/guides/glossary/", "/faq/", "/guides/racket-balance/"]
@@ -205,10 +206,10 @@
       "unit": "g",
       "sourceTier": 4,
       "source": {
-        "name": "Yonex Astrox 99 Pro product page (representative 4U row)",
-        "url": "https://www.yonex.com/astrox-99-pro-3ax99-p",
-        "accessedAt": "2026-05-09",
-        "quote": "4U (Avg. 83g)",
+        "name": "Yonex NANOFLARE 1000 Z product page (representative 4U row)",
+        "url": "https://www.yonex.com/products/nanoflare-1000-z",
+        "accessedAt": "2026-12-27",
+        "quote": "4U (83g avg.)",
         "editorialNote": "Industry convention derived by sampling Yonex per-line product pages. Specific 4U averages range from ~80g to ~84g across SKUs; the band 80–84g is the consensus reading."
       },
       "usedOn": ["/guides/glossary/", "/faq/"]
@@ -220,11 +221,11 @@
       "unit": "g",
       "sourceTier": 4,
       "source": {
-        "name": "Yonex Nanoflare 700 Play product page (representative 5U row)",
-        "url": "https://www.yonex.com/badminton/",
-        "accessedAt": "2026-05-15",
-        "quote": "5U (Avg. 78g)",
-        "editorialNote": "Industry convention derived by sampling Yonex per-line product pages. 5U entries publish averages around 75–79g. Verbatim text varies per SKU; this entry is a placeholder until a single Yonex grip & weight reference page is located."
+        "name": "Yonex NANOFLARE 700 PRO product page (representative 5U row)",
+        "url": "https://www.yonex.com/products/nanoflare-700-pro",
+        "accessedAt": "2026-12-27",
+        "quote": "5UG5",
+        "editorialNote": "The live shop page lists 5U grip options but does not print an average gram figure. The 75–79g band remains a derived convention from earlier Yonex catalogue pages that published 5U averages around 78g."
       },
       "usedOn": ["/guides/glossary/", "/faq/"]
     },
@@ -235,10 +236,10 @@
       "unit": "in",
       "sourceTier": 4,
       "source": {
-        "name": "Yonex grip-size ladder (industry convention)",
-        "url": "https://www.yonex.com/badminton/",
-        "accessedAt": "2026-05-15",
-        "quote": "G4",
+        "name": "Yonex MUSCLE POWER 1 product page (representative G4 row)",
+        "url": "https://www.yonex.com/mp1",
+        "accessedAt": "2026-12-27",
+        "quote": "UG4",
         "editorialNote": "Yonex publishes grip size codes (G2/G3/G4/G5/G6) per product page but does not publish a single grip-size dimension chart at a stable URL. Industry consensus measures G4 at approximately 3 5/8\" circumference, with smaller numbers indicating thicker grips. This row stays at Tier 4 until a Yonex grip-dimension reference page is located."
       },
       "usedOn": ["/blog/yonex-grip-sizes-explained/"]
@@ -250,10 +251,10 @@
       "unit": "in",
       "sourceTier": 4,
       "source": {
-        "name": "Yonex grip-size ladder (industry convention)",
-        "url": "https://www.yonex.com/badminton/",
-        "accessedAt": "2026-05-15",
-        "quote": "G5",
+        "name": "Yonex NANOFLARE 1000 Z product page (representative G5 row)",
+        "url": "https://www.yonex.com/products/nanoflare-1000-z",
+        "accessedAt": "2026-12-27",
+        "quote": "4UG5",
         "editorialNote": "Industry consensus places G5 at approximately 3 1/2\" circumference. Same caveat as `yonex-grip-g4-inches`: Yonex does not publish a single dimension chart, so this is Tier 4 derived."
       },
       "usedOn": ["/blog/yonex-grip-sizes-explained/"]

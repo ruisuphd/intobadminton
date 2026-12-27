@@ -43,6 +43,13 @@
       "e2e": true
     },
     {
+      "query": "score checker",
+      "expectHrefContains": "scoring-checker",
+      "minResults": 1,
+      "note": "3x15 and 3x21 score checker",
+      "e2e": true
+    },
+    {
       "query": "badminton toolkit",
       "expectTopHref": "/tools/",
       "expectSubmitHrefContains": "/search/?q=",

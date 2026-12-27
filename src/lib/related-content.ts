@@ -211,6 +211,11 @@ const CLUSTER_ITEMS: Record<string, RelatedReadingItem[]> = {
       summary: "Interactive BWF court measurements for singles vs doubles lines.",
     },
     {
+      href: "/tools/scoring-checker/",
+      title: "Badminton score checker",
+      summary: "Enter a score to see game point, the interval, and the third-game change of ends.",
+    },
+    {
       href: "/review/badminton-glossary-terms-every-player-should-know/",
       title: "Play and rules glossary",
       summary: "Strokes, court zones, rally point, let, and BWF event names.",
@@ -621,6 +626,11 @@ const REVIEW_SLUG_RELATED_EXTRAS: Record<string, RelatedReadingItem[]> = {
       href: "/review/how-the-bwf-world-tour-works/",
       title: "How the BWF World Tour works",
       summary: "Tiers, rankings, and the 2027-2028 calendar that uses 3×15.",
+    },
+    {
+      href: "/tools/scoring-checker/",
+      title: "Badminton score checker",
+      summary: "Enter a score to see game point, the interval, and the third-game change of ends.",
     },
   ],
   "yonex-nanoflare-700-review": [reviewCard("yonex-nanoflare-1000z-review")],
