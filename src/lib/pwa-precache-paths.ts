@@ -41,6 +41,7 @@ export const PRECACHE_ASSERT_PATHS = [
   "/tools/skill-level-converter/",
   "/tools/string-tension-calculator/",
   "/tools/authenticity-checker/",
+  "/tools/scoring-checker/",
   "/compare-guides/yonex-victor-li-ning/",
   "/compare-guides/astrox-99-pro-vs-astrox-100zz/",
   "/compare-guides/astrox-77-pro-vs-88s-pro/",

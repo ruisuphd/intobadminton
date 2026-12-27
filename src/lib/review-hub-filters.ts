@@ -17,6 +17,7 @@ export type ReviewIndexItem = {
   dek: string;
   kind: Exclude<ReviewHubFilter, "all">;
   equipment: Exclude<ReviewEquipmentFilter, "all">;
+  publication: boolean;
 };
 
 export function reviewHubKind(slug: string): Exclude<ReviewHubFilter, "all"> {
@@ -75,7 +76,10 @@ export function reviewEquipmentType(
   return "other";
 }
 
-export function toReviewIndexItem(article: BlogArticle): ReviewIndexItem {
+export function toReviewIndexItem(
+  article: BlogArticle,
+  publication = false
+): ReviewIndexItem {
   return {
     slug: article.slug,
     title: article.title,
@@ -83,6 +87,7 @@ export function toReviewIndexItem(article: BlogArticle): ReviewIndexItem {
     dek: article.dek,
     kind: reviewHubKind(article.slug),
     equipment: reviewEquipmentType(article.slug, article.title),
+    publication,
   };
 }
 
@@ -92,10 +97,14 @@ export function filterReviewArticles(
     query: string;
     kind: ReviewHubFilter;
     equipment: ReviewEquipmentFilter;
+    publicationOnly?: boolean;
   }
 ): ReviewIndexItem[] {
   const q = options.query.trim().toLowerCase();
   return articles.filter((article) => {
+    if (options.publicationOnly && !article.publication) {
+      return false;
+    }
     if (options.kind !== "all" && article.kind !== options.kind) {
       return false;
     }

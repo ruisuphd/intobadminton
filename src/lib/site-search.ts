@@ -373,7 +373,7 @@ const STATIC_ENTRIES: SearchEntry[] = [
     href: "/tools/",
     kind: "tool",
     summary:
-      "Calculators and references — skill converter, tension calculator, balance explainer, court diagram, authenticity checker.",
+      "Calculators and references — skill converter, tension calculator, balance explainer, court diagram, score checker, authenticity checker.",
     keywords: ["tools", "calculator", "toolkit", "interactive"],
   },
   {
@@ -403,6 +403,13 @@ const STATIC_ENTRIES: SearchEntry[] = [
     kind: "tool",
     summary: "BWF singles vs doubles court with hover hotspots.",
     keywords: ["court", "dimensions", "bwf"],
+  },
+  {
+    title: "Badminton score checker",
+    href: "/tools/scoring-checker/",
+    kind: "tool",
+    summary: "Check a 3×21 or 3×15 score for game point, interval, and change of ends.",
+    keywords: ["score", "scoring", "3x15", "15", "21", "interval"],
   },
   {
     title: "Authenticity checker",

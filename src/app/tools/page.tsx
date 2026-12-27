@@ -7,7 +7,7 @@ import { companyInfo } from "@/lib/company";
 export const metadata: Metadata = {
   title: "Badminton tools — calculators, converters, diagrams",
   description:
-    "Free badminton toolkit — skill-level converter, string-tension calculator, racket-balance explainer, court diagram, authenticity checker. No signup.",
+    "Free badminton toolkit — skill-level converter, string-tension calculator, racket-balance explainer, court diagram, score checker, authenticity checker. No signup.",
   alternates: pageAlternates("/tools/"),
 };
 
@@ -42,6 +42,12 @@ const TOOLS: Tool[] = [
     title: "Court dimensions diagram",
     dek: "BWF singles vs doubles court diagram with hover hotspots. Cited from the BWF Laws of Badminton.",
     tag: "Reference",
+  },
+  {
+    href: "/tools/scoring-checker/",
+    title: "Score checker",
+    dek: "Enter a score and see whether the game is over, whether an interval is due, and whether players change ends. Covers games to 21 and 3×15 from 4 January 2027.",
+    tag: "Checker",
   },
   {
     href: "/tools/authenticity-checker/",

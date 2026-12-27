@@ -77,6 +77,7 @@ const PATH_LABELS: Record<string, string> = {
   "/tools/string-tension-calculator/": "String tension calculator",
   "/tools/racket-balance-explainer/": "Racket balance explainer",
   "/tools/court-diagram/": "Court diagram",
+  "/tools/scoring-checker/": "Score checker",
   "/tools/authenticity-checker/": "Authenticity checker",
   "/compare-guides/yonex-astrox-vs-nanoflare/": "Yonex Astrox vs Nanoflare",
   "/compare-guides/yonex-victor-li-ning/": "Yonex vs Victor vs Li-Ning",

@@ -84,6 +84,13 @@ export default function CourtDiagramPage() {
             >
               3×15 scoring explained
             </Link>
+            . To check a live score, use the{" "}
+            <Link
+              href="/tools/scoring-checker/"
+              className="text-[var(--color-accent)] underline"
+            >
+              score checker
+            </Link>
             .
           </p>
         </header>

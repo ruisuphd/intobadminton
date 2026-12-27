@@ -7,10 +7,11 @@ import type { SiteLocale } from "@/lib/locale";
 import { companyInfo, organizationJsonLd } from "@/lib/company";
 import { relatedReadingForPath } from "@/lib/related-content";
 import { toReviewIndexItem } from "@/lib/review-hub-filters";
+import { isThinContentNoindex } from "@/lib/thin-content";
 
 export function ReviewsIndex({ locale }: { locale: SiteLocale }) {
-  const articles = articlesByDateDesc(blogArticles[locale]).map(
-    toReviewIndexItem
+  const articles = articlesByDateDesc(blogArticles[locale]).map((article) =>
+    toReviewIndexItem(article, !isThinContentNoindex(article.slug))
   );
   const related = relatedReadingForPath("/review/");
 
@@ -32,7 +33,9 @@ export function ReviewsIndex({ locale }: { locale: SiteLocale }) {
 
       <div className="layout-band max-w-2xl space-y-10">
         <header className="space-y-3">
-          <h1 className="text-display text-[var(--text)]">Reviews</h1>
+          <h1 className="text-display text-[var(--text)]">
+            Badminton reviews and rules explainers
+          </h1>
           <p className="text-lg leading-relaxed text-[var(--color-muted)]">
             Original equipment notes from club play, plus sourced explainers on
             BWF rules. From 4 January 2027 the standard game goes to 15; start

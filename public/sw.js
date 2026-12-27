@@ -15,7 +15,7 @@
  */
 // Bump CACHE_VERSION whenever the offline shell HTML or PRECACHE_URLS change
 // so installed clients pick up the new copy on the next activate.
-const CACHE_VERSION = "ib-v47";
+const CACHE_VERSION = "ib-v48";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const HTML_CACHE = `${CACHE_VERSION}-html`;
 
@@ -54,6 +54,7 @@ const PRECACHE_URLS = [
   "/tools/skill-level-converter/",
   "/tools/string-tension-calculator/",
   "/tools/authenticity-checker/",
+  "/tools/scoring-checker/",
   "/compare-guides/yonex-victor-li-ning/",
   "/brands/victor/",
   "/brands/li-ning/",

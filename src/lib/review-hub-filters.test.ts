@@ -46,6 +46,7 @@ describe("review-hub-filters", () => {
       dek: "",
       kind: "catalog",
       equipment: "racket",
+      publication: false,
     });
     expect(item).not.toHaveProperty("sections");
     expect(item).not.toHaveProperty("verdict");
@@ -67,5 +68,26 @@ describe("review-hub-filters", () => {
     });
     expect(filtered).toHaveLength(1);
     expect(filtered[0].slug).toContain("astrox");
+  });
+
+  it("can keep only publication pieces", () => {
+    const articles = [
+      toReviewIndexItem(
+        sample("yonex-astrox-88d-pro-vs-88s-pro-2024", "Astrox 88D vs 88S"),
+        true
+      ),
+      toReviewIndexItem(
+        sample("how-to-read-badminton-reviews", "How to read reviews"),
+        false
+      ),
+    ];
+    const filtered = filterReviewArticles(articles, {
+      query: "",
+      kind: "all",
+      equipment: "all",
+      publicationOnly: true,
+    });
+    expect(filtered).toHaveLength(1);
+    expect(filtered[0].publication).toBe(true);
   });
 });
