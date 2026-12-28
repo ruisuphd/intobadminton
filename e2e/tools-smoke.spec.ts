@@ -4,7 +4,7 @@ test("tools index lists interactive toolkit", async ({ page }) => {
   await page.goto("/tools/");
 
   await expect(
-    page.getByRole("heading", { name: /Badminton toolkit/i })
+    page.getByRole("heading", { name: /Badminton tools/i })
   ).toBeVisible();
   await expect(
     page.getByRole("link", { name: /Skill-level converter/i })

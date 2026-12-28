@@ -28,7 +28,7 @@ export const authenticityBrands: AuthenticityBrand[] = [
     officialSourceTitle: "WARNING: Counterfeits",
     officialSourceUrl: "https://us.yonex.com/pages/spotting-counterfeits",
     officialQuote: "contact our customer support team for verification",
-    accessedAt: "2026-05-07",
+    accessedAt: "2026-12-28",
     steps: [
       "Buy through an authorised Yonex retailer whenever possible.",
       "Keep the receipt and any warranty card that identifies the authorised retailer.",
@@ -40,18 +40,18 @@ export const authenticityBrands: AuthenticityBrand[] = [
   {
     name: "VICTOR",
     checkLabel: "Shaft number and hologram guidance",
-    officialSourceName: "VICTOR Badminton Global",
+    officialSourceName: "VICTOR Badminton US and Canada",
     officialSourceTitle: "SHAFT NUMBER",
-    officialSourceUrl: "https://www.victorsport.com/page/shaft_number",
+    officialSourceUrl: "https://ca.victorsport.com/page/shaftnumber",
     officialQuote: "exclusive ID of each individual racket",
-    accessedAt: "2026-05-07",
+    accessedAt: "2026-12-28",
     steps: [
       "Check the shaft number at the bottom of the racket shaft.",
       "Compare the sales-area letters with the market where the racket was sold.",
       "Inspect the anti-counterfeit hologram and use local distributor support when the number or sticker looks inconsistent.",
     ],
     limitation:
-      "VICTOR publishes shaft-number and hologram guidance, but the global FAQ still directs buyers towards official product guidance and certified distributors rather than a universal public checker.",
+      "VICTOR publishes shaft-number and hologram guidance. The US and Canada FAQ still tells buyers to use a certified distributor rather than a public checker.",
   },
   {
     name: "Li-Ning",
@@ -60,7 +60,7 @@ export const authenticityBrands: AuthenticityBrand[] = [
     officialSourceTitle: "Anti-counterfeiting check system",
     officialSourceUrl: "https://mes.li-ning.com.cn/LNAC/LN_Anti_Query.aspx",
     officialQuote: "check the authenticity of the product here",
-    accessedAt: "2026-05-07",
+    accessedAt: "2026-12-28",
     steps: [
       "Find the 12-colour anti-counterfeiting code under the QR code.",
       "Enter the anti-counterfeiting code and verification code on Li-Ning's official query page.",

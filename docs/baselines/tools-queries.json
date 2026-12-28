@@ -11,7 +11,7 @@
       "slug": "index",
       "expectCatalogHref": "/catalog/",
       "e2e": true,
-      "expectHeadingPattern": "toolkit",
+      "expectHeadingPattern": "badminton tools",
       "expectCatalogLinkPattern": "browse full catalog",
       "expectFinderCta": true,
       "note": "Lighthouse tools hub — full catalog exit + finder CTA"

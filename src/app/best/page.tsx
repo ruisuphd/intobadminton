@@ -195,7 +195,7 @@ export default function BestIndexPage() {
 
         <header className="mt-6 max-w-2xl">
           <h1 className="text-display text-[var(--text)]">
-            Best of badminton — curated buying guides
+            Best Badminton Rackets, Shoes, Strings, Grips & Bags (2026)
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-[var(--color-muted)]">
             Hand-picked shortlists for rackets, shoes, and strings. Each guide names the player a pick suits, lists the tradeoff, and links to deeper deep-dive reviews.

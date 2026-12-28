@@ -110,7 +110,7 @@ export default function ToolsIndexPage() {
 
         <header className="mt-6 max-w-2xl">
           <h1 className="text-display text-[var(--text)]">
-            Badminton toolkit
+            Badminton tools — calculators, converters, diagrams
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-[var(--color-muted)]">
             Original interactive tools that answer one question at a time —

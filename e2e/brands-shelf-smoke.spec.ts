@@ -51,7 +51,7 @@ test("best-of hub shows Keep reading shelf", async ({ page }) => {
   await page.goto("/best/");
 
   await expect(
-    page.getByRole("heading", { name: /best of badminton/i })
+    page.getByRole("heading", { name: /Best Badminton Rackets/i })
   ).toBeVisible();
   await expect(page.getByRole("heading", { name: /keep reading/i })).toBeVisible();
 });

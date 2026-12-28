@@ -29,7 +29,7 @@ export type EditorialMeta = {
 export const editorialMetaByPath: Record<string, EditorialMeta> = {
   "/": {
     publishedAt: "2025-08-01",
-    lastReviewedAt: "2026-12-25",
+    lastReviewedAt: "2026-12-28",
   },
   "/quiz/": {
     publishedAt: "2025-08-15",
@@ -41,7 +41,7 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   },
   "/faq/": {
     publishedAt: "2025-09-01",
-    lastReviewedAt: "2026-12-27",
+    lastReviewedAt: "2026-12-28",
   },
   "/about/": {
     publishedAt: "2025-08-01",
@@ -53,7 +53,7 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   // lastmod for the hubs, which weakens freshness signals.
   "/best/": {
     publishedAt: "2025-09-12",
-    lastReviewedAt: "2026-06-05",
+    lastReviewedAt: "2026-12-28",
   },
   "/brands/": {
     publishedAt: "2025-09-26",
@@ -65,7 +65,7 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   },
   "/guides/": {
     publishedAt: "2025-09-01",
-    lastReviewedAt: "2026-12-26",
+    lastReviewedAt: "2026-12-28",
   },
   "/search/": {
     publishedAt: "2026-06-04",
@@ -327,7 +327,7 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   },
   "/guides/equipment-authenticity/": {
     publishedAt: "2025-09-29",
-    lastReviewedAt: "2026-05-08",
+    lastReviewedAt: "2026-12-28",
   },
   "/guides/glossary/": {
     publishedAt: "2025-10-06",
@@ -351,7 +351,7 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   // Interactive tools (Sprint 4 of IMPROVEMENT_PLAN_2026Q2).
   "/tools/": {
     publishedAt: "2026-05-17",
-    lastReviewedAt: "2026-12-27",
+    lastReviewedAt: "2026-12-28",
   },
   "/tools/skill-level-converter/": {
     publishedAt: "2026-05-17",

@@ -150,6 +150,13 @@ export function LocalizedHome({ locale }: { locale: SiteLocale }) {
               >
                 Read what changes
               </Link>
+              , or{" "}
+              <Link
+                href={localized("/tools/scoring-checker/")}
+                className="font-medium text-[var(--color-accent)] hover:underline"
+              >
+                check a live score
+              </Link>
               .
             </p>
             <div className="mt-7 flex flex-wrap items-center gap-3">
@@ -196,12 +203,20 @@ export function LocalizedHome({ locale }: { locale: SiteLocale }) {
                 21-point option a league can still agree in advance.
               </p>
             </div>
-            <Link
-              href={localized("/review/badminton-3x15-scoring-explained/")}
-              className="btn-primary mt-5 inline-flex shrink-0 md:mt-0"
-            >
-              Read the 3×15 scoring explainer
-            </Link>
+            <div className="mt-5 flex shrink-0 flex-col gap-3 md:mt-0">
+              <Link
+                href={localized("/review/badminton-3x15-scoring-explained/")}
+                className="btn-primary inline-flex"
+              >
+                Read the 3×15 scoring explainer
+              </Link>
+              <Link
+                href={localized("/tools/scoring-checker/")}
+                className="btn-secondary inline-flex"
+              >
+                Check a live score
+              </Link>
+            </div>
           </div>
         </div>
       </section>
@@ -446,7 +461,7 @@ export function LocalizedHome({ locale }: { locale: SiteLocale }) {
       <section className="section border-t border-[color:var(--line)]">
         <div className="layout-band max-w-3xl text-center">
           <h2 className="text-headline text-[var(--text)]">
-            Find the badminton gear that fits your game
+            Find the badminton racket, string, and shoe that fits your game
           </h2>
           <p className="mt-4 text-base leading-relaxed text-[var(--color-muted)]">
             Answer a few questions. We rank gear with a transparent score — no email, no account, no signup wall.
