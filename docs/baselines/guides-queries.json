@@ -12,7 +12,7 @@
       "expectCatalogHref": "/catalog/",
       "expectMinRelatedReading": 3,
       "e2e": true,
-      "expectHeadingPattern": "equipment guides",
+      "expectHeadingPattern": "badminton guides",
       "expectCatalogLinkPattern": "browse full catalog",
       "expectFinderCta": true,
       "expectKeepReadingShelf": true,

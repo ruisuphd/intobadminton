@@ -12,7 +12,7 @@
       "expectCatalogHref": "/catalog/",
       "expectMinRelatedReading": 3,
       "e2e": true,
-      "expectHeadingPattern": "buying guides",
+      "expectHeadingPattern": "best badminton",
       "expectCatalogLinkPattern": "browse full catalog",
       "expectFinderCta": true,
       "expectKeepReadingShelf": true,

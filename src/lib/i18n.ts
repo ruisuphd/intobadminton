@@ -21,7 +21,7 @@ export const messages = {
       methodology: "Methodology",
     },
     home: {
-      title: "Find the badminton gear that fits your game",
+      title: "Find the badminton racket, string, and shoe that fits your game",
       // Kept short deliberately: at 235 characters this ran to seven lines and
       // 205px on a 375px screen, pushing the search box and the proof stats
       // below the fold on the device that brings ~65% of the site's traffic.
@@ -70,7 +70,7 @@ export const messages = {
         "Ranked by fit scoring I built for club players. Verify specs on the manufacturer site before buying, and treat body comfort notes as informational.",
     },
     guides: {
-      title: "Equipment guides",
+      title: "Badminton guides — equipment, rules, and 3×15 scoring",
       subtitle:
         "Practical notes on how I score gear and how to inspect the trade-offs before you buy.",
     },

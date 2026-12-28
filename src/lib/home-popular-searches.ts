@@ -47,6 +47,11 @@ export const homePopularSearches: HomePopularSearch[] = [
     href: "/review/badminton-3x15-scoring-explained/",
     tag: "Rules",
   },
+  {
+    label: "Badminton score checker",
+    href: "/tools/scoring-checker/",
+    tag: "Checker",
+  },
   { label: "String tension — a practical guide", href: "/guides/string-tension/", tag: "Strings" },
   { label: "Reviews hub", href: "/review/", tag: "Reviews" },
   { label: "Nanoflare 1000 Z review", href: "/review/yonex-nanoflare-1000z-review/", tag: "Reviews" },

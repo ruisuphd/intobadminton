@@ -17,7 +17,12 @@ describe("equipment authenticity guidance", () => {
       expect(brand.officialSourceUrl, brand.name).toMatch(/^https:\/\//);
       expect(brand.officialQuote.split(/\s+/).length, brand.name).toBeLessThanOrEqual(14);
       expect(brand.limitation.trim(), brand.name).not.toBe("");
+      expect(brand.accessedAt, brand.name).toBe("2026-12-28");
     }
+
+    expect(
+      authenticityBrands.find((brand) => brand.name === "VICTOR")?.officialSourceUrl
+    ).toBe("https://ca.victorsport.com/page/shaftnumber");
   });
 
   test("adds the authenticity checks guide to the sitemap", () => {

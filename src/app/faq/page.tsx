@@ -158,7 +158,7 @@ export default function FaqPage() {
 
         <header className="mt-6 space-y-3">
           <h1 className="text-display text-[var(--text)]">
-            Badminton FAQ
+            Badminton FAQ — rackets, shoes, and 3×15 scoring
           </h1>
           <p className="text-lg leading-relaxed text-[var(--color-muted)]">
             Honest answers from a competitive player. For deeper context, jump into the finder or read a deep-dive. The 15-point scoring change from 4 January 2027 is covered in the{" "}
@@ -194,6 +194,25 @@ export default function FaqPage() {
                 </details>
               ))}
             </div>
+            {section.category === "Rules and scoring" ? (
+              <p className="mt-5 text-sm leading-relaxed text-[var(--color-muted)]">
+                Read the{" "}
+                <Link
+                  href="/review/badminton-3x15-scoring-explained/"
+                  className="text-[var(--color-accent)] underline"
+                >
+                  3×15 scoring explainer
+                </Link>{" "}
+                or check a live score with the{" "}
+                <Link
+                  href="/tools/scoring-checker/"
+                  className="text-[var(--color-accent)] underline"
+                >
+                  score checker
+                </Link>
+                .
+              </p>
+            ) : null}
           </section>
         ))}
 
