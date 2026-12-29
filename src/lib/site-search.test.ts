@@ -145,6 +145,23 @@ describe("site-search", () => {
     ).toBe(true);
   });
 
+  it("finds the rules explainer and FAQ for scoring queries", () => {
+    expect(
+      searchSite("badminton rules").some((h) =>
+        h.href.includes("badminton-rules-explained")
+      )
+    ).toBe(true);
+    expect(searchSite("faq").some((h) => h.href === "/faq/")).toBe(true);
+    expect(
+      searchSite("15 point scoring").some(
+        (h) =>
+          h.href.includes("badminton-3x15-scoring-explained") ||
+          h.href === "/tools/scoring-checker/" ||
+          h.href === "/faq/"
+      )
+    ).toBe(true);
+  });
+
   it("finds equipment catalog", () => {
     const hits = searchSite("equipment catalog");
     expect(hits.some((h) => h.href === "/catalog/")).toBe(true);

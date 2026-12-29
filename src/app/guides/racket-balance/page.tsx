@@ -4,6 +4,7 @@ import { editorialPageMetadata } from "@/lib/metadata";
 import { GuideCatalogCta } from "@/components/GuideCatalogCta";
 import { GuideStructuredData } from "@/components/GuideStructuredData";
 import { GuideTocAnchor } from "@/components/GuideTocAnchor";
+import { GuideH2 } from "@/components/GuideH2";
 
 const PATH = "/guides/racket-balance/";
 const HEADLINE = "Racket balance and shaft flex";
@@ -66,9 +67,9 @@ export default function RacketBalanceGuide() {
           how to read those numbers and pick the combination that fits you.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           What balance actually means
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Balance is measured in millimetres from the butt cap to the
           balance point of the strung racket. The numbers cluster into
@@ -113,9 +114,9 @@ export default function RacketBalanceGuide() {
           </table>
         </div>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           The four flex tiers
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Manufacturers label shaft flex with words rather than numbers, and
           the words are not standardised between brands. Reading across the
@@ -132,9 +133,9 @@ export default function RacketBalanceGuide() {
           treat them as a useful guide rather than a precise truth.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Why stiff shafts can lose you smash power
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           A stiffer shaft transmits more energy to the shuttle when the
           stroke is clean — that is what tour players use it for. But the
@@ -148,9 +149,9 @@ export default function RacketBalanceGuide() {
           upgrade the shaft.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Stacked specs: when small things become unforgiving
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Each of these specs has a small individual cost on forgiveness:
           extra-stiff shaft, head-heavy balance, 3U weight, high tension,
@@ -165,9 +166,9 @@ export default function RacketBalanceGuide() {
           across long matches.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Match balance and flex to your role
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Singles attackers and rear-court doubles players gain more from
           head-heavy and stiff than other players because their
@@ -181,9 +182,9 @@ export default function RacketBalanceGuide() {
           attack frame.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           How weight class fits in
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           U-class is the unstrung weight band: 3U is 85-89 g, 4U is
           80-84 g, 5U is 75-79 g. A heavier head bias has more effect on
@@ -196,9 +197,9 @@ export default function RacketBalanceGuide() {
           extra mass behind your overheads.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Reading specs across brands
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Yonex, Victor, and Li-Ning all publish balance and flex on their
           official pages. Treat those numbers as the source of truth.

@@ -5,12 +5,12 @@ import { defaultOgImages } from "@/lib/og";
 import { reviewPath } from "@/lib/review-pages";
 
 export const metadata: Metadata = {
-  title: "Anta Badminton (安踏) — AH600W entry racket decoded",
+  title: "Anta badminton: a sportswear giant's first racket, honestly assessed",
   description:
     "Anta (安踏) is a major Chinese sportswear group testing badminton rackets. The AH600W is a 5U balanced beginner frame — honest OEM entry-level, worth watching as the line grows.",
   alternates: pageAlternates("/brands/anta/"),
   openGraph: {
-    title: "Anta Badminton Rackets Decoded — AH600W Entry Frame",
+    title: "Anta badminton: a sportswear giant's first racket, honestly assessed",
     description:
       "How Anta's first badminton racket line maps to skill level and budget. AH600W specs, who it suits, and how it compares to specialist-brand entry rackets.",
     url: "/brands/anta/",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Anta (安踏) Badminton — AH600W Entry Racket Decoded",
+    title: "Anta badminton: a sportswear giant's first racket, honestly assessed",
     description:
       "Sportswear giant Anta's debut badminton racket: 5U balanced beginner blade, community-sourced specs, and who should actually buy it.",
   },

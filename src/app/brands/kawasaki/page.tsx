@@ -5,12 +5,12 @@ import { defaultOgImages } from "@/lib/og";
 import { reviewPath } from "@/lib/review-pages";
 
 export const metadata: Metadata = {
-  title: "Kawasaki Badminton (川崎) — Master Mao, Star Cross, KACE decoded",
+  title: "Kawasaki badminton: rackets, shoes, and the value-tier alternative decoded",
   description:
     "Kawasaki's Chinese-market badminton catalogue: Master Mao 20, Star Cross, Chocolate 88D, Glacier 800, H2 Hydrogen rackets plus KACE and Twilight shoes. Value-tier brand widely available in China.",
   alternates: pageAlternates("/brands/kawasaki/"),
   openGraph: {
-    title: "Kawasaki Badminton Rackets and Shoes Decoded — Master Mao, Star Cross, KACE",
+    title: "Kawasaki badminton: rackets, shoes, and the value-tier alternative decoded",
     description:
       "Kawasaki's main badminton lines mapped to playing role and skill level. Master Mao for attack, Star Cross for speed, Chocolate 88D for value, plus KACE / Twilight shoes.",
     url: "/brands/kawasaki/",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kawasaki (川崎) Badminton — Master Mao, Star Cross & KACE Decoded",
+    title: "Kawasaki badminton: rackets, shoes, and the value-tier alternative decoded",
     description:
       "Value-tier badminton brand widely sold in China. Rackets, shoes, and shuttles — by role, level, and budget.",
   },

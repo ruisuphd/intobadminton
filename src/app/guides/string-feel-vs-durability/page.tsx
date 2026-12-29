@@ -4,6 +4,7 @@ import { editorialPageMetadata } from "@/lib/metadata";
 import { GuideCatalogCta } from "@/components/GuideCatalogCta";
 import { GuideStructuredData } from "@/components/GuideStructuredData";
 import { GuideTocAnchor } from "@/components/GuideTocAnchor";
+import { GuideH2 } from "@/components/GuideH2";
 
 const PATH = "/guides/string-feel-vs-durability/";
 const HEADLINE = "Badminton string feel vs durability: how to choose";
@@ -72,7 +73,7 @@ export default function StringFeelVsDurabilityGuide() {
           or the finder.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold">Gauge is the main lever</h2>
+        <GuideH2 className="pt-2 text-xl font-semibold">Gauge is the main lever</GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Badminton string gauge is the diameter in millimetres. Common tiers:
         </p>
@@ -103,9 +104,9 @@ export default function StringFeelVsDurabilityGuide() {
           should win — you are paying for a label, not performance.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold">
+        <GuideH2 className="pt-2 text-xl font-semibold">
           Material and coating change the curve
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Two strings at the same gauge can feel nothing alike. Multifilament
           cores (most premium Yonex and Victor reps) stretch elastically and
@@ -123,9 +124,9 @@ export default function StringFeelVsDurabilityGuide() {
           tells you which side is carrying load in your stroke.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold">
+        <GuideH2 className="pt-2 text-xl font-semibold">
           Tension interacts with feel more than durability
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Higher tension sharpens feel and shrinks the sweet spot; it does not
           magically make a thick string play like a thin one. Lower tension
@@ -143,9 +144,9 @@ export default function StringFeelVsDurabilityGuide() {
           already use.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold">
+        <GuideH2 className="pt-2 text-xl font-semibold">
           Who should prioritise durability
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Choose a durable 0.70 mm workhorse if any of these apply: you are
           still learning consistent contact; you play outdoors or in dusty halls
@@ -156,9 +157,9 @@ export default function StringFeelVsDurabilityGuide() {
           players on court instead of in the stringing queue.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold">
+        <GuideH2 className="pt-2 text-xl font-semibold">
           Who should prioritise feel
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Upgrade toward 0.68 mm or below when your clears consistently reach
           baseline without effort, you break 0.70 mm strings from clean centre
@@ -169,9 +170,9 @@ export default function StringFeelVsDurabilityGuide() {
           shuttle speed may accept shorter life from 0.65 mm reps.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold">
+        <GuideH2 className="pt-2 text-xl font-semibold">
           Reading tension loss vs breakage
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Durability is not only snap — it is{" "}
           <strong className="text-[var(--text)]">tension hold</strong>.
@@ -183,7 +184,7 @@ export default function StringFeelVsDurabilityGuide() {
           weaving before blaming the product.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold">A simple A/B protocol</h2>
+        <GuideH2 className="pt-2 text-xl font-semibold">A simple A/B protocol</GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           String two identical frames (or restring one frame twice in sequence)
           with the same tension but different gauges — e.g. BG65 vs BG80 at 24
@@ -195,7 +196,7 @@ export default function StringFeelVsDurabilityGuide() {
           the bag for six weeks while tension dies.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold">Cost per hour heuristic</h2>
+        <GuideH2 className="pt-2 text-xl font-semibold">Cost per hour heuristic</GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Divide string cost plus stringing labour by hours played on that bed.
           A $9 string that lasts 20 hours beats a $14 string that lasts 12 hours,
@@ -212,7 +213,7 @@ export default function StringFeelVsDurabilityGuide() {
           loyalty.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold">Disclaimer</h2>
+        <GuideH2 className="pt-2 text-xl font-semibold">Disclaimer</GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           String choice is personal and climate-dependent. Humidity, shuttle
           speed, and stringing machine calibration change feel. This guide is

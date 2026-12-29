@@ -5,13 +5,13 @@ import { defaultOgImages } from "@/lib/og";
 import { reviewPath } from "@/lib/review-pages";
 
 export const metadata: Metadata = {
-  title: "Bonny Badminton (波力) — WuQue, ZhanGui Dao, MoJun decoded",
+  title: "Bonny badminton: the WuQue flagship line and the rest of the catalogue, decoded",
   description:
     "Bonny's (波力) second-tier-flagship racket lines: WuQue (乌缺) family — Snake Breath, ZhanGui Dao, Xuanwu, Flagship 088 / 089 — plus MoJun, Phantom, Leisu, and Bonny shoes. Honest cross-shop against Yonex / Victor / Li-Ning.",
   alternates: pageAlternates("/brands/bonny/"),
   openGraph: {
     title:
-      "Bonny Badminton Rackets, Shoes & WuQue Family Decoded — Snake Breath, ZhanGui Dao, MoJun",
+      "Bonny badminton: the WuQue flagship line and the rest of the catalogue, decoded",
     description:
       "Bonny's main racket lines mapped to playing role and skill level: WuQue family for flagship-tier players, MoJun and Phantom for attackers, Leisu for speed. Plus shoes and accessories.",
     url: "/brands/bonny/",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Bonny (波力) Badminton — WuQue, ZhanGui Dao & MoJun Decoded",
+    title: "Bonny badminton: the WuQue flagship line and the rest of the catalogue, decoded",
     description:
       "Second-tier-flagship Chinese brand. WuQue family (Snake Breath, ZhanGui Dao, 088 / 089), MoJun attack, Leisu speed, and shoes — by role, level, and budget.",
   },

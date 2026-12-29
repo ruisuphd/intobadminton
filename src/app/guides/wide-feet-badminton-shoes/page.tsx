@@ -4,6 +4,7 @@ import { editorialPageMetadata } from "@/lib/metadata";
 import { GuideCatalogCta } from "@/components/GuideCatalogCta";
 import { GuideStructuredData } from "@/components/GuideStructuredData";
 import { GuideTocAnchor } from "@/components/GuideTocAnchor";
+import { GuideH2 } from "@/components/GuideH2";
 
 const PATH = "/guides/wide-feet-badminton-shoes/";
 const HEADLINE = "Badminton shoes for wide feet";
@@ -66,9 +67,9 @@ export default function WideFeetShoesGuide() {
           the forefoot while keeping the heel cup snug.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           What &ldquo;wide&rdquo; means and what it does not
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           &ldquo;Wide&rdquo; in badminton shoes is measured against the
           brand&rsquo;s own regular last, not against an absolute
@@ -82,9 +83,9 @@ export default function WideFeetShoesGuide() {
           brand running roomy.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           The heel-slip mistake
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           The most common wrong fix for a tight forefoot is to buy a
           half size up. The shoe is now long enough that the toes do not
@@ -98,9 +99,9 @@ export default function WideFeetShoesGuide() {
           in your true length.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Solid wide-fit options
-        </h2>
+        </GuideH2>
         <ul className="list-disc pl-6 space-y-2 text-[var(--color-muted)] leading-relaxed">
           <li>
             <strong>Yonex Power Cushion 65 Z Wide</strong> — the most
@@ -130,9 +131,9 @@ export default function WideFeetShoesGuide() {
           </li>
         </ul>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           What to skip
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           The Yonex Aerus Z series is the lightest, fastest court shoe
           Yonex makes — but the last is narrow even by Asian standards
@@ -145,9 +146,9 @@ export default function WideFeetShoesGuide() {
           to have a wide-fit option.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           How to test fit before committing
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           A standing fit test is not enough — feet swell during play
           and the load patterns of lateral movement do not show up when
@@ -160,9 +161,9 @@ export default function WideFeetShoesGuide() {
           new last designs online without trying them physically first.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           When to consider custom orthotics
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           If you have a high-arch wide foot or a history of plantar
           fasciitis, an off-the-shelf insole upgrade (Superfeet,
@@ -173,9 +174,9 @@ export default function WideFeetShoesGuide() {
           persistent pain warrants a clinician.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           What the IntoBadminton finder asks for
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           The shoe finder asks for foot width (narrow, regular, wide) and
           comfort flags (knee, ankle, heel, plantar) so the

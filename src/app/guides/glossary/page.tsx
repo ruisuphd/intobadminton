@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { editorialPageMetadata } from "@/lib/metadata";
 import { JsonLd } from "@/components/JsonLd";
 import { companyInfo } from "@/lib/company";
+import { GuideH2 } from "@/components/GuideH2";
 
 export const metadata: Metadata = editorialPageMetadata({
   path: "/guides/glossary/",
@@ -478,9 +479,9 @@ export default function GlossaryPage() {
               id={`cat-${cat.toLowerCase().replace(/\s+/g, "-")}`}
               className="space-y-4"
             >
-              <h2 className="pt-4 text-xl font-semibold border-t border-[color:var(--line)]">
+              <GuideH2 className="pt-4 text-xl font-semibold border-t border-[color:var(--line)]">
                 {cat}
-              </h2>
+              </GuideH2>
               <dl className="space-y-5">
                 {items.map((t) => (
                   <div key={t.id} id={t.id} className="card p-5">
@@ -513,9 +514,9 @@ export default function GlossaryPage() {
         })}
 
         <section id="cat-play-terms" className="space-y-4">
-          <h2 className="pt-4 text-xl font-semibold border-t border-[color:var(--line)]">
+          <GuideH2 className="pt-4 text-xl font-semibold border-t border-[color:var(--line)]">
             Play terms (see play glossary)
-          </h2>
+          </GuideH2>
           <p className="text-sm leading-relaxed text-[var(--color-muted)]">
             These anchors stay here so older review links still land on this URL. The full
             definitions — plus court, rules, and BWF terms — are on the{" "}
@@ -550,9 +551,9 @@ export default function GlossaryPage() {
         </section>
 
         <section className="rounded-2xl bg-[color:var(--color-accent-soft)] p-7 text-center">
-          <h2 className="text-xl font-semibold text-[var(--text)]">
+          <GuideH2 className="text-xl font-semibold text-[var(--text)]">
             Got the lingo? Run the finder.
-          </h2>
+          </GuideH2>
           <p className="mt-3 text-sm text-[var(--color-muted)]">
             Five questions, ranked picks with the reasoning right there on the
             card. No signup. No email gate.

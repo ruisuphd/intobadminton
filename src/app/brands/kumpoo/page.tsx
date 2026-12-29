@@ -5,13 +5,13 @@ import { defaultOgImages } from "@/lib/og";
 import { reviewPath } from "@/lib/review-pages";
 
 export const metadata: Metadata = {
-  title: "Kumpoo Badminton (薰风) — Shura II, Shanhai NEW, JS strings decoded",
+  title: "Kumpoo badminton: the fourth credible brand, decoded",
   description:
     "Kumpoo's (薰风) catalogue decoded: Shura II and Shanhai NEW attack flagships, JS-67 and JS-63 strings, KH-G805 Lite Pro shoes. The strongest candidate for the fourth credible badminton brand alongside Yonex / Victor / Li-Ning.",
   alternates: pageAlternates("/brands/kumpoo/"),
   openGraph: {
     title:
-      "Kumpoo Badminton Rackets, Strings & Shoes Decoded — Shura II, Shanhai NEW, JS-67",
+      "Kumpoo badminton: the fourth credible brand, decoded",
     description:
       "Kumpoo's main racket lines mapped to playing role and skill level. Shura II for aggressive attack, Shanhai NEW for controlled attack, JS strings for stringing rotation, shoes for budget-priority.",
     url: "/brands/kumpoo/",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kumpoo (薰风) Badminton — Shura II, Shanhai NEW & JS Strings Decoded",
+    title: "Kumpoo badminton: the fourth credible brand, decoded",
     description:
       "The fourth credible badminton brand. Rackets, strings, and shoes — by role, level, and budget.",
   },

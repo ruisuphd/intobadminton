@@ -5,12 +5,12 @@ import { defaultOgImages } from "@/lib/og";
 import { reviewPath } from "@/lib/review-pages";
 
 export const metadata: Metadata = {
-  title: "Li-Ning Badminton — AxForce, BladeX, Halbertec",
+  title: "Li-Ning badminton: AxForce, BladeX, Halbertec & Aeronaut decoded",
   description:
     "Li-Ning's racket lines decoded: AxForce (attack), BladeX (speed), Halbertec (technical), Aeronaut (control) — plus shoes and L-series strings.",
   alternates: pageAlternates("/brands/li-ning/"),
   openGraph: {
-    title: "Li-Ning Badminton — AxForce, BladeX, Halbertec & Aeronaut Decoded",
+    title: "Li-Ning badminton: AxForce, BladeX, Halbertec & Aeronaut decoded",
     description:
       "AxForce (Thunder, attack), BladeX (Sunrise, speed), Halbertec (Tectonic, technical), Aeronaut. Chinese national-team frames, decoded by role with source-verification status.",
     url: "/brands/li-ning/",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Li-Ning Badminton — AxForce, BladeX, Halbertec & Aeronaut",
+    title: "Li-Ning badminton: AxForce, BladeX, Halbertec & Aeronaut decoded",
     description:
       "Chinese national-team brand decoded — AxForce, BladeX, Halbertec, Aeronaut by role and skill level.",
   },

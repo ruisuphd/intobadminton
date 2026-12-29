@@ -4,6 +4,7 @@ import { editorialPageMetadata } from "@/lib/metadata";
 import { GuideCatalogCta } from "@/components/GuideCatalogCta";
 import { GuideStructuredData } from "@/components/GuideStructuredData";
 import { GuideTocAnchor } from "@/components/GuideTocAnchor";
+import { GuideH2 } from "@/components/GuideH2";
 
 const PATH = "/guides/pro-badminton-player-gear/";
 const HEADLINE = "What rackets do pro badminton players use?";
@@ -143,9 +144,9 @@ export default function ProBadmintonPlayerGearGuide() {
           and Chen&rsquo;s with Exbolt 63.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Rackets, strings, shoes and grips
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Select a player&rsquo;s name to see the &ldquo;Athlete&rsquo;s
           Kit&rdquo; section on their Yonex profile. &ldquo;Not listed&rdquo;
@@ -196,9 +197,9 @@ export default function ProBadmintonPlayerGearGuide() {
             </tbody>
           </table>
         </div>
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Can you tell which setup a player used in a match?
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Kunlavut Vitidsarn&rsquo;s profile lists two shoe models. Which
           pair did he wear in a particular final? You would need a source
@@ -213,9 +214,9 @@ export default function ProBadmintonPlayerGearGuide() {
           gives the player&rsquo;s string tension.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           What should you check before trying a racket?
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Take the Nanoflare 1000 Z listed for Carolina Marín. The{" "}
           <a href="https://www.yonex.com/products/nanoflare-1000-z" className={LINK}>
@@ -239,9 +240,9 @@ export default function ProBadmintonPlayerGearGuide() {
           again with a more familiar setup.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Three shots to try with both rackets
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Ask a partner to feed you the same sequence twice. Play it first
           with your usual racket, then with the one you are considering.
@@ -271,9 +272,9 @@ export default function ProBadmintonPlayerGearGuide() {
           cost you more points? That is the one to repeat before you decide.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Compare the models
-        </h2>
+        </GuideH2>
         <ul className="list-disc pl-6 space-y-2">
           <li>
             <Link href="/compare-guides/astrox-99-pro-vs-astrox-100zz/" className={LINK}>

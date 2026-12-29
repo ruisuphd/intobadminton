@@ -4,12 +4,12 @@ import { BrandPage, type BrandPageConfig } from "@/components/BrandPage";
 import { defaultOgImages } from "@/lib/og";
 
 export const metadata: Metadata = {
-  title: "Victor Badminton — Auraspeed, Thruster, DriveX",
+  title: "Victor badminton: Auraspeed, Thruster, Brave Sword & DriveX decoded",
   description:
     "Victor's racket lines decoded: Auraspeed (speed), Thruster (power), Brave Sword (control), DriveX (doubles) — plus P9200 shoes. Korean-tour proven.",
   alternates: pageAlternates("/brands/victor/"),
   openGraph: {
-    title: "Victor Badminton — Auraspeed, Thruster, Brave Sword & DriveX Decoded",
+    title: "Victor badminton: Auraspeed, Thruster, Brave Sword & DriveX decoded",
     description:
       "Auraspeed for speed, Thruster for power, Brave Sword for control, DriveX for doubles. Korean-tour proven, Taiwanese engineering — typically 10-20% under Yonex on equivalent tier.",
     url: "/brands/victor/",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Victor Badminton — Auraspeed, Thruster, Brave Sword & DriveX",
+    title: "Victor badminton: Auraspeed, Thruster, Brave Sword & DriveX decoded",
     description:
       "Speed, power, control, doubles — Victor's racket lines decoded by role and skill level.",
   },

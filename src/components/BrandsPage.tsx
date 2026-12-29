@@ -69,10 +69,40 @@ export function BrandsPage({ locale: _locale }: { locale: SiteLocale }) {
     })),
   };
 
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: `${companyInfo.siteUrl}/`,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Brands",
+        item: `${companyInfo.siteUrl}/brands/`,
+      },
+    ],
+  };
+
   return (
     <main className="flex-1 py-16">
       <JsonLd data={brandsJsonLd} />
+      <JsonLd data={breadcrumbJsonLd} />
       <article className="layout-band max-w-5xl space-y-10">
+        <nav
+          className="text-xs text-[var(--color-subtle)]"
+          aria-label="Breadcrumb"
+        >
+          <Link href="/" className="hover:text-[var(--text)]">
+            Home
+          </Link>
+          <span className="mx-2">/</span>
+          <span className="text-[var(--text)]">Brands</span>
+        </nav>
         <header className="space-y-4">
           <h1 className="text-4xl font-semibold tracking-tight text-[var(--text)]">
             {c.hero}

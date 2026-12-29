@@ -41,11 +41,11 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   },
   "/faq/": {
     publishedAt: "2025-09-01",
-    lastReviewedAt: "2026-12-28",
+    lastReviewedAt: "2026-12-29",
   },
   "/about/": {
     publishedAt: "2025-08-01",
-    lastReviewedAt: "2026-05-24",
+    lastReviewedAt: "2026-12-29",
   },
   // Hub / index pages — these list other content; their lastReviewedAt
   // tracks the most recent editorial sweep across the hub's children, not
@@ -57,7 +57,7 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   },
   "/brands/": {
     publishedAt: "2025-09-26",
-    lastReviewedAt: "2026-05-18",
+    lastReviewedAt: "2026-12-29",
   },
   "/compare-guides/": {
     publishedAt: "2025-10-21",
@@ -69,11 +69,11 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   },
   "/search/": {
     publishedAt: "2026-06-04",
-    lastReviewedAt: "2026-06-04",
+    lastReviewedAt: "2026-12-29",
   },
   "/catalog/": {
     publishedAt: "2026-06-04",
-    lastReviewedAt: "2026-06-04",
+    lastReviewedAt: "2026-12-29",
     priceCheckedAt: "2026-06-04",
   },
   "/data/": {
@@ -204,31 +204,31 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   // Brand pages (no prices → no priceCheckedAt).
   "/brands/yonex/": {
     publishedAt: "2025-09-26",
-    lastReviewedAt: "2026-05-08",
+    lastReviewedAt: "2026-12-29",
   },
   "/brands/victor/": {
     publishedAt: "2025-09-26",
-    lastReviewedAt: "2026-05-08",
+    lastReviewedAt: "2026-12-29",
   },
   "/brands/li-ning/": {
     publishedAt: "2025-09-26",
-    lastReviewedAt: "2026-05-08",
+    lastReviewedAt: "2026-12-29",
   },
   "/brands/bonny/": {
     publishedAt: "2026-05-21",
-    lastReviewedAt: "2026-05-21",
+    lastReviewedAt: "2026-12-29",
   },
   "/brands/kawasaki/": {
     publishedAt: "2026-05-21",
-    lastReviewedAt: "2026-05-21",
+    lastReviewedAt: "2026-12-29",
   },
   "/brands/kumpoo/": {
     publishedAt: "2026-05-21",
-    lastReviewedAt: "2026-05-21",
+    lastReviewedAt: "2026-12-29",
   },
   "/brands/anta/": {
     publishedAt: "2026-06-05",
-    lastReviewedAt: "2026-06-05",
+    lastReviewedAt: "2026-12-29",
   },
 
   // Comparison guides (mix of price-bearing and pure spec/decision guides).

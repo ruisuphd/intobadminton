@@ -77,6 +77,11 @@ export const REVIEW_CARD_TEXT = {
     title: "Yonex Nanoflare 700 review: the frame that started the Nanoflare line",
     summary: "The Nanoflare 700 was the first racket in the Nanoflare line — still widely discussed from launch day, especially among women.",
   },
+  "badminton-rules-explained": {
+    title: "Badminton rules explained: a club player's guide to the BWF Laws",
+    summary:
+      "Court lines, rally scoring to 21, the 1.15 m service-height rule, who serves and receives, faults, lets, and the misconceptions that still waste club points — all tied back to the BWF Laws of Badminton.",
+  },
 } as const satisfies Record<string, { title: string; summary: string }>;
 
 function reviewCard(slug: keyof typeof REVIEW_CARD_TEXT): RelatedReadingItem {
@@ -612,6 +617,18 @@ const PATH_RELATED_EXTRAS: Record<string, RelatedReadingItem[]> = {
   ],
   "/best/beginner-rackets/": [reviewCard("beginner-racket-mistakes")],
   "/guides/equipment-authenticity/": [reviewCard("used-racket-depreciation")],
+  "/catalog/": [
+    reviewCard("badminton-3x15-scoring-explained"),
+    reviewCard("badminton-rules-explained"),
+  ],
+  "/search/": [
+    reviewCard("badminton-3x15-scoring-explained"),
+    reviewCard("badminton-rules-explained"),
+  ],
+  "/faq/": [
+    reviewCard("badminton-3x15-scoring-explained"),
+    reviewCard("badminton-rules-explained"),
+  ],
 };
 
 /** Review-slug extras for pages that affinity shelves alone do not cover. */
