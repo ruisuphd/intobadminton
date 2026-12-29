@@ -60,7 +60,7 @@ export default function SkillLevelConverterPage() {
 
         <header className="mt-6">
           <h1 className="text-display text-[var(--text)]">
-            Badminton skill-level converter
+            Badminton skill-level converter — China 中羽, England, USA, BAM, SBA
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-[var(--color-muted)]">
             Match your local rating system to IntoBadminton&apos;s 4-tier

@@ -14,7 +14,7 @@ const GUIDE_FEED_ENTRIES: { path: string; title: string; description: string }[]
   [
     {
       path: "/guides/string-tension/",
-      title: "Badminton string tension guide",
+      title: "Badminton string tension: a practical guide",
       description:
         "How tension changes feel, power, and control by skill level.",
     },

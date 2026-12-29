@@ -5,12 +5,12 @@ import { defaultOgImages } from "@/lib/og";
 import { reviewPath } from "@/lib/review-pages";
 
 export const metadata: Metadata = {
-  title: "Yonex Astrox 99 Pro vs Astrox 100ZZ",
+  title: "Yonex Astrox 99 Pro vs Astrox 100ZZ: which Yonex attack flagship?",
   description:
     "Astrox 99 Pro vs 100ZZ — both Yonex flagship attack frames, very different timing windows. Head balance, shaft hardness, who should buy which.",
   alternates: pageAlternates("/compare-guides/astrox-99-pro-vs-astrox-100zz/"),
   openGraph: {
-    title: "Yonex Astrox 99 Pro vs Astrox 100ZZ — flagship attack compared",
+    title: "Yonex Astrox 99 Pro vs Astrox 100ZZ: which Yonex attack flagship?",
     description:
       "Two head-heavy Yonex flagships, two different timing windows. Specs, on-court behaviour, and who each frame is for.",
     url: "/compare-guides/astrox-99-pro-vs-astrox-100zz/",

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Astrox 88D Pro 2024 vs Li-Ning AxForce 90 New — doubles rear-court attack compared. Build, balance, and which fits men's vs mixed doubles.",
   alternates: pageAlternates("/compare-guides/astrox-88d-pro-vs-axforce-90-new/"),
   openGraph: {
-    title: "Astrox 88D Pro vs AxForce 90 New — doubles attack compared",
+    title: "Yonex Astrox 88D Pro vs Li-Ning AxForce 90 New",
     description:
       "Yonex vs Li-Ning at the rear-court doubles attack tier. Balance, shaft hardness, and who each frame fits.",
     url: "/compare-guides/astrox-88d-pro-vs-axforce-90-new/",

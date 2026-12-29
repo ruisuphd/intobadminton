@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-29",
   "coverage": {
-    "minPopularSearchHrefs": 35,
+    "minPopularSearchHrefs": 36,
     "minE2eGuards": 1
   },
   "queries": [
@@ -42,6 +42,7 @@
         "/compare-guides/yonex-victor-li-ning/",
         "/guides/equipment-authenticity/",
         "/guides/glossary/",
+        "/review/badminton-rules-explained/",
         "/review/badminton-3x15-scoring-explained/",
         "/tools/scoring-checker/",
         "/guides/string-tension/",
@@ -62,7 +63,7 @@
       "expectContinueReadingSlot": true,
       "expectHeadingPattern": "badminton",
       "expectCatalogLinkPattern": "browse full catalog",
-      "note": "CrUX priority homepage — full popular-search grid parity (35 chips)"
+      "note": "CrUX priority homepage — full popular-search grid parity (36 chips)"
     }
   ]
 }

@@ -3,7 +3,7 @@ import { pageAlternates } from "@/lib/metadata";
 import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage";
 
 export const metadata: Metadata = {
-  title: "Best Badminton Rackets Under $100 (2026)",
+  title: "Best badminton rackets under $100 (2026)",
   description:
     "Six honest badminton rackets under $100 — Yonex Play tiers, Nanoray Light 70i, Victor Thruster SR, and Li-Ning AxForce 10. Original analysis, not a price-sorted dump.",
   alternates: pageAlternates("/best/rackets-under-100/"),

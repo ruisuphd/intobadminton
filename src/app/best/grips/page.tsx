@@ -4,7 +4,7 @@ import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage"
 
 export const metadata: Metadata = editorialPageMetadata({
   path: "/best/grips/",
-  title: "Best Badminton Overgrips 2026 — Super Grap, Towel, Li-Ning GP100",
+  title: "Best badminton overgrips (2026)",
   description:
     "Six badminton overgrips ranked by tackiness, sweat handling, thickness, and durability — Yonex Super Grap, Towel Grip, Wave, Smash, Strong Grap, plus Li-Ning GP100 Pro.",
 });

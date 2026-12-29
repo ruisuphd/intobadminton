@@ -56,7 +56,7 @@ export default function StringTensionCalculatorPage() {
 
         <header className="mt-6">
           <h1 className="text-display text-[var(--text)]">
-            Badminton string tension calculator
+            Badminton string tension calculator — starting point by level + arm
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-[var(--color-muted)]">
             A starting point, not a prescription. Tension is one of three

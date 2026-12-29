@@ -3,7 +3,7 @@ import { pageAlternates } from "@/lib/metadata";
 import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage";
 
 export const metadata: Metadata = {
-  title: "Best Wide-Feet Badminton Shoes (2026)",
+  title: "Best badminton shoes for wide feet (2026)",
   description:
     "Six badminton shoes with wide or wide-available lasts — Yonex 65 Z Wide, Comfort Z3, Victor P9200 III, P8500 II, Bonny Future Land 3, and ASICS Blast FF 3.",
   alternates: pageAlternates("/best/wide-feet-badminton-shoes/"),

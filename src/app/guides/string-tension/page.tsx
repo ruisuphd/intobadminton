@@ -12,7 +12,7 @@ const DESCRIPTION =
 
 export const metadata: Metadata = editorialPageMetadata({
   path: PATH,
-  title: "Badminton string tension guide",
+  title: HEADLINE,
   description: DESCRIPTION,
 });
 

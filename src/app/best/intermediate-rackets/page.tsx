@@ -4,7 +4,7 @@ import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage"
 
 export const metadata: Metadata = editorialPageMetadata({
   path: "/best/intermediate-rackets/",
-  title: "Best Intermediate Badminton Rackets 2026",
+  title: "Best intermediate badminton rackets (2026)",
   description:
     "Six intermediate badminton rackets for club players who have outgrown beginner frames — Astrox 77 Pro, 88S Pro, Arcsaber 11 Pro, Halbertec 8000, Auraspeed 90K II.",
 });

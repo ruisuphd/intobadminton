@@ -9,12 +9,12 @@ import { COMPARE_GUIDES } from "@/lib/compare-guides";
 import { relatedReadingForPath } from "@/lib/related-content";
 
 export const metadata: Metadata = {
-  title: "Badminton equipment comparison guides",
+  title: "Badminton comparison guides",
   description:
     "Side-by-side badminton comparisons — Astrox vs Nanoflare, Yonex vs Victor vs Li-Ning, Astrox 77 Pro vs 88S Pro, and more. Picks framed by player role.",
   alternates: pageAlternates("/compare-guides/"),
   openGraph: {
-    title: "Badminton equipment comparison guides",
+    title: "Badminton comparison guides",
     description:
       "Side-by-side badminton comparisons framed by player role and skill level.",
     url: "/compare-guides/",

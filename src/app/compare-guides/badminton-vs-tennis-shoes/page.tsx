@@ -13,12 +13,12 @@ import { defaultOgImages } from "@/lib/og";
 import { articleJsonLd } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-  title: "Badminton Shoes vs Tennis Shoes — Compared",
+  title: "Badminton vs tennis shoes — can you wear tennis shoes on a badminton court?",
   description:
     "Honest comparison of badminton shoes vs tennis shoes — outsole, stability, cushioning, and why mixing them causes ankle injuries on a wood court.",
   alternates: pageAlternates("/compare-guides/badminton-vs-tennis-shoes/"),
   openGraph: {
-    title: "Badminton Shoes vs Tennis Shoes — Compared",
+    title: "Badminton vs tennis shoes — can you wear tennis shoes on a badminton court?",
     description:
       "Outsole, heel drop, lateral stability — why tennis shoes belong on a tennis court, not a wood badminton court.",
     url: "/compare-guides/badminton-vs-tennis-shoes/",

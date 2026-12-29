@@ -3,7 +3,7 @@ import { pageAlternates } from "@/lib/metadata";
 import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage";
 
 export const metadata: Metadata = {
-  title: "Best Badminton Rackets Under $200 (2026)",
+  title: "Best badminton rackets under $200 (2026)",
   description:
     "Six upper-club badminton rackets under $200 — Astrox 88D Tour, DriveX 8S, Halbertec 8000, and Brave Sword 12. Hand-written picks with court trade-offs.",
   alternates: pageAlternates("/best/rackets-under-200/"),

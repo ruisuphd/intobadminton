@@ -4,7 +4,7 @@ import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage"
 
 export const metadata: Metadata = editorialPageMetadata({
   path: "/best/head-light-rackets/",
-  title: "Best Head-Light Badminton Rackets 2026",
+  title: "Best head-light badminton rackets (2026)",
   description:
     "Six head-light badminton rackets for net control, defensive recovery, and fast flat drives — Nanoflare 1000Z, Auraspeed HS Plus, DriveX 9X B.",
 });
