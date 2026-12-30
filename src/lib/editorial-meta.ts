@@ -29,7 +29,7 @@ export type EditorialMeta = {
 export const editorialMetaByPath: Record<string, EditorialMeta> = {
   "/": {
     publishedAt: "2025-08-01",
-    lastReviewedAt: "2026-12-28",
+    lastReviewedAt: "2026-12-29",
   },
   "/quiz/": {
     publishedAt: "2025-08-15",

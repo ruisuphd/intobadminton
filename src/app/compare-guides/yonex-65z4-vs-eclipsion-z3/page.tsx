@@ -5,12 +5,12 @@ import { defaultOgImages } from "@/lib/og";
 import { reviewPath } from "@/lib/review-pages";
 
 export const metadata: Metadata = {
-  title: "Yonex 65 Z4 vs Eclipsion Z3 — Power Cushion shoes compared",
+  title: "Yonex Power Cushion 65 Z4 vs Eclipsion Z3",
   description:
     "Yonex Power Cushion 65 Z4 vs Eclipsion Z3 — Yonex's speed-oriented Z series against the premium Eclipsion stability shoe. Fit, stability, and who buys which.",
   alternates: pageAlternates("/compare-guides/yonex-65z4-vs-eclipsion-z3/"),
   openGraph: {
-    title: "Yonex 65 Z4 vs Eclipsion Z3 — Power Cushion shoes compared",
+    title: "Yonex Power Cushion 65 Z4 vs Eclipsion Z3",
     description:
       "Yonex's speed-oriented Z series against the premium Eclipsion stability shoe.",
     url: "/compare-guides/yonex-65z4-vs-eclipsion-z3/",

@@ -56,7 +56,7 @@ export default function CourtDiagramPage() {
 
         <header className="mt-6">
           <h1 className="text-display text-[var(--text)]">
-            Badminton court dimensions
+            Badminton court dimensions diagram — singles vs doubles (BWF)
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-[var(--color-muted)]">
             All measurements sourced from the{" "}

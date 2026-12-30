@@ -56,7 +56,7 @@ export default function RacketBalanceExplainerPage() {
 
         <header className="mt-6">
           <h1 className="text-display text-[var(--text)]">
-            Racket balance explainer
+            Racket balance explainer — head-light, even, head-heavy bands
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-[var(--color-muted)]">
             Drag the slider to see which player style each balance band

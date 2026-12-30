@@ -6,7 +6,7 @@ import { companyInfo } from "@/lib/company";
 
 export const metadata: Metadata = editorialPageMetadata({
   path: "/guides/glossary/",
-  title: "Badminton Equipment Glossary — Racket, String & Shoe Terms",
+  title: "Badminton equipment glossary",
   description:
     "Equipment-only glossary: 3U/4U/5U, shaft flex, balance point, sweet spot, string gauge and tension, shoe compounds, brand lines. Strokes and rules live on the play glossary.",
 });

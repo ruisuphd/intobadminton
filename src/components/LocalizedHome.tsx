@@ -461,7 +461,7 @@ export function LocalizedHome({ locale }: { locale: SiteLocale }) {
       <section className="section border-t border-[color:var(--line)]">
         <div className="layout-band max-w-3xl text-center">
           <h2 className="text-headline text-[var(--text)]">
-            Find the badminton racket, string, and shoe that fits your game
+            Answer five questions and get a shortlist
           </h2>
           <p className="mt-4 text-base leading-relaxed text-[var(--color-muted)]">
             Answer a few questions. We rank gear with a transparent score — no email, no account, no signup wall.

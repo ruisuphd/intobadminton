@@ -4,7 +4,7 @@ import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage"
 
 export const metadata: Metadata = editorialPageMetadata({
   path: "/best/shoes/",
-  title: "Best Badminton Shoes 2026 — Yonex & Victor Picks",
+  title: "Best badminton shoes (2026)",
   description:
     "Six badminton shoes ranked by stability, cushioning, fit width, and weight feel — picks for narrow, regular, and wide feet, and for ankle recovery.",
 });

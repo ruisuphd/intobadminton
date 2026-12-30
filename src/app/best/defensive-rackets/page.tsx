@@ -4,7 +4,7 @@ import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage"
 
 export const metadata: Metadata = editorialPageMetadata({
   path: "/best/defensive-rackets/",
-  title: "Best Defensive Badminton Rackets 2026",
+  title: "Best defensive badminton rackets (2026)",
   description:
     "Six rackets for defensive doubles and front-court recovery — Nanoflare 700 Pro, 800 Pro, Auraspeed 90K II, Jetspeed 12, Arcsaber 7 Tour, Halbertec 7000 II.",
 });

@@ -3,7 +3,7 @@ import { pageAlternates } from "@/lib/metadata";
 import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage";
 
 export const metadata: Metadata = {
-  title: "Best Head-Heavy Badminton Rackets Under $150 (2026)",
+  title: "Best head-heavy rackets under $150 (2026)",
   description:
     "Six head-heavy attack rackets under $150 for club rear-court play — Astrox 100 Game, Nextage, Thruster HWQL, Voltric 8DG, and value frames with verified specs.",
   alternates: pageAlternates("/best/head-heavy-rackets-under-150/"),

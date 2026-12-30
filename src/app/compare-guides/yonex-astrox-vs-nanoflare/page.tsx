@@ -13,12 +13,12 @@ import { defaultOgImages } from "@/lib/og";
 import { articleJsonLd } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-  title: "Yonex Astrox vs Nanoflare — Which Fits You?",
+  title: "Yonex Astrox vs Nanoflare: which family fits?",
   description:
     "Astrox is the power line, Nanoflare is the speed line. Comparison of head balance, swing speed, and which family fits singles, doubles, and front-court players.",
   alternates: pageAlternates("/compare-guides/yonex-astrox-vs-nanoflare/"),
   openGraph: {
-    title: "Yonex Astrox vs Nanoflare — Which Fits You?",
+    title: "Yonex Astrox vs Nanoflare: which family fits?",
     description:
       "Power vs speed: Yonex's two flagship racket families compared by balance, swing speed, and role fit.",
     url: "/compare-guides/yonex-astrox-vs-nanoflare/",

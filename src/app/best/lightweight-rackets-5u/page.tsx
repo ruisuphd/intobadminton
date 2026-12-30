@@ -3,7 +3,7 @@ import { pageAlternates } from "@/lib/metadata";
 import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage";
 
 export const metadata: Metadata = {
-  title: "Best Lightweight 5U Badminton Rackets (2026)",
+  title: "Best lightweight & 5U badminton rackets (2026)",
   description:
     "Six 5U and ultralight badminton rackets ranked for swing speed, doubles recovery, and junior transition — Nanoray Light 70i, Bladex Arrow, Thruster SR Light.",
   alternates: pageAlternates("/best/lightweight-rackets-5u/"),

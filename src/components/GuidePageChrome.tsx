@@ -11,9 +11,9 @@ import { companyInfo } from "@/lib/company";
 import { relatedReadingForPath } from "@/lib/related-content";
 
 const GUIDE_HEADLINES: Record<string, string> = {
-  "/guides/string-tension/": "Badminton string tension guide",
-  "/guides/string-feel-vs-durability/": "String feel vs durability",
-  "/guides/racket-balance/": "Racket balance and swing weight",
+  "/guides/string-tension/": "Badminton string tension: a practical guide",
+  "/guides/string-feel-vs-durability/": "Badminton string feel vs durability: how to choose",
+  "/guides/racket-balance/": "Racket balance and shaft flex",
   "/guides/pro-badminton-player-gear/": "What rackets pro badminton players use",
   "/guides/shoes-footwork/": "Badminton shoes and footwork",
   "/guides/wide-feet-badminton-shoes/": "Wide feet badminton shoes",

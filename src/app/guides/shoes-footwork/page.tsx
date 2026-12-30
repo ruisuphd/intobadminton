@@ -12,7 +12,7 @@ const DESCRIPTION =
 
 export const metadata: Metadata = editorialPageMetadata({
   path: PATH,
-  title: "Badminton shoes and footwork guide",
+  title: HEADLINE,
   description: DESCRIPTION,
 });
 

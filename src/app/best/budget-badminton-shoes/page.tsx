@@ -3,7 +3,7 @@ import { pageAlternates } from "@/lib/metadata";
 import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage";
 
 export const metadata: Metadata = {
-  title: "Best Budget Badminton Shoes Under $130 (2026)",
+  title: "Best budget badminton shoes under $130 (2026)",
   description:
     "Six badminton shoes under $130 with real lateral stability — Yonex Graphite Thrttl, Li-Ning Bladesabre 2 Pro, Kumpoo G805 Lite Pro, and value picks for club players.",
   alternates: pageAlternates("/best/budget-badminton-shoes/"),
