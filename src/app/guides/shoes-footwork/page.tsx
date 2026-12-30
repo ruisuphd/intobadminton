@@ -4,6 +4,7 @@ import { editorialPageMetadata } from "@/lib/metadata";
 import { GuideCatalogCta } from "@/components/GuideCatalogCta";
 import { GuideStructuredData } from "@/components/GuideStructuredData";
 import { GuideTocAnchor } from "@/components/GuideTocAnchor";
+import { GuideH2 } from "@/components/GuideH2";
 
 const PATH = "/guides/shoes-footwork/";
 const HEADLINE = "Badminton shoes and footwork";
@@ -65,9 +66,9 @@ export default function ShoesGuide() {
           than picking the right racket — and a meaningful injury reducer.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Why badminton-specific shoes matter
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Four design decisions separate badminton shoes from running
           shoes. The outsole uses a soft gum-rubber compound for grip on
@@ -80,9 +81,9 @@ export default function ShoesGuide() {
           foot-drag many players develop on rear-court overheads.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Fit width is more important than length
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           A shoe that is too narrow shows up first as forefoot pinch
           during lateral lunges, then as compensatory pressure in the
@@ -97,9 +98,9 @@ export default function ShoesGuide() {
           a brand habit.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Stability vs speed: the protection trade-off
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Court shoes split into two design philosophies: stability-first
           (more rigid midsole, taller torsion plate, more cushion) and
@@ -114,9 +115,9 @@ export default function ShoesGuide() {
           yet have.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Cushioning and joint comfort
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Cushioning protects against repeat landing impacts during
           smashes, lunges, and split steps. Players with knee, heel, or
@@ -130,9 +131,9 @@ export default function ShoesGuide() {
           shoe upgrade.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Outsole and venue surface
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Indoor wood is the most common badminton surface and is what
           gum rubber is tuned for. Synthetic mats (Yonex BWF mat, Taraflex,
@@ -144,9 +145,9 @@ export default function ShoesGuide() {
           there.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Footwork patterns the shoe needs to handle
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Three patterns dominate badminton footwork: the split step
           (a small jump that resets your weight before the opponent&rsquo;s
@@ -160,9 +161,9 @@ export default function ShoesGuide() {
           because confident landings produce confident next steps.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Replacement schedule
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Most club players need new badminton shoes every 9-15 months
           even when the upper still looks fine. The midsole foam
@@ -175,9 +176,9 @@ export default function ShoesGuide() {
           end of that window.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           What to skip
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Volleyball shoes share court compounds but use different
           torsion patterns and run heavier — they will work in a pinch

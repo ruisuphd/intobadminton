@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import { pageAlternates } from "@/lib/metadata";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
+import { RelatedReadingShelf } from "@/components/RelatedReadingShelf";
 import { companyInfo } from "@/lib/company";
 import { defaultOgImages } from "@/lib/og";
+import { relatedReadingForPath } from "@/lib/related-content";
 
 export const metadata: Metadata = {
   title: "Badminton FAQ — rackets, shoes, and 3×15 scoring",
@@ -124,6 +126,7 @@ const FAQS: { category: string; items: { q: string; a: string }[] }[] = [
 ];
 
 export default function FaqPage() {
+  const related = relatedReadingForPath("/faq/");
   const flat = FAQS.flatMap((s) => s.items);
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -239,6 +242,7 @@ export default function FaqPage() {
             </Link>
           </div>
         </section>
+        <RelatedReadingShelf items={related} />
       </article>
     </main>
   );

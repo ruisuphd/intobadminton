@@ -178,6 +178,10 @@ describe("relatedReadingForPath extended clusters", () => {
 
   it("returns compare cluster for catalog browse", () => {
     const items = relatedReadingForPath("/catalog/");
+    expect(items[0]?.href).toBe("/review/badminton-3x15-scoring-explained/");
+    expect(items.some((i) => i.href === "/review/badminton-rules-explained/")).toBe(
+      true
+    );
     expect(items.some((i) => i.href.startsWith("/compare-guides/"))).toBe(true);
   });
 
@@ -197,8 +201,11 @@ describe("relatedReadingForPath extended clusters", () => {
 
   it("returns discovery cluster for search page", () => {
     const items = relatedReadingForPath("/search/");
+    expect(items[0]?.href).toBe("/review/badminton-3x15-scoring-explained/");
+    expect(items.some((i) => i.href === "/review/badminton-rules-explained/")).toBe(
+      true
+    );
     expect(items.some((i) => i.href === "/compare/")).toBe(true);
-    expect(items.some((i) => i.href === "/catalog/")).toBe(true);
   });
 
   it("returns discovery cluster for saved shelf", () => {

@@ -4,6 +4,7 @@ import { editorialPageMetadata } from "@/lib/metadata";
 import { GuideCatalogCta } from "@/components/GuideCatalogCta";
 import { GuideStructuredData } from "@/components/GuideStructuredData";
 import { GuideTocAnchor } from "@/components/GuideTocAnchor";
+import { GuideH2 } from "@/components/GuideH2";
 
 const PATH = "/guides/doubles-roles/";
 const HEADLINE = "Doubles court roles";
@@ -46,9 +47,9 @@ export default function DoublesRolesGuide() {
           string tension that will actually help you win points.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           The two formations
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Doubles uses an attacking front-and-back formation when your
           side has won the centre and is creating downward pressure, and
@@ -59,9 +60,9 @@ export default function DoublesRolesGuide() {
           will rotate dozens of times in a single rally at tour level.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           The front-court role
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           The front player&rsquo;s job is to pressure the opponents&rsquo;
           midcourt and net response, intercept any rising shuttle, and
@@ -76,9 +77,9 @@ export default function DoublesRolesGuide() {
           shot.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           The rear-court role
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           The rear player&rsquo;s job is to keep pressure on the opponents
           with smashes, drops, and clears that force a weak return your
@@ -93,9 +94,9 @@ export default function DoublesRolesGuide() {
           finish quick exchanges.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           The defensive (side-by-side) role
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           When the opponents are attacking, both players cover their half
           of the court and try to absorb pressure into a winnable
@@ -108,9 +109,9 @@ export default function DoublesRolesGuide() {
           line and Victor Auraspeed 90K II are the archetypes.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Rotation: the part most clubs skip
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Pro doubles pairs rotate constantly: when the rear-court player
           drives a flat shot to the side line, the front partner is
@@ -124,9 +125,9 @@ export default function DoublesRolesGuide() {
           will compensate for a partnership that does not rotate.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Mixed doubles is its own thing
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           In mixed doubles, the woman traditionally plays front and the
           man rear when attacking, with strict role discipline at most
@@ -138,9 +139,9 @@ export default function DoublesRolesGuide() {
           front-court players right now.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           What this means for your gear
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           If you have a fixed primary role, optimise for it: head-heavy
           for rear, head-light for front, with shoes tuned to your

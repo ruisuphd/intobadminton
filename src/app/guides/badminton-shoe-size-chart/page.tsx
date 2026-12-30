@@ -4,6 +4,7 @@ import { editorialPageMetadata } from "@/lib/metadata";
 import { GuideCatalogCta } from "@/components/GuideCatalogCta";
 import { GuideStructuredData } from "@/components/GuideStructuredData";
 import { GuideTocAnchor } from "@/components/GuideTocAnchor";
+import { GuideH2 } from "@/components/GuideH2";
 
 const PATH = "/guides/badminton-shoe-size-chart/";
 const HEADLINE = "Badminton shoe size chart: Yonex and Victor";
@@ -101,9 +102,9 @@ export default function BadmintonShoeSizeChartGuide() {
           of the model as well as the size.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Measure your foot first
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Wear your playing socks and stand on a sheet of paper. Ask someone
           to mark the back of your heel and the tip of your longest toe while
@@ -118,9 +119,9 @@ export default function BadmintonShoeSizeChartGuide() {
           try in the exact model you want.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Yonex shoe size chart
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Find your current Yonex size in the table and read across to the
           column the shop uses. For example, UK 8.5 corresponds to Japan 27,
@@ -171,9 +172,9 @@ export default function BadmintonShoeSizeChartGuide() {
           first two rows; that is how Yonex prints it.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           How to read Victor shoe width codes
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           A last is the mould that gives a shoe its shape. Victor&rsquo;s{" "}
           <a href={VICTOR_SHOE_LAST_URL} className={LINK} rel="noopener noreferrer">
@@ -244,9 +245,9 @@ export default function BadmintonShoeSizeChartGuide() {
           corresponds to 305 mm.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           What to check when you try the shoes on
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Put on both shoes with your playing socks and lace them up. Stand
           and check the space in front of your longest toe. Walk a few steps
@@ -264,9 +265,9 @@ export default function BadmintonShoeSizeChartGuide() {
           accepts returns after an indoor fitting.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Sources checked on 17 December 2026
-        </h2>
+        </GuideH2>
         <ul className="list-disc pl-6 space-y-2 text-[var(--color-muted)] leading-relaxed">
           <li>
             Yonex USA,{" "}

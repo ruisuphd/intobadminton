@@ -26,7 +26,9 @@ for (const spec of e2eQueries()) {
   test(`golden query e2e: ${spec.query}`, async ({ page }) => {
     await page.goto(`/search/?q=${encodeURIComponent(spec.query)}`);
 
-    await expect(page.getByRole("heading", { name: /^Search$/i })).toBeVisible();
+    await expect(
+      page.getByRole("heading", { name: /Search reviews, guides, and tools/i })
+    ).toBeVisible();
 
     const resultLinks = page.locator("ul.divide-y a[href]");
 

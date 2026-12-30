@@ -54,12 +54,20 @@ export type SearchEntry = {
 
 const STATIC_ENTRIES: SearchEntry[] = [
   {
-    title: "Equipment catalog",
+    title: "Badminton equipment catalog",
     href: "/catalog/",
     kind: "tool",
     summary:
       "Browse and filter the full product catalogue by brand, weight, balance, and price.",
     keywords: ["catalog", "browse", "filter", "specs", "products"],
+  },
+  {
+    title: "Badminton FAQ — rackets, shoes, and 3×15 scoring",
+    href: "/faq/",
+    kind: "guide",
+    summary:
+      "Plain-English answers on racket fit, string tension, shoe width, and the 3×15 scoring change from 4 January 2027.",
+    keywords: ["faq", "questions", "3x15", "scoring", "rules", "15"],
   },
   {
     title: "Verified claims registry",
@@ -409,7 +417,16 @@ const STATIC_ENTRIES: SearchEntry[] = [
     href: "/tools/scoring-checker/",
     kind: "tool",
     summary: "Check a 3×21 or 3×15 score for game point, interval, and change of ends.",
-    keywords: ["score", "scoring", "3x15", "15", "21", "interval"],
+    keywords: [
+      "score",
+      "scoring",
+      "3x15",
+      "15",
+      "21",
+      "interval",
+      "game point",
+      "change of ends",
+    ],
   },
   {
     title: "Authenticity checker",

@@ -20,7 +20,7 @@ type Copy = {
 };
 
 const copyEn: Copy = {
-  hero: "About IntoBadminton",
+  hero: "About the founder",
   dek: "An equipment recommender written by a competitive player who got tired of guessing which racket would actually fit.",
   founderHeading: "Who's behind this",
   founderBody: [

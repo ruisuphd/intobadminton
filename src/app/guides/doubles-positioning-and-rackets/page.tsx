@@ -4,6 +4,7 @@ import { editorialPageMetadata } from "@/lib/metadata";
 import { GuideCatalogCta } from "@/components/GuideCatalogCta";
 import { GuideStructuredData } from "@/components/GuideStructuredData";
 import { GuideTocAnchor } from "@/components/GuideTocAnchor";
+import { GuideH2 } from "@/components/GuideH2";
 
 const PATH = "/guides/doubles-positioning-and-rackets/";
 const HEADLINE = "Doubles positioning and racket choice";
@@ -68,9 +69,9 @@ export default function DoublesPositioningGuide() {
           first; come back here for the positioning-to-gear map.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           The T and the two shapes
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Imagine a T on your half of the court: the stem runs through the
           centre service line, the bar runs along the short service line. In
@@ -83,9 +84,9 @@ export default function DoublesPositioningGuide() {
           honest, gear should match the zone you occupy most.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Front zone: racket and shoes
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Front-court positioning rewards fast racket turnaround and stable
           net hands. Spec-wise that means even or head-light balance (285–290
@@ -106,9 +107,9 @@ export default function DoublesPositioningGuide() {
           .
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Rear zone: racket and shoes
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Rear-court positioning is smash-and-cover: you need head-heavy or
           strongly even frames with stiff shafts so repeated overheads stay
@@ -128,9 +129,9 @@ export default function DoublesPositioningGuide() {
           weight.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Defensive side-by-side: when to soften the frame
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           When both players are in side-by-side defence, rallies flatten. Head-
           heavy frames become a liability in drive wars; head-light stiff
@@ -142,9 +143,9 @@ export default function DoublesPositioningGuide() {
           clear-and-rotate before buying a second doubles racket.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Rotation triggers that should change your setup
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Rotate when your flat drive pulls the opponent wide and your partner
           is already moving through the T to cover the open corner — not when
@@ -157,9 +158,9 @@ export default function DoublesPositioningGuide() {
           right factor.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Quick positioning → gear table
-        </h2>
+        </GuideH2>
         <div className="overflow-x-auto">
           <table className="w-full border-collapse text-sm text-[var(--color-muted)]">
             <thead>

@@ -4,6 +4,7 @@ import { editorialPageMetadata } from "@/lib/metadata";
 import { GuideCatalogCta } from "@/components/GuideCatalogCta";
 import { GuideStructuredData } from "@/components/GuideStructuredData";
 import { GuideTocAnchor } from "@/components/GuideTocAnchor";
+import { GuideH2 } from "@/components/GuideH2";
 
 const PATH = "/guides/string-tension/";
 const HEADLINE = "Badminton string tension: a practical guide";
@@ -67,9 +68,9 @@ export default function StringTensionGuide() {
           week one and week six on the same stringbed.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold">
+        <GuideH2 className="pt-2 text-xl font-semibold">
           The trade-off in one paragraph
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Higher tension narrows the sweet spot, sharpens feedback on contact,
           and shortens dwell time — the shuttle leaves the strings faster
@@ -81,9 +82,9 @@ export default function StringTensionGuide() {
           reason. The fix is almost always to drop two pounds, not add two.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold">
+        <GuideH2 className="pt-2 text-xl font-semibold">
           Recommended ranges by skill level
-        </h2>
+        </GuideH2>
         <div className="grid gap-3 sm:grid-cols-3">
           {[
             ["18-22 lb", "Beginner / comfort", "Easy length, large sweet spot, gentle on the arm. The right place to start when you cannot yet clear from baseline to baseline."],
@@ -101,9 +102,9 @@ export default function StringTensionGuide() {
           ))}
         </div>
 
-        <h2 className="pt-2 text-xl font-semibold">
+        <GuideH2 className="pt-2 text-xl font-semibold">
           How to tell you are over-strung
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Three repeatable signs: clears come up short on cleanly-hit
           overheads, smashes feel &ldquo;dead&rdquo; on the contact you used
@@ -115,9 +116,9 @@ export default function StringTensionGuide() {
           string after.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold">
+        <GuideH2 className="pt-2 text-xl font-semibold">
           Why tension changes during the life of the stringbed
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Strings lose tension fast in the first 24 hours after stringing —
           typically 5-10% — and continue to relax for the next several
@@ -130,9 +131,9 @@ export default function StringTensionGuide() {
           breaks.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold">
+        <GuideH2 className="pt-2 text-xl font-semibold">
           Climate and altitude
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Hot, humid courts (Singapore, Bangkok, Manila) make shuttles fly
           longer and stringbeds feel softer; cold halls (Northern Europe in
@@ -144,9 +145,9 @@ export default function StringTensionGuide() {
           when the climate changes.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold">
+        <GuideH2 className="pt-2 text-xl font-semibold">
           String gauge interacts with tension
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Thinner strings (0.61-0.66 mm — Yonex EXBOLT 63, Aerobite Boost)
           generate more repulsion at the same tension as thicker strings
@@ -157,9 +158,9 @@ export default function StringTensionGuide() {
           drop tension to keep the bed feeling crisp.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold">
+        <GuideH2 className="pt-2 text-xl font-semibold">
           Restring frequency
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Whichever comes first: every 30-50 sessions of regular play, every
           3-4 months on the calendar, or immediately when you can press
@@ -170,9 +171,9 @@ export default function StringTensionGuide() {
           frequently. Pro tour players often restring every match.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold">
+        <GuideH2 className="pt-2 text-xl font-semibold">
           Stringer choice matters more than the number
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           A 26 lb stringbed from a careful certified stringer will feel
           tighter, more even, and last longer than a 28 lb job from a rushed
@@ -185,9 +186,9 @@ export default function StringTensionGuide() {
           available to most amateur players.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold">
+        <GuideH2 className="pt-2 text-xl font-semibold">
           Test small, log everything
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           When you change tension, change by 1 lb at a time, never more.
           Bigger jumps make it impossible to tell whether the new feel came
@@ -198,7 +199,7 @@ export default function StringTensionGuide() {
           enough to lock in your personal sweet-spot tension.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold">Disclaimer</h2>
+        <GuideH2 className="pt-2 text-xl font-semibold">Disclaimer</GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           This is general education, not stringing advice for your specific
           frame or warranty. Some manufacturers void warranty above stated

@@ -4,6 +4,7 @@ import { editorialPageMetadata } from "@/lib/metadata";
 import { GuideCatalogCta } from "@/components/GuideCatalogCta";
 import { GuideStructuredData } from "@/components/GuideStructuredData";
 import { GuideTocAnchor } from "@/components/GuideTocAnchor";
+import { GuideH2 } from "@/components/GuideH2";
 
 const PATH = "/guides/badminton-shoes-vs-running-shoes/";
 const HEADLINE = "Badminton shoes vs running shoes";
@@ -69,9 +70,9 @@ export default function BadmintonVsRunningShoesGuide() {
           compound.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Grip: why pavement rubber fails indoors
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Running outsoles use carbon rubber or blown rubber blends optimised
           for abrasion on asphalt and durability over hundreds of kilometres.
@@ -83,9 +84,9 @@ export default function BadmintonVsRunningShoesGuide() {
           road trainers; dedicated badminton shoes are still the right answer.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Heel drop and why it changes your split step
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Heel-to-toe drop is the height difference between heel and forefoot
           cushioning. Daily trainers commonly sit at 8–12 mm to encourage a
@@ -97,9 +98,9 @@ export default function BadmintonVsRunningShoesGuide() {
           profile, not a marathon profile.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Lateral stability: the injury vector running shoes ignore
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Running uppers are light and flexible because the foot moves mostly
           in the sagittal plane. Badminton uppers add medial and lateral
@@ -111,9 +112,9 @@ export default function BadmintonVsRunningShoesGuide() {
           not &ldquo;getting old&rdquo; — it is equipment mismatch.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Cushioning direction: forward vs multi-directional
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Max-cushion running shoes stack foam in the heel for impact
           attenuation on long straight lines. Badminton distributes cushion
@@ -125,9 +126,9 @@ export default function BadmintonVsRunningShoesGuide() {
           A970, Mizuno Wave Claw), not a Nike Pegasus stack.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           When running shoes are acceptable (short list)
-        </h2>
+        </GuideH2>
         <ul className="list-disc space-y-2 pl-6 text-[var(--color-muted)] leading-relaxed">
           <li>
             A one-off casual hit with no lateral drills — still risky, but
@@ -143,9 +144,9 @@ export default function BadmintonVsRunningShoesGuide() {
           </li>
         </ul>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           What to buy instead
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Start from fit width, then stability tier, then brand habit. Wide
           forefeet should look at explicit wide lasts before sizing up. If you

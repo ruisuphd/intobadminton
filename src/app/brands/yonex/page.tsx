@@ -5,12 +5,12 @@ import { defaultOgImages } from "@/lib/og";
 import { reviewPath } from "@/lib/review-pages";
 
 export const metadata: Metadata = {
-  title: "Yonex Badminton — Astrox, Nanoflare, Arcsaber",
+  title: "Yonex badminton: every racket line, decoded",
   description:
     "Yonex's racket lines decoded: Astrox (power), Nanoflare (speed), Arcsaber (control) — plus Power Cushion shoes and BG / Exbolt strings.",
   alternates: pageAlternates("/brands/yonex/"),
   openGraph: {
-    title: "Yonex Badminton Rackets, Shoes & Strings Decoded — Astrox, Nanoflare, Arcsaber",
+    title: "Yonex badminton: every racket line, decoded",
     description:
       "Yonex's main racket lines mapped to playing role and skill level: Astrox for power attack, Nanoflare for speed, Arcsaber for control. Plus Power Cushion shoes and BG / Exbolt strings.",
     url: "/brands/yonex/",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Yonex Badminton — Astrox, Nanoflare & Arcsaber Decoded",
+    title: "Yonex badminton: every racket line, decoded",
     description:
       "Astrox (power), Nanoflare (speed), Arcsaber (control). Plus shoes and strings — by role, level, and budget.",
   },

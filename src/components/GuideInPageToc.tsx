@@ -4,13 +4,7 @@ import { usePathname } from "next/navigation";
 import { useLayoutEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { ArticleToc, type TocItem } from "@/components/ArticleToc";
-
-function slugifyHeading(text: string): string {
-  return text
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "");
-}
+import { headingId } from "@/lib/heading-id";
 
 function normalizePathname(pathname: string | null): string {
   if (!pathname) return "";
@@ -57,7 +51,7 @@ export function GuideInPageToc() {
 
       let id = heading.id;
       if (!id) {
-        const base = slugifyHeading(label) || "section";
+        const base = headingId(label) || "section";
         const count = seen.get(base) ?? 0;
         seen.set(base, count + 1);
         id = count === 0 ? base : `${base}-${count + 1}`;

@@ -13,6 +13,7 @@ import {
   authenticityGuide,
 } from "@/lib/authenticity";
 import { companyInfo } from "@/lib/company";
+import { GuideH2 } from "@/components/GuideH2";
 
 export const metadata: Metadata = editorialPageMetadata({
   path: "/guides/equipment-authenticity/",
@@ -135,9 +136,9 @@ export default function EquipmentAuthenticityGuide() {
         </header>
 
         <section className="rounded-2xl border border-[color:var(--line-strong)] bg-[color:var(--surface-muted)] p-5">
-          <h2 className="text-lg font-semibold text-[var(--text)]">
+          <GuideH2 className="text-lg font-semibold text-[var(--text)]">
             What this page can and cannot do
-          </h2>
+          </GuideH2>
           <p className="mt-3 text-sm leading-relaxed text-[var(--text-secondary)]">
             {authenticityGuide.disclaimer}
           </p>
@@ -153,9 +154,9 @@ export default function EquipmentAuthenticityGuide() {
          * detailed checklist for the most-flagged signals.
          */}
         <section className="space-y-3">
-          <h2 className="text-xl font-semibold text-[var(--text)]">
+          <GuideH2 className="text-xl font-semibold text-[var(--text)]">
             Quick 5-step check
-          </h2>
+          </GuideH2>
           <p className="text-sm leading-relaxed text-[var(--color-muted)]">
             Answer 5 questions and get a triage verdict. For per-brand
             specifics — Yonex barcodes, Victor sticker codes, Li-Ning
@@ -165,7 +166,7 @@ export default function EquipmentAuthenticityGuide() {
           <AuthenticityChecker />
         </section>
 
-        <h2 className="pt-2 text-xl font-semibold">Universal red flags</h2>
+        <GuideH2 className="pt-2 text-xl font-semibold">Universal red flags</GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           These apply across every brand. If two or more apply to a racket
           you are looking at, treat it as suspect until you can verify it
@@ -220,9 +221,9 @@ export default function EquipmentAuthenticityGuide() {
           </li>
         </ul>
 
-        <h2 className="pt-2 text-xl font-semibold">
+        <GuideH2 className="pt-2 text-xl font-semibold">
           Per-brand official-source guidance
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           The cards below quote each brand&apos;s own published guidance,
           including the source title, URL, and the date we last checked it.
@@ -275,7 +276,7 @@ export default function EquipmentAuthenticityGuide() {
           ))}
         </div>
 
-        <h2 className="pt-2 text-xl font-semibold">Practical buyer checklist</h2>
+        <GuideH2 className="pt-2 text-xl font-semibold">Practical buyer checklist</GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Before buying, ask the seller for clear photos of the shaft, cone,
           QR or anti-counterfeit label, receipt, store name, and original
@@ -290,7 +291,7 @@ export default function EquipmentAuthenticityGuide() {
           directly with photos.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold">If you bought a counterfeit</h2>
+        <GuideH2 className="pt-2 text-xl font-semibold">If you bought a counterfeit</GuideH2>
         <ul className="space-y-2 text-[var(--color-muted)]">
           <li>
             <strong className="text-[var(--text)]">Do not play with it at
@@ -322,7 +323,7 @@ export default function EquipmentAuthenticityGuide() {
           </li>
         </ul>
 
-        <h2 className="pt-2 text-xl font-semibold">Where to buy authentic</h2>
+        <GuideH2 className="pt-2 text-xl font-semibold">Where to buy authentic</GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           The reliable rule: buy from a retailer the manufacturer publishes
           on their own website as authorised. Across our region (Singapore,
@@ -336,7 +337,7 @@ export default function EquipmentAuthenticityGuide() {
           will confirm or deny within a day or two.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold">Frequently asked</h2>
+        <GuideH2 className="pt-2 text-xl font-semibold">Frequently asked</GuideH2>
         <div className="divide-y divide-[color:var(--line)]">
           {FAQS.map((f) => (
             <details key={f.q} className="group py-4">
@@ -389,9 +390,9 @@ export default function EquipmentAuthenticityGuide() {
         </p>
 
         <section className="rounded-2xl bg-[color:var(--color-accent-soft)] p-7 text-center">
-          <h2 className="text-xl font-semibold text-[var(--text)]">
+          <GuideH2 className="text-xl font-semibold text-[var(--text)]">
             Find a racket that fits, then verify it&rsquo;s real
-          </h2>
+          </GuideH2>
           <p className="mt-3 text-sm text-[var(--color-muted)]">
             Run the finder to land on the right model for your game, then
             use this guide to make sure the unit you buy is authentic.

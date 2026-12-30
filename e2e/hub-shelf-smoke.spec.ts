@@ -128,7 +128,9 @@ test("guides hub shows Keep reading shelf", async ({ page }) => {
 test("search page shows Keep reading shelf", async ({ page }) => {
   await page.goto("/search/");
 
-  await expect(page.getByRole("heading", { name: /^search$/i })).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: /Search reviews, guides, and tools/i })
+  ).toBeVisible();
   await expect(page.getByRole("heading", { name: /keep reading/i })).toBeVisible();
   await expect(
     page.getByRole("link", { name: /compare products/i }).first()

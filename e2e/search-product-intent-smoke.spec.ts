@@ -28,5 +28,7 @@ test("editorial query stays on search page", async ({ page }) => {
   await page.goto("/search/?q=string+tension");
 
   await expect(page).toHaveURL(/\/search\/\?q=string/);
-  await expect(page.getByRole("heading", { name: "Search" })).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "Search reviews, guides, and tools" })
+  ).toBeVisible();
 });

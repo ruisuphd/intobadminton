@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 test("site search returns results for a product query", async ({ page }) => {
   await page.goto("/search/?q=nanoflare");
 
-  await expect(page.getByRole("heading", { name: /^Search$/i })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /Search reviews, guides, and tools/i })).toBeVisible();
   await expect(page.getByRole("link", { name: /nanoflare/i }).first()).toBeVisible();
 });
 
@@ -18,7 +18,7 @@ test("site search finds budget rackets guide", async ({ page }) => {
 test("site search finds review by body keyword BG80", async ({ page }) => {
   await page.goto("/search/?q=BG80");
 
-  await expect(page.getByRole("heading", { name: /^Search$/i })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /Search reviews, guides, and tools/i })).toBeVisible();
   await expect(
     page.getByRole("link", { name: /l69|BG80|string/i }).first()
   ).toBeVisible();

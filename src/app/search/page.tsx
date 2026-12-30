@@ -54,7 +54,9 @@ export default function SearchPage() {
         </nav>
 
         <header className="mt-6">
-          <h1 className="text-display text-[var(--text)]">Search</h1>
+          <h1 className="text-display text-[var(--text)]">
+            Search reviews, guides, and tools
+          </h1>
           <p className="mt-4 text-base leading-relaxed text-[var(--color-muted)]">
             {searchIndexSize} indexed pages — reviews, guides, best-of lists,
             brand decoders, and tools. Results are computed in your browser; no

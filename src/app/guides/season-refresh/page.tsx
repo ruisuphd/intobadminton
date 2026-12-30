@@ -4,6 +4,7 @@ import { editorialPageMetadata } from "@/lib/metadata";
 import { GuideCatalogCta } from "@/components/GuideCatalogCta";
 import { GuideStructuredData } from "@/components/GuideStructuredData";
 import { GuideTocAnchor } from "@/components/GuideTocAnchor";
+import { GuideH2 } from "@/components/GuideH2";
 
 const PATH = "/guides/season-refresh/";
 const HEADLINE = "When to refresh your badminton gear";
@@ -67,9 +68,9 @@ export default function SeasonRefreshGuide() {
           refresh schedule for every consumable on your bag.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Strings: every 30-50 sessions, regardless of breakage
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Strings lose 5-10% of their tension in the first 24 hours after
           stringing and continue to relax for weeks. By session 30-40 on a
@@ -82,9 +83,9 @@ export default function SeasonRefreshGuide() {
           feel mushy.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Overgrip: every 4-12 sessions
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           An overgrip is a consumable, not a permanent install. Replace
           when the surface goes slick, when the colour darkens noticeably
@@ -96,9 +97,9 @@ export default function SeasonRefreshGuide() {
           come from over-gripping a slick handle to compensate.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Underbase grip: every 6-12 months
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           The underbase (the original grip the racket shipped with)
           degrades slowly and is easy to ignore because the overgrip on
@@ -108,9 +109,9 @@ export default function SeasonRefreshGuide() {
           immediately when you can feel ridges through the overgrip.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Shoes: every 9-15 months for club players
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Shoe midsole foam compresses from repeated landing impacts and
           loses cushioning long before the upper tears or the outsole
@@ -123,9 +124,9 @@ export default function SeasonRefreshGuide() {
           purchase date inside the tongue with a marker.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Shuttles: by visible damage, not session count
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Feathered shuttles wear unevenly — one rally with a hard smash
           can ruin a tube, while a tube of soft drives can survive a
@@ -138,9 +139,9 @@ export default function SeasonRefreshGuide() {
           AS-20 or AS-30.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Bag: when capacity stops matching your kit
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           A bag is not a wear item — it is a capacity decision. Two-racket
           commute bags are fine for casual hits, but most regular club
@@ -151,9 +152,9 @@ export default function SeasonRefreshGuide() {
           current bag visibly fails.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           The racket itself: every 2-4 years for committed players
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Carbon-fiber rackets do not visibly degrade for years — but the
           frame fatigues invisibly from countless impacts and string
@@ -168,9 +169,9 @@ export default function SeasonRefreshGuide() {
           do not glue.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           Triggers to revisit the finder
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           Beyond consumable refresh, there are life events that warrant
           revisiting your equipment recommendation: a step up in league
@@ -182,9 +183,9 @@ export default function SeasonRefreshGuide() {
           shoe before a knee injury is rarely the right shoe after.
         </p>
 
-        <h2 className="pt-2 text-xl font-semibold text-[var(--text)]">
+        <GuideH2 className="pt-2 text-xl font-semibold text-[var(--text)]">
           A season-end audit you can do in 10 minutes
-        </h2>
+        </GuideH2>
         <p className="text-[var(--color-muted)] leading-relaxed">
           At the end of each playing season, sit down with your bag
           and ask five questions. Have you restrung in the last four
