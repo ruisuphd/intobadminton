@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { pageAlternates } from "@/lib/metadata";
 import Link from "next/link";
+import { Suspense } from "react";
 import { JsonLd } from "@/components/JsonLd";
 import { companyInfo } from "@/lib/company";
 import { ToolCatalogCta } from "@/components/ToolCatalogCta";
-import { ScoringChecker } from "./ScoringChecker";
+import { ScoringChecker, ScoringCheckerFallback } from "./ScoringChecker";
 
 export const metadata: Metadata = {
   title: "Badminton score checker — 3×15 and 3×21",
@@ -64,10 +65,11 @@ export default function ScoringCheckerPage() {
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-[var(--color-muted)]">
             Type the score and the game number. The checker uses the BWF Laws:
-            games to 21 until 3 January 2027, and games to 15 from 4 January
+            games to 21 through 3 January 2027, and games to 15 from 4 January
             2027. It reports whether the game is over, whether the 60-second
             interval is allowed, and whether the third game has reached the
-            change of ends. For the full sourced rules, read{" "}
+            change of ends. You can copy a link to the score you entered. For
+            the full sourced rules, read{" "}
             <Link
               href="/review/badminton-3x15-scoring-explained/"
               className="text-[var(--color-accent)] underline"
@@ -79,7 +81,9 @@ export default function ScoringCheckerPage() {
         </header>
 
         <div className="mt-10">
-          <ScoringChecker />
+          <Suspense fallback={<ScoringCheckerFallback />}>
+            <ScoringChecker />
+          </Suspense>
         </div>
 
         <section className="mt-12 card p-6 bg-[color:var(--surface-muted)]">
@@ -87,12 +91,13 @@ export default function ScoringCheckerPage() {
             What the checker uses
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-[var(--color-muted)]">
-            Under the current Laws, a game is first to 21, with a two-point lead
+            Through 3 January 2027, a game is first to 21, with a two-point lead
             from 20-all and a win on the 30th point at 29-all. The interval and
             the third-game change of ends fall when a side reaches 11. From 4
             January 2027 those numbers become 15, 14-all, 21, and 8. Rally-point
-            scoring does not change. Sources: BWF Laws Version 5.0 (2), and
-            BWF&apos;s 26 April 2026 note on the 3×15 change.
+            scoring does not change. Sources: BWF Laws Version 5.0 (2), the Laws
+            in force on 4 January 2027, and BWF&apos;s 26 April 2026 note on the
+            3×15 change.
           </p>
         </section>
 

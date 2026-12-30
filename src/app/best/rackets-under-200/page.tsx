@@ -3,7 +3,7 @@ import { pageAlternates } from "@/lib/metadata";
 import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage";
 
 export const metadata: Metadata = {
-  title: "Best badminton rackets under $200 (2026)",
+  title: "Best badminton rackets under $200 (2027)",
   description:
     "Six upper-club badminton rackets under $200 — Astrox 88D Tour, DriveX 8S, Halbertec 8000, and Brave Sword 12. Hand-written picks with court trade-offs.",
   alternates: pageAlternates("/best/rackets-under-200/"),
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export const bestPicksConfig: BestPicksConfig = {
   slug: "rackets-under-200",
   breadcrumbLabel: "Rackets under $200",
-  title: "Best badminton rackets under $200 (2026)",
+  title: "Best badminton rackets under $200 (2027)",
   dek: "This is the last band before Pro money. The useful question is not 'what is cheapest at $199' — it is which geometry you will still want after a month of club nights. Six hand-picked frames, including one I play.",
   productSchemaCategory: "BadmintonRacket",
   intro: {

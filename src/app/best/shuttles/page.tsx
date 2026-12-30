@@ -4,7 +4,7 @@ import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage"
 
 export const metadata: Metadata = editorialPageMetadata({
   path: "/best/shuttles/",
-  title: "Best badminton shuttles (2026)",
+  title: "Best badminton shuttles (2027)",
   description:
     "Six badminton shuttles ranked by flight consistency, durability, and cost per rally — Yonex AS-50, Victor Carbonsonic MAX, and four RSL tournament picks.",
 });
@@ -12,7 +12,7 @@ export const metadata: Metadata = editorialPageMetadata({
 const config: BestPicksConfig = {
   slug: "shuttles",
   breadcrumbLabel: "Shuttles",
-  title: "Best badminton shuttles (2026)",
+  title: "Best badminton shuttles (2027)",
   dek: "Shuttle choice changes rally rhythm more than most players admit. Six picks ranked by what they actually do — flight stability, durability per tube, and whether feather or synthetic fits your session.",
   productSchemaCategory: "SportingGoods",
   intro: {

@@ -3,7 +3,7 @@ import { pageAlternates } from "@/lib/metadata";
 import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage";
 
 export const metadata: Metadata = {
-  title: "Best all-round badminton rackets (2026)",
+  title: "Best all-round badminton rackets (2027)",
   description:
     "Six even-balance badminton rackets for players who cover every court position — Arcsaber 7 Pro, DriveX 8S, Halbertec 8000, Brave Sword 12, Jetspeed 12, and Arcsaber 7 Tour.",
   alternates: pageAlternates("/best/all-round-rackets/"),
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const config: BestPicksConfig = {
   slug: "all-round-rackets",
   breadcrumbLabel: "All-round rackets",
-  title: "Best all-round badminton rackets (2026)",
+  title: "Best all-round badminton rackets (2027)",
   dek: "Even-balance frames that do not punish wrong role choices — six picks for club doubles, mixed, and singles players still discovering their style.",
   productSchemaCategory: "BadmintonRacket",
   intro: {

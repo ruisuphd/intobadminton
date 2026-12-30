@@ -139,8 +139,8 @@ describe("lastModifiedForRoute", () => {
   it("returns hub freshness for primary navigation routes", () => {
     expect(lastModifiedForRoute("/quiz/")).toBe("2026-05-24");
     expect(lastModifiedForRoute("/review/")).toBe("2026-12-27");
-    expect(lastModifiedForRoute("/")).toBe("2026-12-29");
-    expect(lastModifiedForRoute("/faq/")).toBe("2026-12-29");
+    expect(lastModifiedForRoute("/")).toBe("2026-12-30");
+    expect(lastModifiedForRoute("/faq/")).toBe("2026-12-30");
     expect(lastModifiedForRoute("/guides/")).toBe("2026-12-28");
     expect(lastModifiedForRoute("/data/")).toBe("2026-12-27");
     expect(lastModifiedForRoute("/tools/court-diagram/")).toBe("2026-12-27");

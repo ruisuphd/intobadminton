@@ -29,7 +29,7 @@ export type EditorialMeta = {
 export const editorialMetaByPath: Record<string, EditorialMeta> = {
   "/": {
     publishedAt: "2025-08-01",
-    lastReviewedAt: "2026-12-29",
+    lastReviewedAt: "2026-12-30",
   },
   "/quiz/": {
     publishedAt: "2025-08-15",
@@ -41,7 +41,7 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   },
   "/faq/": {
     publishedAt: "2025-09-01",
-    lastReviewedAt: "2026-12-29",
+    lastReviewedAt: "2026-12-30",
   },
   "/about/": {
     publishedAt: "2025-08-01",
@@ -53,7 +53,7 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   // lastmod for the hubs, which weakens freshness signals.
   "/best/": {
     publishedAt: "2025-09-12",
-    lastReviewedAt: "2026-12-28",
+    lastReviewedAt: "2026-12-30",
   },
   "/brands/": {
     publishedAt: "2025-09-26",
@@ -88,112 +88,112 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   // Best-pick roundups (have prices → priceCheckedAt set).
   "/best/beginner-rackets/": {
     publishedAt: "2025-09-12",
-    lastReviewedAt: "2026-05-08",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-05-08",
   },
   "/best/intermediate-rackets/": {
     publishedAt: "2025-09-12",
-    lastReviewedAt: "2026-05-08",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-05-08",
   },
   "/best/doubles-rackets/": {
     publishedAt: "2025-09-19",
-    lastReviewedAt: "2026-05-08",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-05-08",
   },
   "/best/smash-heavy-rackets/": {
     publishedAt: "2025-10-04",
-    lastReviewedAt: "2026-05-08",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-05-08",
   },
   "/best/rackets-under-100/": {
     publishedAt: "2026-06-04",
-    lastReviewedAt: "2026-06-04",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-06-04",
   },
   "/best/lightweight-rackets-5u/": {
     publishedAt: "2026-06-04",
-    lastReviewedAt: "2026-06-04",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-06-04",
   },
   "/best/rackets-for-shoulder-comfort/": {
     publishedAt: "2026-06-04",
-    lastReviewedAt: "2026-06-04",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-06-04",
   },
   "/best/control-rackets/": {
     publishedAt: "2026-06-05",
-    lastReviewedAt: "2026-06-05",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-06-05",
   },
   "/best/wide-feet-badminton-shoes/": {
     publishedAt: "2026-06-05",
-    lastReviewedAt: "2026-06-05",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-06-05",
   },
   "/best/budget-badminton-shoes/": {
     publishedAt: "2026-06-05",
-    lastReviewedAt: "2026-06-05",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-06-05",
   },
   "/best/all-round-rackets/": {
     publishedAt: "2026-06-05",
-    lastReviewedAt: "2026-06-05",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-06-05",
   },
   "/best/defensive-rackets/": {
     publishedAt: "2026-06-05",
-    lastReviewedAt: "2026-06-05",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-06-05",
   },
   "/best/head-heavy-rackets-under-150/": {
     publishedAt: "2026-06-05",
-    lastReviewedAt: "2026-06-05",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-06-05",
   },
   "/best/shoes/": {
     publishedAt: "2025-10-11",
-    lastReviewedAt: "2026-05-08",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-05-08",
   },
   "/best/strings/": {
     publishedAt: "2025-10-18",
-    lastReviewedAt: "2026-05-08",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-05-08",
   },
   "/best/shuttles/": {
     publishedAt: "2026-06-08",
-    lastReviewedAt: "2026-06-08",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-06-08",
   },
   "/best/grips/": {
     publishedAt: "2026-06-08",
-    lastReviewedAt: "2026-06-08",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-06-08",
   },
   "/best/bags/": {
     publishedAt: "2026-06-08",
-    lastReviewedAt: "2026-06-08",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-06-08",
   },
   "/best/rackets-under-150/": {
     publishedAt: "2026-06-04",
-    lastReviewedAt: "2026-06-04",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-06-04",
   },
   "/best/singles-rackets/": {
     publishedAt: "2026-06-05",
-    lastReviewedAt: "2026-06-05",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-06-05",
   },
   "/best/head-light-rackets/": {
     publishedAt: "2026-06-05",
-    lastReviewedAt: "2026-06-05",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-06-05",
   },
   "/best/rackets-under-200/": {
     publishedAt: "2026-06-04",
-    lastReviewedAt: "2026-06-05",
+    lastReviewedAt: "2026-12-30",
     priceCheckedAt: "2026-06-05",
   },
   "/updates/": {
@@ -371,7 +371,7 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   },
   "/tools/scoring-checker/": {
     publishedAt: "2026-12-27",
-    lastReviewedAt: "2026-12-27",
+    lastReviewedAt: "2026-12-30",
   },
   "/tools/authenticity-checker/": {
     publishedAt: "2026-05-17",

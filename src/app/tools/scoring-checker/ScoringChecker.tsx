@@ -1,23 +1,78 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import {
   checkBadmintonScore,
   defaultScoringFormat,
+  parseScoringCheckerQuery,
+  scoringCheckerQueryString,
   type GameNumber,
+  type ScoringCheckerQuery,
   type ScoringFormat,
 } from "@/lib/scoring-checker";
 
+export function ScoringCheckerFallback() {
+  return (
+    <ScoringCheckerForm
+      initial={{
+        format: defaultScoringFormat(),
+        game: 1,
+        scoreA: 0,
+        scoreB: 0,
+      }}
+      syncUrl={false}
+    />
+  );
+}
+
 export function ScoringChecker() {
-  const [format, setFormat] = useState<ScoringFormat>(defaultScoringFormat());
-  const [game, setGame] = useState<GameNumber>(1);
-  const [scoreA, setScoreA] = useState(0);
-  const [scoreB, setScoreB] = useState(0);
+  const searchParams = useSearchParams();
+  return (
+    <ScoringCheckerForm
+      initial={parseScoringCheckerQuery(searchParams)}
+      syncUrl
+    />
+  );
+}
+
+function ScoringCheckerForm({
+  initial,
+  syncUrl,
+}: {
+  initial: ScoringCheckerQuery;
+  syncUrl: boolean;
+}) {
+  const [format, setFormat] = useState<ScoringFormat>(initial.format);
+  const [game, setGame] = useState<GameNumber>(initial.game);
+  const [scoreA, setScoreA] = useState(initial.scoreA);
+  const [scoreB, setScoreB] = useState(initial.scoreB);
+  const [copied, setCopied] = useState(false);
 
   const result = useMemo(
     () => checkBadmintonScore({ format, game, scoreA, scoreB }),
     [format, game, scoreA, scoreB]
   );
+
+  useEffect(() => {
+    if (!syncUrl) return;
+    const query = scoringCheckerQueryString({ format, game, scoreA, scoreB });
+    const next = `${window.location.pathname}?${query}`;
+    if (`${window.location.pathname}${window.location.search}` !== next) {
+      window.history.replaceState(null, "", next);
+    }
+  }, [syncUrl, format, game, scoreA, scoreB]);
+
+  async function copyLink() {
+    const query = scoringCheckerQueryString({ format, game, scoreA, scoreB });
+    const url = `${window.location.origin}${window.location.pathname}?${query}`;
+    try {
+      await navigator.clipboard.writeText(url);
+      setCopied(true);
+    } catch {
+      setCopied(false);
+    }
+  }
 
   return (
     <div className="space-y-6">
@@ -47,9 +102,9 @@ export function ScoringChecker() {
           ))}
         </div>
         <p className="text-sm text-[var(--color-muted)]">
-          Until 3 January 2027 the standard game is still to 21. From 4 January
-          2027 the standard game is to 15. A club can still agree the other
-          format in advance.
+          Through 3 January 2027 the standard game is still to 21. From 4
+          January 2027 the standard game is to 15. A club can still agree the
+          other format in advance.
         </p>
       </fieldset>
 
@@ -96,6 +151,13 @@ export function ScoringChecker() {
         <p className="mt-3 text-sm leading-relaxed text-[var(--color-muted)]">
           {result.summary}
         </p>
+        <button
+          type="button"
+          onClick={copyLink}
+          className="mt-4 text-sm font-medium text-[var(--color-accent)] underline"
+        >
+          {copied ? "Link copied" : "Copy a link to this score"}
+        </button>
       </section>
     </div>
   );

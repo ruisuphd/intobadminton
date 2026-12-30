@@ -4,7 +4,7 @@ import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage"
 
 export const metadata: Metadata = editorialPageMetadata({
   path: "/best/bags/",
-  title: "Best badminton bags (2026)",
+  title: "Best badminton bags (2027)",
   description:
     "Two badminton bags ranked by capacity, compartment design, and commute workflow — Yonex Pro Tournament Racket Bag and Victor Compact Court Backpack.",
 });
@@ -12,7 +12,7 @@ export const metadata: Metadata = editorialPageMetadata({
 const config: BestPicksConfig = {
   slug: "bags",
   breadcrumbLabel: "Bags",
-  title: "Best badminton bags (2026)",
+  title: "Best badminton bags (2027)",
   dek: "Bag choice is workflow, not fashion. Two picks ranked by what they actually do — racket capacity, shoe and wet-kit separation, and whether you commute light or haul a full club night.",
   productSchemaCategory: "SportingGoods",
   intro: {

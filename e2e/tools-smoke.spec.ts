@@ -18,3 +18,14 @@ test("skill-level converter renders", async ({ page }) => {
     page.getByRole("heading", { name: /Badminton skill-level converter/i })
   ).toBeVisible();
 });
+
+test("score checker opens a shared 15-point score", async ({ page }) => {
+  await page.goto("/tools/scoring-checker/?format=15&game=2&a=15&b=14");
+
+  await expect(
+    page.getByRole("heading", { name: /Badminton score checker/i })
+  ).toBeVisible();
+  await expect(page.getByLabel("Side A")).toHaveValue("15");
+  await expect(page.getByLabel("Side B")).toHaveValue("14");
+  await expect(page.getByText(/not by two/i)).toBeVisible();
+});

@@ -4,7 +4,7 @@ import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage"
 
 export const metadata: Metadata = editorialPageMetadata({
   path: "/best/strings/",
-  title: "Best badminton strings (2026)",
+  title: "Best badminton strings (2027)",
   description:
     "Six badminton strings ranked by feel, repulsion, control, and durability — Yonex BG65, BG80, BG80 Power, EXBOLT 63, Aerobite, plus Li-Ning L69.",
 });
@@ -12,7 +12,7 @@ export const metadata: Metadata = editorialPageMetadata({
 const config: BestPicksConfig = {
   slug: "strings",
   breadcrumbLabel: "Strings",
-  title: "Best badminton strings (2026)",
+  title: "Best badminton strings (2027)",
   dek: "Strings change feel more per dollar than any other piece of badminton equipment. Six picks ranked by what they actually do — repulsion, control, durability, and how they feel two weeks after stringing.",
   productSchemaCategory: "SportingGoods",
   intro: {

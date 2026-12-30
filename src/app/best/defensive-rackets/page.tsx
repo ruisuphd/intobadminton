@@ -4,7 +4,7 @@ import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage"
 
 export const metadata: Metadata = editorialPageMetadata({
   path: "/best/defensive-rackets/",
-  title: "Best defensive badminton rackets (2026)",
+  title: "Best defensive badminton rackets (2027)",
   description:
     "Six rackets for defensive doubles and front-court recovery — Nanoflare 700 Pro, 800 Pro, Auraspeed 90K II, Jetspeed 12, Arcsaber 7 Tour, Halbertec 7000 II.",
 });
@@ -12,7 +12,7 @@ export const metadata: Metadata = editorialPageMetadata({
 const config: BestPicksConfig = {
   slug: "defensive-rackets",
   breadcrumbLabel: "Defensive rackets",
-  title: "Best defensive badminton rackets (2026)",
+  title: "Best defensive badminton rackets (2027)",
   dek: "Frames for players who win points on blocks, lifts, and flat drives — six picks for defensive doubles, mixed front court, and side-by-side recovery.",
   productSchemaCategory: "BadmintonRacket",
   intro: {

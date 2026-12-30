@@ -3,7 +3,7 @@ import { pageAlternates } from "@/lib/metadata";
 import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage";
 
 export const metadata: Metadata = {
-  title: "Best badminton rackets for shoulder comfort (2026)",
+  title: "Best badminton rackets for shoulder comfort (2027)",
   description:
     "Six shoulder-friendly badminton rackets — head-light or even balance, forgiving shaft flex, and 4U/5U weight classes ranked for players managing arm load.",
   alternates: pageAlternates("/best/rackets-for-shoulder-comfort/"),
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const config: BestPicksConfig = {
   slug: "rackets-for-shoulder-comfort",
   breadcrumbLabel: "Shoulder-comfort rackets",
-  title: "Best badminton rackets for shoulder comfort (2026)",
+  title: "Best badminton rackets for shoulder comfort (2027)",
   dek: "Frames that reduce arm load without giving up club-level play — prioritising head-light recovery, medium flex, and honest weight class over smash marketing.",
   productSchemaCategory: "BadmintonRacket",
   intro: {
