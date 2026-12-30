@@ -7,13 +7,13 @@ import { reviewPath } from "@/lib/review-pages";
 const PATH = "/compare-guides/astrox-77-pro-vs-88s-pro/";
 
 export const metadata: Metadata = {
-  title: "Astrox 77 Pro vs 88S Pro 2024 — Which Fits You?",
+  title: "Astrox 77 Pro vs Astrox 88S Pro 2024",
   description:
     "Both 4U Yonex Astrox frames with slight head-heavy balance. Honest comparison of shaft hardness, swing feel, and which player each suits — by an owner of both.",
   alternates: pageAlternates(PATH),
   ...articleSocialMetadata({
     path: PATH,
-    title: "Astrox 77 Pro vs 88S Pro 2024 — Which Fits You?",
+    title: "Astrox 77 Pro vs Astrox 88S Pro 2024",
     description:
       "Owner-level comparison of two Yonex Astrox frames — shaft hardness, balance, and which player each suits.",
   }),

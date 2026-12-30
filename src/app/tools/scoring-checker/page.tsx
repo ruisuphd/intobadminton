@@ -60,7 +60,7 @@ export default function ScoringCheckerPage() {
 
         <header className="mt-6">
           <h1 className="text-display text-[var(--text)]">
-            Badminton score checker
+            Badminton score checker — 3×15 and 3×21
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-[var(--color-muted)]">
             Type the score and the game number. The checker uses the BWF Laws:

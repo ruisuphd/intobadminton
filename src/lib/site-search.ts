@@ -281,7 +281,7 @@ const STATIC_ENTRIES: SearchEntry[] = [
     keywords: ["bag", "backpack", "loadout", "racket bag"],
   },
   {
-    title: "Badminton string tension guide",
+    title: "Badminton string tension: a practical guide",
     href: "/guides/string-tension/",
     kind: "guide",
     summary: "How tension changes feel, power, and control by skill level.",

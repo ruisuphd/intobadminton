@@ -4,7 +4,7 @@ import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage"
 
 export const metadata: Metadata = editorialPageMetadata({
   path: "/best/doubles-rackets/",
-  title: "Best Doubles Badminton Rackets 2026",
+  title: "Best badminton rackets for doubles (2026)",
   description:
     "Six doubles badminton rackets ranked for front-court speed, defensive recovery, and rear-court continuity — Yonex 88S Pro, Nanoflare 1000Z, Auraspeed HS Plus.",
 });

@@ -13,7 +13,7 @@ const articles = JSON.parse(
 const GUIDE_ENTRIES = [
   {
     path: "/guides/string-tension/",
-    title: "Badminton string tension guide",
+    title: "Badminton string tension: a practical guide",
     description:
       "How tension changes feel, power, and control by skill level.",
     updatedAt: "2026-05-24",

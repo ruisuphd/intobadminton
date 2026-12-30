@@ -4,7 +4,7 @@ import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage"
 
 export const metadata: Metadata = editorialPageMetadata({
   path: "/best/shuttles/",
-  title: "Best Badminton Shuttles 2026 — AS-50, Carbonsonic, RSL",
+  title: "Best badminton shuttles (2026)",
   description:
     "Six badminton shuttles ranked by flight consistency, durability, and cost per rally — Yonex AS-50, Victor Carbonsonic MAX, and four RSL tournament picks.",
 });

@@ -43,6 +43,11 @@ export const homePopularSearches: HomePopularSearch[] = [
   { label: "Spot fake rackets — authenticity check", href: "/guides/equipment-authenticity/", tag: "Authenticity" },
   { label: "Glossary — 4U, head-heavy, T-throat explained", href: "/guides/glossary/", tag: "Glossary" },
   {
+    label: "Badminton rules explained",
+    href: "/review/badminton-rules-explained/",
+    tag: "Rules",
+  },
+  {
     label: "3×15 scoring from 4 January 2027",
     href: "/review/badminton-3x15-scoring-explained/",
     tag: "Rules",
@@ -89,6 +94,8 @@ const POPULAR_SEARCH_OFFLINE_DESCRIPTIONS: Record<string, string> = {
     "Precached — homepage popular-search flagship speed racket review.",
   "/review/yonex-tour-series-buying-guide/":
     "Precached — homepage popular-search Tour vs Pro value guide.",
+  "/review/badminton-rules-explained/":
+    "Precached — homepage popular-search badminton rules guide.",
   "/review/badminton-3x15-scoring-explained/":
     "Precached — homepage popular-search 3×15 scoring explainer.",
 };

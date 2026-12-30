@@ -13,7 +13,7 @@ const DESCRIPTION =
 
 export const metadata: Metadata = editorialPageMetadata({
   path: PATH,
-  title: "Badminton gear refresh checklist",
+  title: HEADLINE,
   description: DESCRIPTION,
 });
 

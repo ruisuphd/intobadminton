@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Yonex Astrox 99 Pro vs Li-Ning Halbertec 9000 Power — two singles attack flagships from rival brands. Which to pick based on shaft tier, build feel, and resale.",
   alternates: pageAlternates("/compare-guides/astrox-99-pro-vs-halbertec-9000-power/"),
   openGraph: {
-    title: "Astrox 99 Pro vs Halbertec 9000 Power — Yonex or Li-Ning for singles attack?",
+    title: "Yonex Astrox 99 Pro vs Li-Ning Halbertec 9000 Power",
     description:
       "Two rival flagships compared on shaft tier, build feel, source authority, and amateur resale liquidity.",
     url: "/compare-guides/astrox-99-pro-vs-halbertec-9000-power/",

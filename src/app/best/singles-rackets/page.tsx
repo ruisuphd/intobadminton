@@ -4,7 +4,7 @@ import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage"
 
 export const metadata: Metadata = editorialPageMetadata({
   path: "/best/singles-rackets/",
-  title: "Best Singles Badminton Rackets 2026",
+  title: "Best badminton rackets for singles (2026)",
   description:
     "Six singles badminton rackets ranked for full-court coverage, smash continuity, and recovery — Arcsaber 11 Pro, Astrox 99 Pro, Halbertec 9000 Power.",
 });

@@ -13,7 +13,7 @@ const DESCRIPTION =
 
 export const metadata: Metadata = editorialPageMetadata({
   path: PATH,
-  title: "String feel vs durability",
+  title: HEADLINE,
   description: DESCRIPTION,
 });
 

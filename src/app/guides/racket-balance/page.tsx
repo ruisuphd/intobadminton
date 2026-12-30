@@ -13,7 +13,7 @@ const DESCRIPTION =
 
 export const metadata: Metadata = editorialPageMetadata({
   path: PATH,
-  title: "Badminton racket balance and shaft flex",
+  title: HEADLINE,
   description: DESCRIPTION,
 });
 

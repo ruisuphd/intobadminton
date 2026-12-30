@@ -13,12 +13,12 @@ import { defaultOgImages } from "@/lib/og";
 import { articleJsonLd } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-  title: "Yonex vs Victor vs Li-Ning — Best Brand?",
+  title: "Yonex vs Victor vs Li-Ning: which is best?",
   description:
     "Comparison of Yonex, Victor, and Li-Ning badminton gear by model fit, source status, region, role, and budget — pick by your game, not by the badge.",
   alternates: pageAlternates("/compare-guides/yonex-victor-li-ning/"),
   openGraph: {
-    title: "Yonex vs Victor vs Li-Ning — Best Brand?",
+    title: "Yonex vs Victor vs Li-Ning: which is best?",
     description:
       "The three flagship badminton brands compared by strength, region, role fit, and price tier.",
     url: "/compare-guides/yonex-victor-li-ning/",

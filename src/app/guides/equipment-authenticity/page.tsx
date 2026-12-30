@@ -17,7 +17,7 @@ import { GuideH2 } from "@/components/GuideH2";
 
 export const metadata: Metadata = editorialPageMetadata({
   path: "/guides/equipment-authenticity/",
-  title: "Badminton Racket Authenticity Check",
+  title: authenticityGuide.title,
   description:
     "Check whether a Yonex, Victor, or Li-Ning racket is genuine before you buy — per-brand official-source guidance, red flags, and counterfeit-response steps.",
 });

@@ -13,7 +13,7 @@ const DESCRIPTION =
 
 export const metadata: Metadata = editorialPageMetadata({
   path: PATH,
-  title: "Doubles court roles in badminton",
+  title: HEADLINE,
   description: DESCRIPTION,
 });
 

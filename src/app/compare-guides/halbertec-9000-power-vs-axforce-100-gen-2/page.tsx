@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Halbertec 9000 Power vs AxForce 100 Gen 2 — two Li-Ning attack flagships compared. Which is the right Li-Ning upgrade for singles smash specialists.",
   alternates: pageAlternates("/compare-guides/halbertec-9000-power-vs-axforce-100-gen-2/"),
   openGraph: {
-    title: "Halbertec 9000 Power vs AxForce 100 Gen 2 — Li-Ning attack flagships compared",
+    title: "Li-Ning Halbertec 9000 Power vs AxForce 100 Gen 2",
     description:
       "Two Li-Ning singles attack flagships compared by frame profile, shaft feel, and amateur fit.",
     url: "/compare-guides/halbertec-9000-power-vs-axforce-100-gen-2/",

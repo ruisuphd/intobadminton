@@ -106,7 +106,7 @@ export default function AuthenticityCheckerToolPage() {
 
         <header className="mt-6">
           <h1 className="text-display text-[var(--text)]">
-            Badminton racket authenticity checker
+            Badminton racket authenticity checker — 5-step counterfeit triage tool
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-[var(--color-muted)]">
             Counterfeit risk for high-end Yonex, Victor and Li-Ning rackets is

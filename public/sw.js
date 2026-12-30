@@ -15,7 +15,7 @@
  */
 // Bump CACHE_VERSION whenever the offline shell HTML or PRECACHE_URLS change
 // so installed clients pick up the new copy on the next activate.
-const CACHE_VERSION = "ib-v50";
+const CACHE_VERSION = "ib-v51";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const HTML_CACHE = `${CACHE_VERSION}-html`;
 
@@ -149,6 +149,7 @@ const PRECACHE_URLS = [
   // only add shells that are not already listed (cache.addAll rejects
   // duplicate URLs and would leave the SW cache empty).
   "/review/badminton-string-selector/",
+  "/review/badminton-rules-explained/",
   "/review/badminton-3x15-scoring-explained/",
 ];
 

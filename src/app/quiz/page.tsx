@@ -4,7 +4,7 @@ import Link from "next/link";
 import { QuizFunnel } from "./QuizFunnel";
 
 export const metadata: Metadata = {
-  title: "Badminton Equipment Finder — Personalised Picks",
+  title: "Find the badminton equipment that fits how you actually play",
   description:
     "Answer five questions about your level, style, body, and budget. Get racket, string, shoe, and bag picks with transparent fit scoring. No signup.",
   alternates: pageAlternates("/quiz/"),

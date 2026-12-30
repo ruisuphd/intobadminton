@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Nanoflare 800 Pro vs Auraspeed HS Plus — mid-flagship speed rackets compared. Drive speed, swing weight, and source-authority confidence.",
   alternates: pageAlternates("/compare-guides/nanoflare-800-pro-vs-auraspeed-hs-plus/"),
   openGraph: {
-    title: "Nanoflare 800 Pro vs Auraspeed HS Plus — mid-flagship speed compared",
+    title: "Yonex Nanoflare 800 Pro vs Victor Auraspeed HS Plus",
     description:
       "Two head-light mid-flagship rackets compared by source authority, swing feel, and doubles role.",
     url: "/compare-guides/nanoflare-800-pro-vs-auraspeed-hs-plus/",
