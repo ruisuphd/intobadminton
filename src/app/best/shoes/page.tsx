@@ -4,7 +4,7 @@ import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage"
 
 export const metadata: Metadata = editorialPageMetadata({
   path: "/best/shoes/",
-  title: "Best badminton shoes (2026)",
+  title: "Best badminton shoes (2027)",
   description:
     "Six badminton shoes ranked by stability, cushioning, fit width, and weight feel — picks for narrow, regular, and wide feet, and for ankle recovery.",
 });
@@ -12,7 +12,7 @@ export const metadata: Metadata = editorialPageMetadata({
 const config: BestPicksConfig = {
   slug: "shoes",
   breadcrumbLabel: "Shoes",
-  title: "Best badminton shoes (2026)",
+  title: "Best badminton shoes (2027)",
   dek: "The shoe matters more than the racket. Six picks ranked by stability, fit width, cushioning, and how they actually feel during a side lunge — not how they look in a photo.",
   productSchemaCategory: "Shoes",
   intro: {

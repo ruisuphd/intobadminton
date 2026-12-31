@@ -3,7 +3,7 @@ import { pageAlternates } from "@/lib/metadata";
 import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage";
 
 export const metadata: Metadata = {
-  title: "Best badminton rackets under $150 (2026)",
+  title: "Best badminton rackets under $150 (2027)",
   description:
     "Six club-budget badminton rackets under $150 — Yonex Play/Game/Tour steps, AxForce 70, and Nanoflare 700 Game. Original picks, not a price-sorted dump.",
   alternates: pageAlternates("/best/rackets-under-150/"),
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export const bestPicksConfig: BestPicksConfig = {
   slug: "rackets-under-150",
   breadcrumbLabel: "Rackets under $150",
-  title: "Best badminton rackets under $150 (2026)",
+  title: "Best badminton rackets under $150 (2027)",
   dek: "The useful money in this band is not a discounted flagship — it is a Play, Game, or Tour frame you can load for a full club night. Six hand-picked steps up from the sub-$100 list, each with a reason to skip it.",
   productSchemaCategory: "BadmintonRacket",
   intro: {

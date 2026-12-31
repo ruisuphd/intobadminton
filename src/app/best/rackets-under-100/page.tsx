@@ -3,7 +3,7 @@ import { pageAlternates } from "@/lib/metadata";
 import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage";
 
 export const metadata: Metadata = {
-  title: "Best badminton rackets under $100 (2026)",
+  title: "Best badminton rackets under $100 (2027)",
   description:
     "Six honest badminton rackets under $100 — Yonex Play tiers, Nanoray Light 70i, Victor Thruster SR, and Li-Ning AxForce 10. Original analysis, not a price-sorted dump.",
   alternates: pageAlternates("/best/rackets-under-100/"),
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const config: BestPicksConfig = {
   slug: "rackets-under-100",
   breadcrumbLabel: "Rackets under $100",
-  title: "Best badminton rackets under $100 (2026)",
+  title: "Best badminton rackets under $100 (2027)",
   dek: "Budget frames that still teach good habits — not the cheapest graphite on a marketplace sort. Every pick is under $100 MSRP with a clear trade-off versus spending $150–220 on a club frame.",
   productSchemaCategory: "BadmintonRacket",
   intro: {
@@ -119,7 +119,7 @@ const config: BestPicksConfig = {
   ],
   faqs: [
     {
-      q: "Is a $100 cap realistic in 2026?",
+      q: "Is a $100 cap realistic in 2027?",
       a: "Yes for new Play-tier and entry Victor/Li-Ning models. Flagship Yonex/Victor/Li-Ning frames sit $180–320; this list deliberately excludes them. Check local MAP and bundle deals — some shops sell Play tiers under MSRP.",
     },
     {

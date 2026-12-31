@@ -112,7 +112,7 @@
       "us",
       "uk"
     ],
-    "officialSourceUrl": "https://corp.asics.com/en/press/article/move-with-more-power-with-the-blast-fftm-3",
+    "officialSourceUrl": "https://www.asics.com/us/en-us/blast-ff-3/p/ANA_20041038054.html",
     "lastVerifiedAt": "2026-05-21",
     "verificationStatus": "official_verified",
     "minRecommendedLevel": "club",
@@ -3063,7 +3063,7 @@
       "uk",
       "us"
     ],
-    "officialSourceUrl": "https://li-ningfamily.com/products/1000-li-ning/3446-badminton-racket---halbertec-9000/",
+    "officialSourceUrl": "https://www.liningtw.com/products/aypu021",
     "lastVerifiedAt": "2026-05-09",
     "verificationStatus": "needs_review",
     "minRecommendedLevel": "club",
@@ -3074,7 +3074,7 @@
       "control_speed_hybrid"
     ],
     "sourceUrls": [
-      "https://li-ningfamily.com/products/1000-li-ning/3446-badminton-racket---halbertec-9000/",
+      "https://www.liningtw.com/products/aypu021",
       "https://bbs.badmintoncn.com/"
     ],
     "editorNote": "Li-Ning's repositioning of the Halbertec line toward speed: thinner / lighter frame than 8000, stiffer shaft, faster swing. Marketed as 'control king'.",
@@ -3384,7 +3384,7 @@
       "sg",
       "jp"
     ],
-    "officialSourceUrl": "https://mys.mizuno.com/products/altius-n-feel-unstrung",
+    "officialSourceUrl": "https://jpn.mizuno.com/badminton/shop/products/Nfeel",
     "lastVerifiedAt": "2026-05-17",
     "verificationStatus": "needs_review",
     "minRecommendedLevel": "recreational",
@@ -5383,7 +5383,7 @@
       "first_overgrip"
     ],
     "sourceUrls": [
-      "https://www.yonex.com/badminton/accessories/super-grap-ac102"
+      "https://www.yonex.com/products/super-grap-3-wraps"
     ],
     "editorNote": "The default overgrip in club bags worldwide. Soft, tacky, balanced thickness. AC102C is the 3-pack consumer SKU.",
     "reviewCount": 0,
@@ -5427,7 +5427,7 @@
       "frequent_replace"
     ],
     "sourceUrls": [
-      "https://www.yonex.com/badminton/accessories/super-grap-ac102ex"
+      "https://www.yonex.com/products/super-grap-30-wraps"
     ],
     "editorNote": "30-piece bulk version of Super Grap. Per-grip cost drops vs AC102C. Same product as AC102C otherwise.",
     "reviewCount": 0,
@@ -5504,7 +5504,7 @@
       "humid_climate"
     ],
     "sourceUrls": [
-      "https://www.yonex.com/badminton/accessories/towel-grip-ac108ex"
+      "https://www.yonex.com/products/towel-grip"
     ],
     "editorNote": "Towelling-style grip; high sweat absorption and thicker handle feel. Wears faster than synthetic; replace more often.",
     "reviewCount": 0,
@@ -5578,7 +5578,7 @@
       "secure_under_sweat"
     ],
     "sourceUrls": [
-      "https://www.yonex.com/badminton/accessories/strong-grap-ac130ex"
+      "https://www.yonex.com/products/strong-grap-3-wraps"
     ],
     "editorNote": "Tackier than Super Grap; some players love it, others find it sticks too much in heat. Try a 3-pack before committing.",
     "reviewCount": 0,
@@ -5746,7 +5746,7 @@
     "editorNote": "Control-first all-round frame; strong baseline for advanced club players.",
     "reviewCount": 0,
     "image": {
-      "url": "https://www.yonex.com/media/catalog/product/a/r/arc11-p.png?quality=80&bg-color=248,248,248,0.75&fit=bounds&height=819&width=600&canvas=600:819",
+      "url": "https://www.yonex.com/cdn/shop/files/arc11-p_bfaf2f33-46ee-4f80-8335-c6adb375494b.png?v=1787870171",
       "source": "yonex",
       "credit": "Image: Yonex (yonex.com)",
       "alt": "Yonex Arcsaber 11 Pro badminton racket",
@@ -5959,7 +5959,7 @@
       "budget_feathered"
     ],
     "sourceUrls": [
-      "https://www.yonex.com/badminton/shuttlecocks/aerosensa-10"
+      "https://www.yonex.com/products/aerosensa-10"
     ],
     "editorNote": "Entry-level feathered shuttle. Good for newer players who want feather feel without AS-30+ pricing.",
     "reviewCount": 0,
@@ -6001,7 +6001,7 @@
       "high_volume_drilling"
     ],
     "sourceUrls": [
-      "https://www.yonex.com/badminton/shuttlecocks/aerosensa-20"
+      "https://www.yonex.com/products/aerosensa-20"
     ],
     "editorNote": "Common practice-grade shuttle for clubs and academies. Slightly less consistent than AS-30 but durable.",
     "reviewCount": 0,
@@ -6044,7 +6044,7 @@
       "value_tournament_feel"
     ],
     "sourceUrls": [
-      "https://www.yonex.com/badminton/shuttlecocks/aerosensa-30"
+      "https://www.yonex.com/products/aerosensa-30"
     ],
     "editorNote": "Mid-tier feathered shuttle popular for serious club training. Good cost-per-rally compared to AS-40/50.",
     "reviewCount": 0,
@@ -6089,7 +6089,7 @@
       "consistent_flight"
     ],
     "sourceUrls": [
-      "https://www.yonex.com/badminton/shuttlecocks/aerosensa-40"
+      "https://www.yonex.com/products/aerosensa-40"
     ],
     "editorNote": "Reliable tournament shuttle one tier below AS-50. Common at national and regional events.",
     "reviewCount": 0,
@@ -6134,7 +6134,7 @@
       "premium_feel"
     ],
     "sourceUrls": [
-      "https://www.yonex.com/badminton/shuttlecocks/aerosensa-50"
+      "https://www.yonex.com/products/aerosensa-50"
     ],
     "editorNote": "Yonex's top tournament shuttle. BWF-approved and used in pro events. Verify exact SKU/region before affiliate use; speed code varies by climate.",
     "reviewCount": 0,
@@ -6596,7 +6596,7 @@
     "editorNote": "Founder firsthand (Rui, Div 4 IE): feels heavier than the 88D Pro. For most players, just go for the Pro version — the Tour's added swing weight isn't an upgrade unless you specifically want the heavier feel.",
     "reviewCount": 0,
     "image": {
-      "url": "https://www.yonex.com/media/catalog/product/3/a/3ax88d-t_076-1_02.png?quality=80&bg-color=248,248,248,0.75&fit=bounds&height=819&width=600&canvas=600:819",
+      "url": "https://us.yonex.com/cdn/shop/files/3ax88d-t_076-1_02.png?v=1738288178",
       "source": "yonex",
       "credit": "Image: Yonex (yonex.com)",
       "alt": "Yonex Astrox 88D Tour 2024 badminton racket",
@@ -7222,7 +7222,7 @@
       "tournament_use"
     ],
     "sourceUrls": [
-      "https://www.yonex.com/badminton/footwear/power-cushion-eclipsion-z3",
+      "https://www.yonex.com/products/power-cushion-eclipsion-z-3rd-gen",
       "https://bbs.badmintoncn.com/"
     ],
     "editorNote": "Yonex's premium tournament shoe. Power Cushion+ midsole with a Power Carbon midfoot bridge gives a firm, responsive ground feel — distinct from the soft-bounce 65 Z3 / Comfort Z3. ~351g per shoe (size 42, 3E last) with strong arch support and a forefoot-extended dynamic carbon plate. Best for heavier players or extended tournament play where rebound consistency matters more than the lightest swing. Upgrade the insole for full benefit.",
@@ -7567,7 +7567,7 @@
       }
     ],
     "image": {
-      "url": "https://www.yonex.com/media/catalog/product/n/a/nanoflare_1000_z.png?quality=80&bg-color=248,248,248,0.75&fit=bounds&height=819&width=600&canvas=600:819",
+      "url": "https://www.yonex.com/cdn/shop/files/NF1000Z_Lightning_Yellow_1_ac012114-cd90-4ab2-86f9-49c156e30491.jpg?v=1787870334",
       "source": "yonex",
       "credit": "Image: Yonex (yonex.com)",
       "alt": "Yonex Nanoflare 1000 Z badminton racket",
@@ -7634,7 +7634,7 @@
       }
     ],
     "image": {
-      "url": "https://www.yonex.com/media/catalog/product/a/l/all_2nf-700g_343-1.jpg?quality=80&bg-color=248,248,248,0.75&fit=bounds&height=819&width=600&canvas=600:819",
+      "url": "https://www.yonex.com/cdn/shop/files/2NF-700G_Midnight_Purple_2_f0bcf587-df9a-44d1-92ca-b58d4b12e327.jpg?v=1787870337",
       "source": "yonex",
       "credit": "Image: Yonex (yonex.com)",
       "alt": "Yonex Nanoflare 700 Game badminton racket",
@@ -7821,7 +7821,7 @@
     "editorNote": "First-generation Nanoflare 800 Pro — head-light speed frame designed for fast-flat doubles exchanges and defensive recovery. Stiff shaft rewards clean drives and quick block returns; less forgiving than the Nanoflare 700 line on rear-court power. The 2024 New Color refresh (yy-nanoflare-800-pro-2024) is the better buy for new purchases.",
     "reviewCount": 0,
     "image": {
-      "url": "https://www.yonex.com/media/catalog/product/a/l/all_nf-800p_269-1.png?quality=80&bg-color=248,248,248,0.75&fit=bounds&height=819&width=600&canvas=600:819",
+      "url": "https://www.yonex.com/cdn/shop/files/NF-800P_Deep_Green_1_5df7eb64-d69d-4c6c-94c6-9b4cc9e93eaa.png?v=1787870341",
       "source": "yonex",
       "credit": "Image: Yonex (yonex.com)",
       "alt": "Yonex Nanoflare 800 Pro badminton racket",
@@ -7897,7 +7897,7 @@
       }
     ],
     "image": {
-      "url": "https://www.yonex.com/media/catalog/product/a/l/all_nf-800p_269-1.png?quality=80&bg-color=248,248,248,0.75&fit=bounds&height=819&width=600&canvas=600:819",
+      "url": "https://www.yonex.com/cdn/shop/files/NF-800P_Deep_Green_1_5df7eb64-d69d-4c6c-94c6-9b4cc9e93eaa.png?v=1787870341",
       "source": "yonex",
       "credit": "Image: Yonex (yonex.com) — current 2024 colourway",
       "alt": "Yonex Nanoflare 800 Pro 2024 badminton racket",
@@ -7941,7 +7941,7 @@
       "uk",
       "us"
     ],
-    "officialSourceUrl": "https://www.yonex.com/nanoflare",
+    "officialSourceUrl": "https://www.yonex.com/collections/nanoflare",
     "lastVerifiedAt": "2026-05-19",
     "verificationStatus": "editor_verified",
     "minRecommendedLevel": "club",
@@ -7952,7 +7952,7 @@
       "counterattack"
     ],
     "sourceUrls": [
-      "https://www.yonex.com/nanoflare"
+      "https://www.yonex.com/collections/nanoflare"
     ],
     "editorNote": "Tour-tier of the Nanoflare 800 Pro family. Inherits 800 Pro DNA at lower price; strong speed-attack value for doubles.",
     "reviewCount": 0
@@ -8189,7 +8189,7 @@
       "doubles"
     ],
     "sourceUrls": [
-      "https://www.yonex.com/badminton/shoes"
+      "https://www.yonex.com/collections/badminton-shoes"
     ],
     "editorNote": "Standard-width version of the 65 Z platform. Note: documented toe-crack reports led to community search for alternatives like Li-Ning Bladesabre 2 Pro and Bonny WuQue 088.",
     "reviewCount": 0

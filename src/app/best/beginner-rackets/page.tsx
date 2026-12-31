@@ -4,7 +4,7 @@ import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage"
 
 export const metadata: Metadata = editorialPageMetadata({
   path: "/best/beginner-rackets/",
-  title: "Best badminton rackets for beginners (2026)",
+  title: "Best badminton rackets for beginners (2027)",
   description:
     "Six forgiving badminton rackets for beginners — Nanoflare 700 Play, Astrox 77 Play, Arcsaber 7 Pro, DriveX 8S, Astrox 77 Pro, Mizuno Altius N-Feel.",
 });
@@ -12,7 +12,7 @@ export const metadata: Metadata = editorialPageMetadata({
 const config: BestPicksConfig = {
   slug: "beginner-rackets",
   breadcrumbLabel: "Beginner rackets",
-  title: "Best badminton rackets for beginners (2026)",
+  title: "Best badminton rackets for beginners (2027)",
   dek: "Six rackets that actually help a new player improve. Picked by shaft flex, weight, balance, and budget — not by marketing language.",
   productSchemaCategory: "BadmintonRacket",
   intro: {

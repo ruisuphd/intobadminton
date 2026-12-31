@@ -125,7 +125,7 @@ export function LocalizedHome({ locale }: { locale: SiteLocale }) {
       <section className="hero-decoration relative overflow-hidden pt-16 pb-12 lg:pt-24 lg:pb-16">
         <div className="layout-band relative max-w-6xl">
           <div className="max-w-2xl">
-            <span className="eyebrow">Reviews and equipment finder · 2026</span>
+            <span className="eyebrow">Reviews and equipment finder · 2027</span>
             <h1 className="text-display mt-4 text-[var(--text)]">
               {copy.home.title}
             </h1>
@@ -198,7 +198,7 @@ export function LocalizedHome({ locale }: { locale: SiteLocale }) {
                 Standard badminton games go to 15
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-[var(--color-muted)]">
-                Until that Monday, club games are still first to 21. The
+                Through 3 January 2027, club games are still first to 21. The
                 explainer covers the 15-point game, the interval at 8, and the
                 21-point option a league can still agree in advance.
               </p>

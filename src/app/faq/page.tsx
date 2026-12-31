@@ -90,7 +90,7 @@ const FAQS: { category: string; items: { q: string; a: string }[] }[] = [
     items: [
       {
         q: "When do badminton games go to 15 points?",
-        a: "From Monday 4 January 2027, the standard BWF game is first to 15, with a two-point lead from 14-all and a win on the 21st point at 20-all. Until that Monday, the standard game is still first to 21. Clubs, leagues, and domestic competitions can still agree 21-point games in advance. Use the 3×15 scoring explainer linked at the top of this page for the full sourced rules.",
+        a: "From Monday 4 January 2027, the standard BWF game is first to 15, with a two-point lead from 14-all and a win on the 21st point at 20-all. Through 3 January 2027, the standard game is still first to 21. Clubs, leagues, and domestic competitions can still agree 21-point games in advance. Use the 3×15 scoring explainer linked at the top of this page for the full sourced rules.",
       },
       {
         q: "Is 15–14 enough to win a game to 15?",
