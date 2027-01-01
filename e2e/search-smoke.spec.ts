@@ -36,6 +36,29 @@ test("header search navigates to results page", async ({ page }) => {
   await expect(page.getByRole("link", { name: /string tension/i }).first()).toBeVisible();
 });
 
+test("site search suggestion links run the query", async ({ page }) => {
+  await page.goto("/search/");
+  await page.getByRole("link", { name: /^line call$/ }).click();
+  await expect(page).toHaveURL(/\/search\/\?q=line(%20|\+)call/);
+  await expect(
+    page.getByPlaceholder("Search reviews, guides, tools…")
+  ).toHaveValue("line call");
+  await expect(
+    page.getByRole("link", { name: /Automated line calls explained/i }).first()
+  ).toBeVisible();
+});
+
+test("tools filter keeps review cards out of tool results", async ({ page }) => {
+  await page.goto("/search/?q=score");
+  await page.getByRole("button", { name: /^Tools$/ }).click();
+  await expect(
+    page.getByRole("link", { name: /Badminton score checker/i }).first()
+  ).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: /Kumpoo JS-63 Sound Boom string review/i })
+  ).toHaveCount(0);
+});
+
 test("site search tolerates common typos", async ({ page }) => {
   await page.goto("/search/?q=badmintn%20string%20tenson");
 

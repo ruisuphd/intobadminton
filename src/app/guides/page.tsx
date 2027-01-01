@@ -142,6 +142,14 @@ export function GuidesShell({ locale = "en" }: { locale?: SiteLocale }) {
             >
               3×15 scoring from 4 January 2027
             </Link>
+            {" "}
+            and{" "}
+            <Link
+              href={localized("/review/badminton-automated-line-call-system-explained/")}
+              className="text-[var(--color-accent)] underline"
+            >
+              automated line calls
+            </Link>
             .
           </p>
         </header>

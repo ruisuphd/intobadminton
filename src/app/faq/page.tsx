@@ -100,6 +100,10 @@ const FAQS: { category: string; items: { q: string; a: string }[] }[] = [
         q: "When do players change ends in a 15-point match?",
         a: "Players still change ends after the first game, and after the second if a third is needed. In the third game they change when a side first scores 8, not 11. The mid-game interval of not more than 60 seconds also starts when the leading score reaches 8.",
       },
+      {
+        q: "Can I challenge a line call if the court uses ALCS?",
+        a: "No. On a court where BWF's Automated Line Call System is in operation, the system makes the in-or-out decision, a player may not challenge it, and the umpire may not overrule it. Club courts without ALCS still use the ordinary line-call Laws. The sourced reading is in the automated line calls explainer.",
+      },
     ],
   },
   {
@@ -205,8 +209,15 @@ export default function FaqPage() {
                   className="text-[var(--color-accent)] underline"
                 >
                   3×15 scoring explainer
-                </Link>{" "}
-                or check a live score with the{" "}
+                </Link>
+                , the{" "}
+                <Link
+                  href="/review/badminton-automated-line-call-system-explained/"
+                  className="text-[var(--color-accent)] underline"
+                >
+                  automated line calls explainer
+                </Link>
+                , or check a live score with the{" "}
                 <Link
                   href="/tools/scoring-checker/"
                   className="text-[var(--color-accent)] underline"

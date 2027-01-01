@@ -125,4 +125,5 @@ export const PRECACHE_ASSERT_PATHS = [
   "/review/badminton-string-selector/",
   "/review/badminton-rules-explained/",
   "/review/badminton-3x15-scoring-explained/",
+  "/review/badminton-automated-line-call-system-explained/",
 ] as const;

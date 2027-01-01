@@ -68,8 +68,9 @@ export default function ScoringCheckerPage() {
             games to 21 until 3 January 2027, and games to 15 from 4 January
             2027. It reports whether the game is over, whether the 60-second
             interval is allowed, and whether the third game has reached the
-            change of ends. You can copy a link to the score you entered. For
-            the full sourced rules, read{" "}
+            change of ends. Point buttons add a rally, and the checker can show
+            which service court the next serve starts from. You can copy a link
+            to the score you entered. For the full sourced rules, read{" "}
             <Link
               href="/review/badminton-3x15-scoring-explained/"
               className="text-[var(--color-accent)] underline"

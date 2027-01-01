@@ -33,6 +33,7 @@ export function indexableExplainerGuides(): ExplainerGuideCard[] {
   const pinOrder = [
     "badminton-3x15-scoring-explained",
     "badminton-rules-explained",
+    "badminton-automated-line-call-system-explained",
   ];
 
   return cards.sort((a, b) => {

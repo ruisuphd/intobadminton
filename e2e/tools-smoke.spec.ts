@@ -29,3 +29,20 @@ test("score checker opens a shared 15-point score", async ({ page }) => {
   await expect(page.getByLabel("Side B")).toHaveValue("14");
   await expect(page.getByText(/not by two/i)).toBeVisible();
 });
+
+test("score checker adds a rally and shows the service court", async ({
+  page,
+}) => {
+  await page.goto("/tools/scoring-checker/?format=15&game=1&a=0&b=0");
+
+  await page.getByRole("button", { name: /Side A serving/i }).click();
+  await expect(
+    page.getByText(/Side A is serving.*right service court/i)
+  ).toBeVisible();
+
+  await page.getByRole("button", { name: /Point to A/i }).click();
+  await expect(page.getByLabel("Side A")).toHaveValue("1");
+  await expect(
+    page.getByText(/Side A is serving.*left service court/i)
+  ).toBeVisible();
+});

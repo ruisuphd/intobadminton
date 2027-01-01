@@ -139,6 +139,8 @@ function routeFrequency(path: string): "weekly" | "monthly" {
   if (path.startsWith("/best/") || path.startsWith("/guides/")) return "weekly";
   if (path.startsWith("/compare-guides/")) return "monthly";
   if (path === "/review/badminton-3x15-scoring-explained/") return "weekly";
+  if (path === "/review/badminton-automated-line-call-system-explained/")
+    return "weekly";
   if (path === "/tools/scoring-checker/") return "weekly";
   if (path.startsWith("/review/") && path !== "/review/") return "monthly";
   return "monthly";

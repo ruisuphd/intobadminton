@@ -1,10 +1,12 @@
 import { describe, expect, it } from "vitest";
 import {
+  canAwardRally,
   checkBadmintonScore,
   defaultScoringFormat,
   isLegalScore,
   parseScoringCheckerQuery,
   scoringCheckerQueryString,
+  serviceCourtForScore,
 } from "@/lib/scoring-checker";
 
 describe("scoring-checker", () => {
@@ -86,9 +88,21 @@ describe("scoring-checker", () => {
       game: 3,
       scoreA: 14,
       scoreB: 14,
+      servingSide: null,
     });
     expect(scoringCheckerQueryString(parsed)).toBe(
       "format=15&game=3&a=14&b=14"
+    );
+  });
+
+  it("keeps the serving side on a shared score link", () => {
+    const parsed = parseScoringCheckerQuery(
+      new URLSearchParams("format=15&game=1&a=8&b=7&serve=B"),
+      new Date("2027-01-04T00:00:00Z")
+    );
+    expect(parsed.servingSide).toBe("B");
+    expect(scoringCheckerQueryString(parsed)).toBe(
+      "format=15&game=1&a=8&b=7&serve=B"
     );
   });
 
@@ -102,7 +116,19 @@ describe("scoring-checker", () => {
       game: 1,
       scoreA: 0,
       scoreB: 0,
+      servingSide: null,
     });
+  });
+
+  it("puts an even serving score on the right court and an odd score on the left", () => {
+    expect(serviceCourtForScore(0)).toBe("right");
+    expect(serviceCourtForScore(8)).toBe("right");
+    expect(serviceCourtForScore(7)).toBe("left");
+  });
+
+  it("refuses a rally after the game is already over", () => {
+    expect(canAwardRally("15", 15, 13, "A")).toBe(false);
+    expect(canAwardRally("15", 14, 14, "A")).toBe(true);
   });
 
   it("does not end a 15-point game at 15–14", () => {

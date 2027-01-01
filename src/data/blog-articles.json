@@ -264,6 +264,127 @@
     ]
   },
   {
+    "slug": "badminton-automated-line-call-system-explained",
+    "updatedAt": "2027-01-01",
+    "title": "Automated line calls explained: what ALCS decides, and what club nights still call by hand",
+    "dek": "What BWF Section 4.1.9 says when an Automated Line Call System is on court: the system makes the in or out call, players cannot challenge it, and club courts without ALCS still use the ordinary line-call Laws.",
+    "verdict": "On a court where ALCS is in operation, the system decides whether the shuttle landed in or out. Players may not challenge that decision, and the umpire may not overrule it. If the system cannot decide, the umpire decides, and a let is played only if the umpire also cannot decide. Most club nights do not have ALCS, so those matches still depend on players, or on line judges where they are appointed.",
+    "comparison": {
+      "caption": "Line-call systems in the BWF statutes. Instant Review is Section 4.1.8, in force 11 November 2023, Version 2.1. ALCS is Section 4.1.9. The statutes page lists Section 4.1.9 as effective 1 January 2027. The 2025 Laws still describe a line judge. The Laws marked effective 4 January 2027 add ALCS wording, and several of those Law 17 sentences are printed as an experimental variation for BWF sanctioned tournaments until the BWF AGM 2027.",
+      "columns": [
+        "Question",
+        "Instant Review System",
+        "Automated Line Call System"
+      ],
+      "rows": [
+        {
+          "label": "Who makes the first in or out call",
+          "values": [
+            "A line judge, or the umpire if a line judge is not appointed or is unsighted",
+            "The ALCS, on a court where the system is in operation"
+          ]
+        },
+        {
+          "label": "Can a player challenge the call",
+          "values": [
+            "Yes. A player or pair may challenge a line judge's call, or a call or overrule by the umpire",
+            "No. A player may not challenge a decision of the ALCS"
+          ]
+        },
+        {
+          "label": "Failed challenges",
+          "values": [
+            "A player or pair may challenge until two challenges have failed in that game",
+            "There is no challenge, so there is no challenge count"
+          ]
+        },
+        {
+          "label": "Can the umpire overrule the system",
+          "values": [
+            "The umpire may overrule a line judge when it is beyond reasonable doubt that the call is clearly wrong. IRS then decides a valid challenge",
+            "No. An umpire may not overrule a decision of the ALCS"
+          ]
+        },
+        {
+          "label": "If the system cannot decide",
+          "values": [
+            "The umpire may call for a review if the line judge is unsighted and the umpire cannot decide",
+            "The umpire decides in or out. If the umpire also cannot decide, a let is called"
+          ]
+        }
+      ]
+    },
+    "sections": [
+      {
+        "heading": "What ALCS is for",
+        "body": "An Automated Line Call System, shortened to ALCS in the BWF statutes, is a line-call system. It answers one question: did the shuttle land in, or did it land out. It does not score the match, call a service-height fault, or decide a net touch. Those jobs stay with the Laws that already cover service, faults, and lets.\n\nBWF Statutes Section 4.1.9 is the ALCS text. The [statutes page](https://corporate.bwfbadminton.com/statutes/) lists that section as effective 1 January 2027. The PDF currently linked from public statute indexes is [Section 4.1.9, Automated Line Call System](https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1.9%20-%20Automated%20Line%20Call%20System%20-%20Effective%2001%20January%202027%20V1.0.pdf). The filename and the statutes listing use the 1 January 2027 date. The first page of that PDF still prints \"In Force: 11/11/2023 Version 2.1\", which is the same in-force line used on the Instant Review PDF. This page quotes the operative ALCS sentences and treats the statutes listing as the effective-date source.\n\nThe first sentence is narrow on purpose. \"On a court where an Automated Line Call System (ALCS) is in operation, the system shall make all decisions concerning whether a shuttle landed 'in' or 'out'.\" If ALCS is not in operation on that court, this section does not take over the line call. A club hall with no such system is still using the ordinary Laws for in and out."
+      },
+      {
+        "heading": "When the system is in operation",
+        "body": "Section 4.1.9 does not say that every badminton match from 1 January 2027 must use ALCS. It says what happens on a court where ALCS is in operation. That is a court-level condition, not a change to the club scoring rules.\n\nThe Instructions to Technical Officials, effective 23 October 2026, use the same condition. Instruction 2.4.3 says that when an ALCS is in operation, it shall be used to make decisions on all line calls, and it points to Law 17.5.3. Instruction 3.1.2 tells the Referee that appointing line judges applies when an ALCS is not in operation. Instruction 3.2.5.7 adds a practical backup: if an ALCS will be in operation, the Referee shall ensure that the host has an adequate number of back-up, trained line judges available in case the system malfunctions.\n\nThose ITTO sentences matter for tournament officials. They do not turn a Tuesday club session into an ALCS match. If the court has no system in operation, players still call their own lines unless the event has appointed line judges.\n\nThis page does not list which 2027 tournaments will switch ALCS on. The World Tour Regulations PDF marked effective 1 January 2027 does not name ALCS in the text checked for this article. A tournament sheet, or a later BWF notice, is the place to confirm whether a given court has the system."
+      },
+      {
+        "heading": "What players and umpires cannot do",
+        "body": "Two prohibitions sit in the middle of Section 4.1.9. \"A player may not challenge a decision of the ALCS.\" \"An Umpire may not overrule a decision of the ALCS.\"\n\nThat is the practical break from Instant Review. Under IRS, a player who disagrees with a line call can challenge, and a successful challenge reverses the call. Under ALCS, the player's challenge is not available. The umpire also cannot look at the shuttle mark and replace the system's call with a personal call.\n\nThe Vocabulary effective 23 October 2026 gives the umpire a sentence for the first of those moments: \"You may not challenge the decision of the ALCS.\" Two further calls cover a stoppage: \"The ALCS is not working\" and \"The ALCS is now working.\"\n\nNone of this removes the umpire from the match. The umpire still calls faults and lets, still runs the score, and still deals with misconduct. ALCS takes the in-or-out decision on the lines it covers. It does not take the rest of Law 17."
+      },
+      {
+        "heading": "If the system cannot decide, or looks wrong",
+        "body": "Section 4.1.9 has a fallback when the system cannot make a decision. The umpire shall decide if the shuttle landed in or out. If the umpire is unable to do so, a let shall be called, and the text points to Law 17.6.7.\n\nA different path applies if the system gives an inconsistent or obviously incorrect result, or otherwise malfunctions. The umpire shall call the Referee onto court before the start of the next rally. The Referee shall instruct the umpire how to proceed. The Referee's process is written out: contact the ALCS operator to determine what the correct result should have been; if the operator gives a corrected result, instruct the umpire to correct the call using vocabulary 3.4.28; if the operator cannot determine the call, instruct the umpire to play a let using vocabulary 3.4.29.\n\nThe ITTO follows the same split. Instruction 2.5.1 says that when ALCS is in operation and the system is unable to make a decision, the umpire shall make the decision, and if the umpire cannot do so a let shall be called.\n\nThe Laws marked effective 4 January 2027 add matching let wording. Law 14.2.7 lists a let when the ALCS is unable to give a decision and the umpire is also unable to make a decision. Law 17.6.7 says that when ALCS is in operation and the system is unable to give a decision, the umpire shall make the decision or play a let. Through 3 January 2027, the Laws in force are Version 5.0 (2). That 2025 text still says a line judge shall indicate in or out, and it still uses Instant Review for challenges. It does not contain the ALCS sentences."
+      },
+      {
+        "heading": "How this differs from Instant Review",
+        "body": "Instant Review is still a separate statute, Section 4.1.8, in force 11 November 2023, Version 2.1. On a court where IRS is in operation, a player or pair may challenge a line judge's call, or a call or overrule by the umpire. The umpire may also call for a review if the line judge is unsighted and the umpire cannot decide. A player or pair may make challenges until two challenges have failed in that game. A successful challenge does not use up a challenge.\n\nALCS removes that challenge loop on a court where ALCS is in operation. The table at the top of this page sets the two systems side by side. The useful club question is which system, if any, the event has actually switched on. A hall with neither system is not using IRS challenges and is not using ALCS calls. Players still have to agree a close line, or ask the umpire if one is appointed.\n\nIRS and ALCS are not described as running together on the same line call. IRS exists to review a line judge or umpire call. ALCS exists to make the line call. If a tournament still uses line judges and IRS, the IRS text applies. If the court has ALCS in operation, the ALCS text applies."
+      },
+      {
+        "heading": "What the 4 January 2027 Laws add",
+        "body": "The scoring change and the line-call change are separate. Games go to 15 from Monday 4 January 2027. ALCS is listed as effective 1 January 2027. A match can use 21-point games and still have no ALCS. A later match can use 15-point games on a court that still has line judges.\n\nThe [Laws PDF marked effective 4 January 2027](https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1%20-%20Laws%20of%20Badminton%20-%20Effective%2004%20January%202027%20V2.pdf) does mention ALCS. Law 17 says a line judge, where appointed, or the ALCS, if in operation, shall indicate whether a shuttle landed in or out. Law 17.5.3 says that if an ALCS is in operation, the system shall decide whether a shuttle landed in or out, unless an inconsistent or obviously incorrect decision is given, in which case the Referee instructs the umpire how to proceed.\n\nSeveral of those Law 17 sentences are printed under the heading \"Experimental Variation to the Law effective for BWF sanctioned tournaments until BWF AGM 2027.\" That heading is part of the published PDF. It is a reason not to tell a club player that every 2027 match now uses automated calls. The experimental heading ties those variations to BWF sanctioned tournaments, and it gives an end point at the AGM 2027. Section 4.1.9 itself still uses the court-level test: where ALCS is in operation.\n\nScoring, intervals, and the third-game change of ends are covered in [3×15 scoring explained](/review/badminton-3x15-scoring-explained/). Court lines, service height, faults, and ordinary lets are covered in [Badminton rules explained](/review/badminton-rules-explained/)."
+      },
+      {
+        "heading": "What club players should still do",
+        "body": "On a club night, start with the court in front of you. If there is no ALCS and no line judge, the players still have to call the lines they can see, and a shuttle that touches the line of the court in use is in. Law 1.3 does not change because a World Tour court has a camera system.\n\nIf your league appoints line judges, those judges still make the in-or-out call unless the event says ALCS is in operation. Do not refuse a line judge's call by saying that challenges have been abolished. The no-challenge rule is an ALCS rule.\n\nIf you are watching a televised match, wait for the umpire. On an ALCS court the umpire should not invite a challenge, and a player who asks for one can be told that the ALCS decision may not be challenged. If the system fails, the published path is the umpire, then a let if needed, or the Referee if the result looks inconsistent or the system malfunctions.\n\nService courts still follow the score. In singles and doubles, an even serving score, including 0, starts in the right service court, and an odd score starts in the left. The [score checker](/tools/scoring-checker/) can show that court once you mark who is serving. ALCS does not decide who serves."
+      },
+      {
+        "heading": "A mismatch in the official vocabulary numbers",
+        "body": "Section 4.1.9 and the Vocabulary PDF do not use the same numbers for the last two malfunction calls. The ALCS text says a corrected result uses vocabulary 3.4.28, and a let after the operator cannot determine the call uses vocabulary 3.4.29.\n\nThe Vocabulary effective 23 October 2026 prints three ALCS malfunction sentences:\n\n- 3.4.28: \"The ALCS malfunctioned. The correct call is Out.\"\n- 3.4.29: \"The ALCS malfunctioned. The correct call is In.\"\n- 3.4.30: \"The ALCS malfunctioned and no call has registered. Play a Let.\"\n\nOn that reading, 3.4.28 and 3.4.29 are the two corrected calls, and 3.4.30 is the let. Section 4.1.9 still points the let at 3.4.29. This page does not invent a repair. Umpires should use the current official files, and a Referee dealing with a malfunction should follow the Referee instruction in Section 4.1.9. Readers checking the wording themselves should open both PDFs, because the cross-reference and the vocabulary list do not currently match."
+      },
+      {
+        "heading": "Sources",
+        "body": "Primary texts checked on 1 January 2027:\n\n- [BWF statutes](https://corporate.bwfbadminton.com/statutes/), which lists Section 4.1.9 Automated Line Call System as effective 1 January 2027, and still lists Section 4.1.8 Instant Review System.\n- [Section 4.1.9 Automated Line Call System (PDF)](https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1.9%20-%20Automated%20Line%20Call%20System%20-%20Effective%2001%20January%202027%20V1.0.pdf). The operative sentences quoted above are from this file. The PDF header still prints 11/11/2023 Version 2.1.\n- [Section 4.1.8 Instant Review System, 11 November 2023, Version 2.1 (PDF)](https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1.8%20-%20Instant%20Review%20System%20-%2011%20November%202023%20V2.1.pdf).\n- [Instructions to Technical Officials, effective 23 October 2026 (PDF)](https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1.1%20-%20Instructions%20to%20Technical%20Officials%20%28ITTO%29%20-%20Effective%2023%20October%202026%20V1.0.pdf), including instructions 2.4.3, 2.5.1, 3.1.2, and 3.2.5.7.\n- [Vocabulary, effective 23 October 2026 (PDF)](https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1.5%20-%20Vocabulary%20-%20Effective%2023%20October%202026%20V1.0%20%281%29.pdf), calls 3.4.25 to 3.4.30.\n- [Laws of Badminton, Version 2.0, in force 4 January 2027 (PDF)](https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1%20-%20Laws%20of%20Badminton%20-%20Effective%2004%20January%202027%20V2.pdf), Laws 14.2.7, 17.5.3, and 17.6.7, including the experimental-variation headings.\n- [Laws of Badminton, Version 5.0 (2), in force 26 April 2025 (PDF)](https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1%20-%20Laws%20of%20Badminton%20-%2026%20April%202025%20V5.0%20%282%29%20.pdf). Through 3 January 2027 this is the Laws text for line judges and Instant Review.\n- [BWF World Tour Regulations, effective 1 January 2027 (PDF)](https://extranet.bwf.sport/docs/document-system/81/1466/1471/Section%205.2.2%20-%20BWF%20World%20Tour%20Regulations%20-%20Effective%2001%20January%202027%20V1.0%20%281%29.pdf). The text checked for this page does not name ALCS.\n\nThis page is a reading of those files. It is not a substitute for the statute text, the tournament referee, or the event sheet on your court."
+      }
+    ],
+    "cta": "Need a racket, shoes, or strings for the next club night? Try the finder quiz.",
+    "factChecks": [
+      {
+        "claim": "The BWF statutes page lists Section 4.1.9 Automated Line Call System as effective 1 January 2027.",
+        "source": "https://corporate.bwfbadminton.com/statutes/"
+      },
+      {
+        "claim": "On a court where ALCS is in operation, the system shall make all decisions concerning whether a shuttle landed in or out. A player may not challenge a decision of the ALCS. An umpire may not overrule a decision of the ALCS.",
+        "source": "https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1.9%20-%20Automated%20Line%20Call%20System%20-%20Effective%2001%20January%202027%20V1.0.pdf"
+      },
+      {
+        "claim": "If the ALCS is unable to make a decision, the umpire shall decide in or out. If the umpire is unable to do so, a let shall be called.",
+        "source": "https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1.9%20-%20Automated%20Line%20Call%20System%20-%20Effective%2001%20January%202027%20V1.0.pdf"
+      },
+      {
+        "claim": "On a court where Instant Review is in operation, a player or pair may challenge a line judge's call, or a call or overrule by the umpire, until two challenges have failed in that game.",
+        "source": "https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1.8%20-%20Instant%20Review%20System%20-%2011%20November%202023%20V2.1.pdf"
+      },
+      {
+        "claim": "ITTO instruction 2.4.3: when an ALCS is in operation, it shall be used to make decisions on all line calls. Instruction 3.2.5.7: if an ALCS will be in operation, the Referee shall ensure backup trained line judges are available in case the system malfunctions.",
+        "source": "https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1.1%20-%20Instructions%20to%20Technical%20Officials%20%28ITTO%29%20-%20Effective%2023%20October%202026%20V1.0.pdf"
+      },
+      {
+        "claim": "Laws Version 2.0, marked in force 4 January 2027, include Law 14.2.7, Law 17.5.3, and Law 17.6.7 on ALCS. Several Law 17 ALCS sentences are printed as an experimental variation for BWF sanctioned tournaments until BWF AGM 2027.",
+        "source": "https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1%20-%20Laws%20of%20Badminton%20-%20Effective%2004%20January%202027%20V2.pdf"
+      },
+      {
+        "claim": "Vocabulary calls 3.4.28 and 3.4.29 are the corrected Out and In malfunction calls, and 3.4.30 is the malfunction let. Section 4.1.9 cites 3.4.28 for a corrected call and 3.4.29 for a let.",
+        "source": "https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1.5%20-%20Vocabulary%20-%20Effective%2023%20October%202026%20V1.0%20%281%29.pdf"
+      }
+    ]
+  },
+  {
     "slug": "badminton-bag-loadout",
     "updatedAt": "2026-08-14",
     "title": "What to carry in a badminton bag: a club-night checklist",
@@ -661,7 +782,7 @@
   },
   {
     "slug": "badminton-rules-explained",
-    "updatedAt": "2026-12-31",
+    "updatedAt": "2027-01-01",
     "title": "Badminton rules explained: a club player's guide to the BWF Laws",
     "dek": "Court lines, rally scoring, the 1.15 m service-height rule, who serves and receives, faults, lets, and the misconceptions that still waste club points — tied back to the BWF Laws, including the move to 15-point games on 4 January 2027.",
     "verdict": "Learn the BWF Laws that decide club matches: which lines count, how rally scoring works before and after 4 January 2027, the 1.15 m service height, and when a rally is a fault or a let.",
@@ -703,8 +824,12 @@
         "body": "\"You only score on your serve.\" False under current rally-point Laws. Every rally is a point (Law 7.3).\n\n\"At 13-all you can set the game\" or \"women's singles only goes to 11.\" Both belong to the old serve-only scoring system, where games went to 15 (11 in women's singles) and setting happened at 13-all or 14-all. Through 3 January 2027 the standard game is to 21 with the 29-all / 30 cap. From 4 January 2027 the standard game is to 15, with a two-point lead from 14-all and a cap at 21.\n\n\"A serve that touches the net is always a let.\" Not under the current Laws. If the serve is otherwise correct and lands in the service court, play on. A shuttle caught on the net during service is a fault; after the return, a shuttle caught on or in the net is a let.\n\n\"The waist-high serve is still the Law.\" Not in the standard Laws: Law 9.1.6 sets the fixed 1.15 m height, adopted by the May 2018 AGM. BWF does keep the old rule as an option. Its Alternative Laws (Statutes Section 4.1.4) let an event agree in advance to a serve hit below the waist (the lowest part of the bottom rib) with the racket shaft and head pointing downward. If your league plays it that way, the event sheet should say so.\n\n\"Doubles: after I receive, only I can take the next shot.\" Once the serve is returned, either player on a side may hit (Law 11.2).\n\n\"The tramline is always out.\" Only in singles. In doubles rallies the outer side line is in.\n\n\"If we served from the wrong side, we lose the points.\" Law 12 corrects the error and keeps the score.\n\nFor vocabulary around service court, tramlines, and lets, see the [glossary court and rule terms](/review/badminton-glossary-terms-every-player-should-know/). For how doubles roles sit on top of these court lines, see [doubles court roles](/guides/doubles-roles/) and [doubles positioning and rackets](/guides/doubles-positioning-and-rackets/)."
       },
       {
+        "heading": "Automated line calls on some tournament courts",
+        "body": "From 1 January 2027, BWF Statutes Section 4.1.9 covers an Automated Line Call System. On a court where that system is in operation, the system makes the in-or-out decision, a player may not challenge it, and the umpire may not overrule it. If the system cannot decide, the umpire decides, and a let is played only if the umpire also cannot decide. Club courts without ALCS still use the ordinary line-call Laws. The longer sourced reading, including Instant Review and the 4 January 2027 Laws wording, is in [automated line calls explained](/review/badminton-automated-line-call-system-explained/)."
+      },
+      {
         "heading": "Read the Laws yourself",
-        "body": "Primary source for every rule above: [BWF Statutes, Section 4.1 — Laws of Badminton](https://corporate.bwfbadminton.com/statutes/) on corporate.bwfbadminton.com. Through 3 January 2027, download the Laws PDF in force from that statutes page. From 4 January 2027, use the edition marked effective 4 January 2027.\n\nService-height history: [BWF keeps 3×21 / adopts fixed-height service (19 May 2018)](https://corporate.bwfbadminton.com/news-single/2018/05/19/bwf-keeps-3x21-scoring-system-2).\n\nScoring change from 4 January 2027: [BWF AGM 2026 decisions](https://corporate.bwfbadminton.com/news-single/2026/05/08/members-forum-2026-bwf-agm-2026-follow-up-agm-decisions-agm-voting-record).\n\nThis page is a club-facing reading of those Laws, not a substitute for the statute text or for your umpire. Through 3 January 2027, BWF's Alternative Laws (Statutes Section 4.1.4) allow an event to agree in advance to one game to 21, best of three games to 15, or best of five games to 11. From 4 January 2027 the Alternative Laws keep approved options, including best of three games to 21, if the event agrees them before play. When your league hands you a different score format, believe the event sheet — then check whether it cites Alternative Laws or local bye-laws rather than inventing a house rule mid-match."
+        "body": "Primary source for every rule above: [BWF Statutes, Section 4.1 — Laws of Badminton](https://corporate.bwfbadminton.com/statutes/) on corporate.bwfbadminton.com. Through 3 January 2027, download the Laws PDF in force from that statutes page. From 4 January 2027, use the edition marked effective 4 January 2027.\n\nService-height history: [BWF keeps 3×21 / adopts fixed-height service (19 May 2018)](https://corporate.bwfbadminton.com/news-single/2018/05/19/bwf-keeps-3x21-scoring-system-2).\n\nScoring change from 4 January 2027: [BWF AGM 2026 decisions](https://corporate.bwfbadminton.com/news-single/2026/05/08/members-forum-2026-bwf-agm-2026-follow-up-agm-decisions-agm-voting-record).\n\nThis page is a club-facing reading of those Laws, not a substitute for the statute text or for your umpire. Through 3 January 2027, BWF's Alternative Laws (Statutes Section 4.1.4) allow an event to agree in advance to one game to 21, best of three games to 15, or best of five games to 11. From 4 January 2027 the Alternative Laws keep approved options, including best of three games to 21, if the event agrees them before play. When your league hands you a different score format, believe the event sheet — then check whether it cites Alternative Laws or local bye-laws rather than inventing a house rule mid-match.\n\nAutomated line calls from 1 January 2027: [Section 4.1.9 on the BWF statutes page](https://corporate.bwfbadminton.com/statutes/), explained in [automated line calls explained](/review/badminton-automated-line-call-system-explained/)."
       }
     ],
     "cta": "Not sure which racket or shoe fits your game? Try the finder quiz.",

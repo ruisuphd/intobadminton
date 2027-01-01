@@ -111,6 +111,15 @@
       "note": "Homepage popular-search grid — 3×15 scoring explainer from 4 January 2027"
     },
     {
+      "id": "explainer-badminton-alcs",
+      "slug": "badminton-automated-line-call-system-explained",
+      "expectUnmapped": true,
+      "expectCatalogHref": "/catalog/",
+      "expectMinRelatedReading": 3,
+      "expectKeepReadingShelf": true,
+      "note": "ALCS explainer — Section 4.1.9 line calls from 1 January 2027"
+    },
+    {
       "id": "explainer-how-the-bwf-world-tour-works",
       "slug": "how-the-bwf-world-tour-works",
       "expectUnmapped": true,
