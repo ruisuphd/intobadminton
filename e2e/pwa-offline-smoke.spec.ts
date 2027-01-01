@@ -18,8 +18,8 @@ async function ensureServiceWorker(page: import("@playwright/test").Page) {
   await page.waitForFunction(
     async () => {
       const keys = await caches.keys();
-      if (!keys.some((key) => key.startsWith("ib-v52"))) return false;
-      const cache = await caches.open("ib-v52-static");
+      if (!keys.some((key) => key.startsWith("ib-v53"))) return false;
+      const cache = await caches.open("ib-v53-static");
       return (await cache.keys()).length >= 5;
     },
     undefined,
@@ -33,7 +33,7 @@ test("service worker precaches search, review, and offline shells", async ({
   await ensureServiceWorker(page);
 
   const cachedPaths = await page.evaluate(async () => {
-    const cache = await caches.open("ib-v52-static");
+    const cache = await caches.open("ib-v53-static");
     return (await cache.keys()).map((request) => {
       try {
         return new URL(request.url).pathname;

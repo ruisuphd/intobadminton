@@ -3,6 +3,8 @@ import {
   checkBadmintonScore,
   defaultScoringFormat,
   isLegalScore,
+  parseScoringCheckerQuery,
+  scoringCheckerQueryString,
 } from "@/lib/scoring-checker";
 
 describe("scoring-checker", () => {
@@ -72,6 +74,35 @@ describe("scoring-checker", () => {
     });
     expect(result.gameOver).toBe(true);
     expect(result.summary).not.toMatch(/interval/i);
+  });
+
+  it("reads a shareable score from the query string", () => {
+    const parsed = parseScoringCheckerQuery(
+      new URLSearchParams("format=15&game=3&a=14&b=14"),
+      new Date("2026-12-30T00:00:00Z")
+    );
+    expect(parsed).toEqual({
+      format: "15",
+      game: 3,
+      scoreA: 14,
+      scoreB: 14,
+    });
+    expect(scoringCheckerQueryString(parsed)).toBe(
+      "format=15&game=3&a=14&b=14"
+    );
+  });
+
+  it("falls back to the dated default when the query is incomplete", () => {
+    const parsed = parseScoringCheckerQuery(
+      new URLSearchParams("a=nope&game=9"),
+      new Date("2026-12-30T00:00:00Z")
+    );
+    expect(parsed).toEqual({
+      format: "21",
+      game: 1,
+      scoreA: 0,
+      scoreB: 0,
+    });
   });
 
   it("does not end a 15-point game at 15–14", () => {

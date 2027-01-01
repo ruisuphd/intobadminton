@@ -36,6 +36,50 @@ export function defaultScoringFormat(today = new Date()): ScoringFormat {
   return iso >= SCORING_CHANGE_DATE ? "15" : "21";
 }
 
+export type ScoringCheckerQuery = {
+  format: ScoringFormat;
+  game: GameNumber;
+  scoreA: number;
+  scoreB: number;
+};
+
+function parseScoreValue(raw: string | null): number | null {
+  if (raw == null || raw === "") return null;
+  if (!/^\d+$/.test(raw)) return null;
+  const value = Number(raw);
+  if (!Number.isInteger(value) || value < 0 || value > 30) return null;
+  return value;
+}
+
+export function parseScoringCheckerQuery(
+  params: URLSearchParams,
+  today = new Date()
+): ScoringCheckerQuery {
+  const formatRaw = params.get("format");
+  const gameRaw = params.get("game");
+  const format: ScoringFormat =
+    formatRaw === "15" || formatRaw === "21"
+      ? formatRaw
+      : defaultScoringFormat(today);
+  const game: GameNumber =
+    gameRaw === "2" || gameRaw === "3" ? Number(gameRaw) as GameNumber : 1;
+  return {
+    format,
+    game,
+    scoreA: parseScoreValue(params.get("a")) ?? 0,
+    scoreB: parseScoreValue(params.get("b")) ?? 0,
+  };
+}
+
+export function scoringCheckerQueryString(query: ScoringCheckerQuery): string {
+  const params = new URLSearchParams();
+  params.set("format", query.format);
+  params.set("game", String(query.game));
+  params.set("a", String(query.scoreA));
+  params.set("b", String(query.scoreB));
+  return params.toString();
+}
+
 function rulesFor(format: ScoringFormat) {
   return RULES[format];
 }

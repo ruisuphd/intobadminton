@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { pageAlternates } from "@/lib/metadata";
 import Link from "next/link";
+import { Suspense } from "react";
 import { JsonLd } from "@/components/JsonLd";
 import { companyInfo } from "@/lib/company";
 import { ToolCatalogCta } from "@/components/ToolCatalogCta";
-import { ScoringChecker } from "./ScoringChecker";
+import { ScoringChecker, ScoringCheckerFallback } from "./ScoringChecker";
 
 export const metadata: Metadata = {
   title: "Badminton score checker — 3×15 and 3×21",
@@ -67,7 +68,8 @@ export default function ScoringCheckerPage() {
             games to 21 until 3 January 2027, and games to 15 from 4 January
             2027. It reports whether the game is over, whether the 60-second
             interval is allowed, and whether the third game has reached the
-            change of ends. For the full sourced rules, read{" "}
+            change of ends. You can copy a link to the score you entered. For
+            the full sourced rules, read{" "}
             <Link
               href="/review/badminton-3x15-scoring-explained/"
               className="text-[var(--color-accent)] underline"
@@ -79,7 +81,9 @@ export default function ScoringCheckerPage() {
         </header>
 
         <div className="mt-10">
-          <ScoringChecker />
+          <Suspense fallback={<ScoringCheckerFallback />}>
+            <ScoringChecker />
+          </Suspense>
         </div>
 
         <section className="mt-12 card p-6 bg-[color:var(--surface-muted)]">
