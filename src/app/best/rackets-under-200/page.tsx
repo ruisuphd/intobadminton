@@ -16,7 +16,7 @@ export const bestPicksConfig: BestPicksConfig = {
   dek: "This is the last band before Pro money. The useful question is not 'what is cheapest at $199' — it is which geometry you will still want after a month of club nights. Six hand-picked frames, including one I play.",
   productSchemaCategory: "BadmintonRacket",
   intro: {
-    heading: "What $200 actually buys in 2026",
+    heading: "What $200 actually buys in 2027",
     body: "At $200 you can reach <strong>Tour-tier Yonex</strong>, <strong>DriveX even-balance</strong>, and <strong>Li-Ning Halbertec control</strong> without paying Pro MAP. You still do not get 100ZZ VA or 88S Pro 2024. Buy here when you know your role (rear-court smash, even-balance doubles, or pocketing control) and you refuse to guess with a $280 extra-stiff shaft.",
   },
   picks: [

@@ -119,7 +119,7 @@ const config: BestPicksConfig = {
   ],
   faqs: [
     {
-      q: "Is a $100 cap realistic in 2026?",
+      q: "Is a $100 cap realistic in 2027?",
       a: "Yes for new Play-tier and entry Victor/Li-Ning models. Flagship Yonex/Victor/Li-Ning frames sit $180–320; this list deliberately excludes them. Check local MAP and bundle deals — some shops sell Play tiers under MSRP.",
     },
     {
