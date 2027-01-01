@@ -65,7 +65,7 @@ export default function ScoringCheckerPage() {
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-[var(--color-muted)]">
             Type the score and the game number. The checker uses the BWF Laws:
-            games to 21 through 3 January 2027, and games to 15 from 4 January
+            games to 21 until 3 January 2027, and games to 15 from 4 January
             2027. It reports whether the game is over, whether the 60-second
             interval is allowed, and whether the third game has reached the
             change of ends. You can copy a link to the score you entered. For
@@ -95,9 +95,8 @@ export default function ScoringCheckerPage() {
             from 20-all and a win on the 30th point at 29-all. The interval and
             the third-game change of ends fall when a side reaches 11. From 4
             January 2027 those numbers become 15, 14-all, 21, and 8. Rally-point
-            scoring does not change. Sources: BWF Laws Version 5.0 (2), the Laws
-            in force on 4 January 2027, and BWF&apos;s 26 April 2026 note on the
-            3×15 change.
+            scoring does not change. Sources: BWF Laws Version 5.0 (2), and
+            BWF&apos;s 26 April 2026 note on the 3×15 change.
           </p>
         </section>
 

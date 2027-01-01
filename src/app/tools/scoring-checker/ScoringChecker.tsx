@@ -102,9 +102,9 @@ function ScoringCheckerForm({
           ))}
         </div>
         <p className="text-sm text-[var(--color-muted)]">
-          Through 3 January 2027 the standard game is still to 21. From 4
-          January 2027 the standard game is to 15. A club can still agree the
-          other format in advance.
+          Until 3 January 2027 the standard game is still to 21. From 4 January
+          2027 the standard game is to 15. A club can still agree the other
+          format in advance.
         </p>
       </fieldset>
 

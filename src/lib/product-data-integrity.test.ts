@@ -100,7 +100,7 @@ describe("product data integrity", () => {
     expect(racket("yy-astrox-99-pro")).toMatchObject({
       shaftFlex: "stiff",
       verificationStatus: "official_verified",
-      officialSourceUrl: "https://www.yonex.com/products/astrox-99-pro",
+      officialSourceUrl: "https://www.yonex.com/astrox-99-pro-3ax99-p",
     });
   });
 
