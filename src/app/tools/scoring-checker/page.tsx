@@ -87,7 +87,7 @@ export default function ScoringCheckerPage() {
             What the checker uses
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-[var(--color-muted)]">
-            Under the current Laws, a game is first to 21, with a two-point lead
+            Through 3 January 2027, a game is first to 21, with a two-point lead
             from 20-all and a win on the 30th point at 29-all. The interval and
             the third-game change of ends fall when a side reaches 11. From 4
             January 2027 those numbers become 15, 14-all, 21, and 8. Rally-point

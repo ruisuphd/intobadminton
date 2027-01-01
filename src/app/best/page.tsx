@@ -8,12 +8,12 @@ import { defaultOgImages } from "@/lib/og";
 import { relatedReadingForPath } from "@/lib/related-content";
 
 export const metadata: Metadata = {
-  title: "Best Badminton Rackets, Shoes, Strings, Grips & Bags (2026)",
+  title: "Best Badminton Rackets, Shoes, Strings, Grips & Bags (2027)",
   description:
-    "2026 badminton buying guides from one competitive player — rackets for beginners, intermediates, doubles, smash; shoes by fit width; strings, shuttles, grips, and bags.",
+    "2027 badminton buying guides from one competitive player — rackets for beginners, intermediates, doubles, smash; shoes by fit width; strings, shuttles, grips, and bags.",
   alternates: pageAlternates("/best/"),
   openGraph: {
-    title: "Best Badminton Rackets, Shoes, Strings, Grips & Bags (2026)",
+    title: "Best Badminton Rackets, Shoes, Strings, Grips & Bags (2027)",
     description:
       "Personal badminton buying guides — every pick scored on five named fit factors with its source labelled.",
     url: "/best/",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Badminton Rackets, Shoes, Strings, Grips & Bags — 2026 Buying Guides",
+    title: "Best Badminton Rackets, Shoes, Strings, Grips & Bags — 2027 Buying Guides",
     description:
       "Best badminton rackets, shoes, strings, shuttles, grips, and bags — by level, role, and fit width. One player's scored picks, no email gate.",
   },
@@ -195,7 +195,7 @@ export default function BestIndexPage() {
 
         <header className="mt-6 max-w-2xl">
           <h1 className="text-display text-[var(--text)]">
-            Best Badminton Rackets, Shoes, Strings, Grips & Bags (2026)
+            Best Badminton Rackets, Shoes, Strings, Grips & Bags (2027)
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-[var(--color-muted)]">
             Hand-picked shortlists for rackets, shoes, and strings. Each guide names the player a pick suits, lists the tradeoff, and links to deeper deep-dive reviews.

@@ -80,7 +80,7 @@ export const REVIEW_CARD_TEXT = {
   "badminton-rules-explained": {
     title: "Badminton rules explained: a club player's guide to the BWF Laws",
     summary:
-      "Court lines, rally scoring to 21, the 1.15 m service-height rule, who serves and receives, faults, lets, and the misconceptions that still waste club points — all tied back to the BWF Laws of Badminton.",
+      "Court lines, rally scoring, the 1.15 m service-height rule, who serves and receives, faults, lets, and the misconceptions that still waste club points — tied back to the BWF Laws, including the move to 15-point games on 4 January 2027.",
   },
 } as const satisfies Record<string, { title: string; summary: string }>;
 
@@ -119,7 +119,7 @@ const CLUSTER_ITEMS: Record<string, RelatedReadingItem[]> = {
     },
     {
       href: "/best/shoes/",
-      title: "Best badminton shoes (2026)",
+      title: "Best badminton shoes (2027)",
       summary: "Full shoe shortlist by fit width, stability, and cushioning.",
     },
     {

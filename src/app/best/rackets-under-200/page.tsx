@@ -3,7 +3,7 @@ import { pageAlternates } from "@/lib/metadata";
 import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage";
 
 export const metadata: Metadata = {
-  title: "Best badminton rackets under $200 (2026)",
+  title: "Best badminton rackets under $200 (2027)",
   description:
     "Six upper-club badminton rackets under $200 — Astrox 88D Tour, DriveX 8S, Halbertec 8000, and Brave Sword 12. Hand-written picks with court trade-offs.",
   alternates: pageAlternates("/best/rackets-under-200/"),
@@ -12,11 +12,11 @@ export const metadata: Metadata = {
 export const bestPicksConfig: BestPicksConfig = {
   slug: "rackets-under-200",
   breadcrumbLabel: "Rackets under $200",
-  title: "Best badminton rackets under $200 (2026)",
+  title: "Best badminton rackets under $200 (2027)",
   dek: "This is the last band before Pro money. The useful question is not 'what is cheapest at $199' — it is which geometry you will still want after a month of club nights. Six hand-picked frames, including one I play.",
   productSchemaCategory: "BadmintonRacket",
   intro: {
-    heading: "What $200 actually buys in 2026",
+    heading: "What $200 actually buys in 2027",
     body: "At $200 you can reach <strong>Tour-tier Yonex</strong>, <strong>DriveX even-balance</strong>, and <strong>Li-Ning Halbertec control</strong> without paying Pro MAP. You still do not get 100ZZ VA or 88S Pro 2024. Buy here when you know your role (rear-court smash, even-balance doubles, or pocketing control) and you refuse to guess with a $280 extra-stiff shaft.",
   },
   picks: [

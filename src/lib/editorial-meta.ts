@@ -29,7 +29,7 @@ export type EditorialMeta = {
 export const editorialMetaByPath: Record<string, EditorialMeta> = {
   "/": {
     publishedAt: "2025-08-01",
-    lastReviewedAt: "2026-12-29",
+    lastReviewedAt: "2026-12-31",
   },
   "/quiz/": {
     publishedAt: "2025-08-15",
@@ -41,7 +41,7 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   },
   "/faq/": {
     publishedAt: "2025-09-01",
-    lastReviewedAt: "2026-12-29",
+    lastReviewedAt: "2026-12-31",
   },
   "/about/": {
     publishedAt: "2025-08-01",
@@ -53,7 +53,7 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   // lastmod for the hubs, which weakens freshness signals.
   "/best/": {
     publishedAt: "2025-09-12",
-    lastReviewedAt: "2026-12-28",
+    lastReviewedAt: "2026-12-31",
   },
   "/brands/": {
     publishedAt: "2025-09-26",
@@ -371,7 +371,7 @@ export const editorialMetaByPath: Record<string, EditorialMeta> = {
   },
   "/tools/scoring-checker/": {
     publishedAt: "2026-12-27",
-    lastReviewedAt: "2026-12-27",
+    lastReviewedAt: "2026-12-31",
   },
   "/tools/authenticity-checker/": {
     publishedAt: "2026-05-17",

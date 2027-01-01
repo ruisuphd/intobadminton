@@ -4,7 +4,7 @@ import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage"
 
 export const metadata: Metadata = editorialPageMetadata({
   path: "/best/smash-heavy-rackets/",
-  title: "Best smash rackets in badminton (2026)",
+  title: "Best smash rackets in badminton (2027)",
   description:
     "Six head-heavy attack rackets ranked by smash power, rally continuity, and shaft hardness — Astrox 100ZZ, 99 Pro, 88D Pro, Halbertec 9000 Power, Auraspeed 100X SE.",
 });
@@ -12,7 +12,7 @@ export const metadata: Metadata = editorialPageMetadata({
 const config: BestPicksConfig = {
   slug: "smash-heavy-rackets",
   breadcrumbLabel: "Smash rackets",
-  title: "Best smash rackets in badminton (2026)",
+  title: "Best smash rackets in badminton (2027)",
   dek: "Six head-heavy attack frames ranked for smash power, continuity across long rallies, and the shaft hardness your shoulder can actually drive.",
   productSchemaCategory: "BadmintonRacket",
   intro: {

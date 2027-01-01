@@ -4,7 +4,7 @@ import { BestPicksPage, type BestPicksConfig } from "@/components/BestPicksPage"
 
 export const metadata: Metadata = editorialPageMetadata({
   path: "/best/control-rackets/",
-  title: "Best control badminton rackets (2026)",
+  title: "Best control badminton rackets (2027)",
   description:
     "Six control-first badminton rackets for placement, doubles net play, and singles rally craft — Astrox 88S Pro, Arcsaber 11 Pro, Halbertec 8000, Nanoflare 800 Pro.",
 });
@@ -12,7 +12,7 @@ export const metadata: Metadata = editorialPageMetadata({
 const config: BestPicksConfig = {
   slug: "control-rackets",
   breadcrumbLabel: "Control rackets",
-  title: "Best control badminton rackets (2026)",
+  title: "Best control badminton rackets (2027)",
   dek: "When placement beats raw smash — six frames built for drops, drives, and rally discipline rather than head-heavy power.",
   productSchemaCategory: "BadmintonRacket",
   intro: {
