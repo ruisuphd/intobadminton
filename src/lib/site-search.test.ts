@@ -145,6 +145,15 @@ describe("site-search", () => {
     ).toBe(true);
   });
 
+  it("finds the automated line call explainer", () => {
+    const hits = searchSite("line call");
+    expect(
+      hits.some((h) =>
+        h.href.includes("badminton-automated-line-call-system-explained")
+      )
+    ).toBe(true);
+  });
+
   it("finds the rules explainer and FAQ for scoring queries", () => {
     expect(
       searchSite("badminton rules").some((h) =>

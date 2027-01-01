@@ -15,7 +15,7 @@
  */
 // Bump CACHE_VERSION whenever the offline shell HTML or PRECACHE_URLS change
 // so installed clients pick up the new copy on the next activate.
-const CACHE_VERSION = "ib-v53";
+const CACHE_VERSION = "ib-v54";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const HTML_CACHE = `${CACHE_VERSION}-html`;
 
@@ -151,6 +151,7 @@ const PRECACHE_URLS = [
   "/review/badminton-string-selector/",
   "/review/badminton-rules-explained/",
   "/review/badminton-3x15-scoring-explained/",
+  "/review/badminton-automated-line-call-system-explained/",
 ];
 
 self.addEventListener("install", (event) => {

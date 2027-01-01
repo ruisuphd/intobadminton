@@ -82,6 +82,12 @@ export const REVIEW_CARD_TEXT = {
     summary:
       "Court lines, rally scoring, the 1.15 m service-height rule, who serves and receives, faults, lets, and the misconceptions that still waste club points — tied back to the BWF Laws, including the move to 15-point games on 4 January 2027.",
   },
+  "badminton-automated-line-call-system-explained": {
+    title:
+      "Automated line calls explained: what ALCS decides, and what club nights still call by hand",
+    summary:
+      "What BWF Section 4.1.9 says when an Automated Line Call System is on court: the system makes the in or out call, players cannot challenge it, and club courts without ALCS still use the ordinary line-call Laws.",
+  },
 } as const satisfies Record<string, { title: string; summary: string }>;
 
 function reviewCard(slug: keyof typeof REVIEW_CARD_TEXT): RelatedReadingItem {
@@ -628,17 +634,28 @@ const PATH_RELATED_EXTRAS: Record<string, RelatedReadingItem[]> = {
   "/faq/": [
     reviewCard("badminton-3x15-scoring-explained"),
     reviewCard("badminton-rules-explained"),
+    reviewCard("badminton-automated-line-call-system-explained"),
   ],
 };
 
 /** Review-slug extras for pages that affinity shelves alone do not cover. */
 const REVIEW_SLUG_RELATED_EXTRAS: Record<string, RelatedReadingItem[]> = {
+  "badminton-automated-line-call-system-explained": [
+    reviewCard("badminton-rules-explained"),
+    reviewCard("badminton-3x15-scoring-explained"),
+    {
+      href: "/tools/court-diagram/",
+      title: "Court dimensions diagram",
+      summary: "BWF singles and doubles lines, including the lines an in-or-out call uses.",
+    },
+  ],
   "badminton-3x15-scoring-explained": [
     {
       href: "/review/badminton-rules-explained/",
       title: "Badminton rules explained",
       summary: "Court lines, the 1.15 m service height, faults, and lets under the current Laws.",
     },
+    reviewCard("badminton-automated-line-call-system-explained"),
     {
       href: "/review/how-the-bwf-world-tour-works/",
       title: "How the BWF World Tour works",

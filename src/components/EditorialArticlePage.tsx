@@ -207,7 +207,7 @@ export function EditorialArticlePage({
                     {article.comparison.caption}
                   </p>
                 )}
-                <table className="min-w-full text-sm">
+                <table className="min-w-[40rem] w-full text-sm">
                   <thead>
                     <tr className="border-b border-[color:var(--line)] bg-[color:var(--surface-muted)]">
                       {article.comparison.columns.map((col) => (

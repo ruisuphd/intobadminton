@@ -36,6 +36,8 @@ const KIND_FILTERS: { value: SearchEntryKind | "all"; label: string }[] = [
   { value: "guide", label: "Guides" },
   { value: "best", label: "Best of" },
   { value: "compare", label: "Compare" },
+  { value: "tool", label: "Tools" },
+  { value: "brand", label: "Brands" },
 ];
 
 export function SiteSearch({ initialQuery = "" }: { initialQuery?: string }) {
@@ -212,8 +214,26 @@ export function SiteSearch({ initialQuery = "" }: { initialQuery?: string }) {
 
       {query.trim().length === 0 ? (
         <p className="text-sm text-[var(--color-muted)]">
-          Try &ldquo;astrox&rdquo;, &ldquo;wide feet shoes&rdquo;, or
-          &ldquo;string tension&rdquo;.
+          Try &ldquo;astrox&rdquo;, &ldquo;wide feet shoes&rdquo;,
+          &ldquo;string tension&rdquo;,{" "}
+          <Link href="/search/?q=3x15" className="text-[var(--color-accent)] underline">
+            3x15
+          </Link>
+          ,{" "}
+          <Link
+            href="/search/?q=score%20checker"
+            className="text-[var(--color-accent)] underline"
+          >
+            score checker
+          </Link>
+          , or{" "}
+          <Link
+            href="/search/?q=line%20call"
+            className="text-[var(--color-accent)] underline"
+          >
+            line call
+          </Link>
+          .
         </p>
       ) : brandFilteredResults.length === 0 ? (
         <p className="text-sm text-[var(--color-muted)]">
@@ -242,7 +262,7 @@ export function SiteSearch({ initialQuery = "" }: { initialQuery?: string }) {
       ) : (
         <ul className="divide-y divide-[color:var(--line)] rounded-2xl border border-[color:var(--line)] bg-white">
           {brandFilteredResults.map((entry) => (
-            <li key={entry.href}>
+            <li key={`${entry.kind}:${entry.href}`}>
               <Link
                 href={entry.href}
                 className="block px-5 py-4 transition-colors hover:bg-[color:var(--surface-muted)]"

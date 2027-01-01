@@ -1,5 +1,7 @@
 export type ScoringFormat = "21" | "15";
 export type GameNumber = 1 | 2 | 3;
+export type ServingSide = "A" | "B";
+export type ServiceCourt = "right" | "left";
 
 export type ScoreCheckInput = {
   format: ScoringFormat;
@@ -41,6 +43,7 @@ export type ScoringCheckerQuery = {
   game: GameNumber;
   scoreA: number;
   scoreB: number;
+  servingSide: ServingSide | null;
 };
 
 function parseScoreValue(raw: string | null): number | null {
@@ -63,11 +66,13 @@ export function parseScoringCheckerQuery(
       : defaultScoringFormat(today);
   const game: GameNumber =
     gameRaw === "2" || gameRaw === "3" ? Number(gameRaw) as GameNumber : 1;
+  const serveRaw = params.get("serve");
   return {
     format,
     game,
     scoreA: parseScoreValue(params.get("a")) ?? 0,
     scoreB: parseScoreValue(params.get("b")) ?? 0,
+    servingSide: serveRaw === "A" || serveRaw === "B" ? serveRaw : null,
   };
 }
 
@@ -77,7 +82,33 @@ export function scoringCheckerQueryString(query: ScoringCheckerQuery): string {
   params.set("game", String(query.game));
   params.set("a", String(query.scoreA));
   params.set("b", String(query.scoreB));
+  if (query.servingSide) params.set("serve", query.servingSide);
   return params.toString();
+}
+
+/** Laws 10.1 and 11.1: even score, including 0, serves from the right court. */
+export function serviceCourtForScore(score: number): ServiceCourt {
+  return score % 2 === 0 ? "right" : "left";
+}
+
+export function servingScore(
+  servingSide: ServingSide,
+  scoreA: number,
+  scoreB: number
+): number {
+  return servingSide === "A" ? scoreA : scoreB;
+}
+
+export function canAwardRally(
+  format: ScoringFormat,
+  scoreA: number,
+  scoreB: number,
+  winner: ServingSide
+): boolean {
+  if (isGameOver(format, scoreA, scoreB)) return false;
+  const nextA = winner === "A" ? scoreA + 1 : scoreA;
+  const nextB = winner === "B" ? scoreB + 1 : scoreB;
+  return isLegalScore(format, nextA, nextB);
 }
 
 function rulesFor(format: ScoringFormat) {

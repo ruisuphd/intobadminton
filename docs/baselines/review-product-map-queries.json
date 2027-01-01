@@ -613,6 +613,12 @@
       "slug": "racket-stringing-hole-patterns-explained",
       "expectUnmapped": true,
       "note": "Stringing hole explainer — no product map"
+    },
+    {
+      "id": "explainer-badminton-alcs",
+      "slug": "badminton-automated-line-call-system-explained",
+      "expectUnmapped": true,
+      "note": "ALCS explainer — no product map"
     }
   ]
 }

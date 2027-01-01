@@ -8,6 +8,7 @@ export const blogSlugs = [
   "asics-blast-ff-3-badminton-shoes-review",
   "babolat-satelite-blast-racket-review",
   "badminton-3x15-scoring-explained",
+  "badminton-automated-line-call-system-explained",
   "badminton-bag-loadout",
   "badminton-equipment-for-kids",
   "badminton-footwork-fundamentals-and-drills",

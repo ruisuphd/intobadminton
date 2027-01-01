@@ -20,5 +20,5 @@ export function SearchPageClient() {
     }
   }, [initialQuery, router]);
 
-  return <SiteSearch initialQuery={initialQuery} />;
+  return <SiteSearch key={initialQuery} initialQuery={initialQuery} />;
 }

@@ -21,11 +21,12 @@ describe("indexableExplainerGuides", () => {
     }
   });
 
-  it("pins the 3×15 and rules explainers ahead of the alphabetical list", () => {
+  it("pins the 3×15, rules, and ALCS explainers ahead of the alphabetical list", () => {
     const cards = indexableExplainerGuides();
     expect(cards[0]?.slug).toBe("badminton-3x15-scoring-explained");
     expect(cards[1]?.slug).toBe("badminton-rules-explained");
-    const rest = cards.slice(2).map((c) => c.title);
+    expect(cards[2]?.slug).toBe("badminton-automated-line-call-system-explained");
+    const rest = cards.slice(3).map((c) => c.title);
     expect(rest).toEqual([...rest].sort((a, b) => a.localeCompare(b)));
   });
 });
